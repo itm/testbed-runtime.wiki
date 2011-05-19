@@ -27,7 +27,12 @@ testbed.passwords         = yourpasswordhere
 testbed.protobuf.hostname = wisebed.itm.uni-luebeck.de
 testbed.protobuf.port     = 8885
 ```
-The first three lines point to the endpoint URLs of the SNAA, RS and SessionManagement endpoints of the specific testbed on which to conduct experiments. The property ```testbed.urnprefixes``` contains the URN prefix which is served by the testbeds' endpoint (note the colon ```:``` at the end of the value, e.g. ```urn:wisebed:uzl1:```!).
+
+The first three lines point to the endpoint URLs of the SNAA, RS and SessionManagement endpoints of the specific testbed on which to conduct experiments. The property ```testbed.urnprefixes``` contains the URN prefix which is served by the testbeds' endpoint (note the colon ```:``` at the end of the value, e.g. ```urn:wisebed:uzl1:```!). If you are unsure which URN prefix your testbed is serving just check which prefix the individual node URNs have in common. Usually the URN prefix is concatenated with a nodes' MAC address so that, e.g. for a given node URN ```urn:wisebed:uzl1:0x1234``` of a node with MAC address ```0x1234``` the testbeds' URN prefix is ```urn:wisebed:uzl1:```.
+
+Lines 6 and 7 contain the users' credentials.
+
+The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional and are only used by the experimentation scripts ending on ```*-protobuf```. They use the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs.
 
 ## check-alive
 The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
