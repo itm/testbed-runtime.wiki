@@ -38,18 +38,89 @@ The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` a
 The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
 ### Usage
 ```
-bin/check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+./check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
 ```
 ### Example
 ```
-bin/check-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+./check-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
 ```
 
 ## flash
+### Usage
+```
+./flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
+```
+### Example
+```
+./flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
 ## free
+### Usage
+```
+./free PROPERTIES_FILE SECRET_RESERVATION_KEYS
+```
+### Example
+```
+./free live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
 ## list-node-urns
+### Usage
+```
+./list-node-urns PROPERTIES_FILE [NODE_TYPES]
+```
+### Example
+```
+./list-node-urns live.properties isense,telosb
+```
+
 ## list-nodes
+### Usage
+```
+./list-nodes PROPERTIES_FILE [NODE_TYPES]
+```
+### Example
+```
+./list-nodes live.properties isense,telosb
+```
+
 ## listen
+### Usage
+```
+./listen PROPERTIES_FILE SECRET_RESERVATION_KEYS
+```
+### Example
+```
+./listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
 ## reserve
+### Usage
+```
+./reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
+```
+### Example
+```
+./reserve ../live.properties 30 10 urn:wisebed:uzl1:0xcbe4
+```
+
 ## reset
+### Usage
+```
+./reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+```
+### Example
+```
+./reset live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+```
+
 ## show-wiseml
+### Usage
+```
+./show-wiseml PROPERTIES_FILE
+```
+### Example
+```
+./show-wiseml live.properties
+```
