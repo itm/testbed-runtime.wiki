@@ -1,5 +1,7 @@
 ## Support for the new iWSN API 2.3
-Testbed Runtime now supports the new iWSN API in version 2.3. It supports all methods except of the newly introduced ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` which are targeted for [0.7.1](https://github.com/itm/testbed-runtime/issues?milestone=1).
+Testbed Runtime now supports the new iWSN API in version 2.3.
+
+It supports all methods except of the newly introduced ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` which are targeted for [0.7.1](https://github.com/itm/testbed-runtime/issues?milestone=1). These methods are currently implemented as empty stubs and will throw an exception if you try to call them.
 
 ## New Issue Tracker and Wiki
 This release was the last release that used the old [trac](http://trac.edgewall.org) issue tracker and wiki under [https://www.itm.uni-luebeck.de/projects/testbed-runtime/](https://www.itm.uni-luebeck.de/projects/testbed-runtime/)! We are now in the progress of moving all issues and the Wiki to github in order to have all source, documentation and downloads in one place. This basically makes it **easier for everybody to file issues or contribute documentation**.
