@@ -13,5 +13,9 @@ Fixing RS WSDL incompatibility bug! Grab your copy from the [[Downloads]] page a
 Supporting the new iWSN 2.2 API! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.6]]!
 
 ## Clients
-[[Scripting Client]]
-[[Experimentation Scripts]]
+Testbed Runtime ships with clients that allow users to conduct experiments on any WISEBED-compatible testbed.
+* [[Scripting Client]]
+* [[Experimentation Scripts]]
+* [[Debugging GUI Client]]
+
+Please also check out the [WiseUI](http://github.com/itm/wiseui) project which aims to provide a Web-based user interface for WISEBED (currently under heavy development).
