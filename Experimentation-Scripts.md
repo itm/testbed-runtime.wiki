@@ -16,7 +16,6 @@ The directory ```bin``` contains the executable bash scripts described below, ``
 
 ## check-alive
 The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
-```
 ### Usage
 ```
 bin/check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
