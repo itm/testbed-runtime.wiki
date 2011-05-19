@@ -1,4 +1,3 @@
-# Overview
 Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client]]. You can download the current version [here](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz). Then, unpack it by running:
 
 ```
@@ -14,6 +13,21 @@ scripts
 ```
 
 The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client]] upon invocation of one of the bash scripts from the ```bin``` directory.
+
+All scripts can be used in a similar way: the first argument is always a property file that contains the actual endpoint URLs of the WISEBED testbed to be used and the users' credentials. Here's an example of such a configuration file:
+```
+testbed.snaa.endpointurl  = http://wisebed.itm.uni-luebeck.de:8890/snaa
+testbed.rs.endpointurl    = http://wisebed.itm.uni-luebeck.de:8889/rs
+testbed.sm.endpointurl    = http://wisebed.itm.uni-luebeck.de:8888/sessions
+testbed.urnprefixes       = urn:wisebed:uzl1:
+
+testbed.usernames         = yourusernamehere
+testbed.passwords         = yourpasswordhere
+
+testbed.protobuf.hostname = wisebed.itm.uni-luebeck.de
+testbed.protobuf.port     = 8885
+```
+The first three lines point to the endpoint URLs of the SNAA, RS and SessionManagement endpoints of the specific testbed on which to conduct experiments. The property ```testbed.urnprefixes``` contains the URN prefix which is served by the testbeds' endpoint (note the colon ```:``` at the end of the value, e.g. ```urn:wisebed:uzl1:```!).
 
 ## check-alive
 The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
