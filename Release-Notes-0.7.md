@@ -20,5 +20,47 @@ Package names of the imported WISEBED APIs have changed! Therefore, all **custom
 * ```eu.wisebed.testbed.api.rs.v1``` with ```eu.wisebed.api.rs```
 * ```eu.wisebed.testbed.api.wsn.v22``` with ```eu.wisebed.api.wsn```, ```eu.wisebed.api.controller```, ```eu.wisebed.api.sm``` and ```eu.wisebed.api.common``` depending on where the corresponding type was defined in the WSDL and linked XML schema files.
 
+## Changes for Testbed Providers
+None that I could remember right now. If something occurs to you please [file an issue](https://github.com/itm/testbed-runtime/issues/new).
+
+## Changes for Developers
+Several modules were renamed to provide more meaningful names and a more meaningful overall module strucutre. Heres a (hopefully complete) list:
+
+<table>
+  <tr>
+    <th>New Name</th>
+    <th>Old Name</th>
+  </tr>
+  <tr>
+    <td>```tr.overlay```</td>
+    <td>```tr.runtime```</td>
+  </tr>
+  <tr>
+    <td>```tr.iwsn-service```</td>
+    <td>```tr.runtime.portal```</td>
+  </tr>
+  <tr>
+    <td>```tr.overlay-socketconnector```</td>
+    <td>```tr.runtime.socket-connector```</td>
+  </tr>
+  <tr>
+    <td>```tr.overlay-stats```</td>
+    <td>```tr.runtime.stats```</td>
+  </tr>
+  <tr>
+    <td>```tr.iwsn-csv2config```</td>
+    <td>```tr.csv2config```</td>
+  </tr>
+  <tr>
+    <td>```tr.iwsn-deviceapp```</td>
+    <td>```tr.runtime.wsn-app```</td>
+  </tr>
+</table>
+
+Also, some were removed:
+
+* Removed ```logcontroller``` and ```messagestore-api``` module as they were outdated and unused
+* Removed module ```tr.runtime.xml-testbed-factory``` and moved its functionality to ```tr.iwsn-cmdline``` module
+
 ## Lots of Tickets Fixed
 For the (close to) full list of issues that were fixed for this release, please take a look at the [tickets for milestone 0.7](https://www.itm.uni-luebeck.de/projects/testbed-runtime/report/10).
