@@ -54,7 +54,7 @@ wrapper.app.parameter.1=../lib/tr.iwsn-cmdline-{TR_VERSION}-onejar.jar
 ...
 ```
 
-If something occurs to you please [file an issue](https://github.com/itm/testbed-runtime/issues/new).
+If something else occurs to you please [file an issue](https://github.com/itm/testbed-runtime/issues/new).
 
 ## Changes for Developers
 ### Module Renaming and Removing
