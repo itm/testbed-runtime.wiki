@@ -77,6 +77,10 @@ Several modules were renamed to provide more meaningful names and a more meaning
     <td><code>tr.overlay-stats</code></td>
   </tr>
   <tr>
+    <td><code>tr.runtime.cmdline</code></td>
+    <td><code>tr.iwsn-cmdline</code></td>
+  </tr>
+  <tr>
     <td><code>tr.runtime.portal</code></td>
     <td><code>tr.iwsn-service</code></td>
   </tr>
