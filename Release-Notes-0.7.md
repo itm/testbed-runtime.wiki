@@ -16,11 +16,32 @@ Lets start with the good news:
 * The [experimentation scripts assembly](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz) contains some new scripts for experimentation. Check [[Experimentation Scripts]] for the documentation and the list of all supported commands!
 
 Now for the not so good news:
-Package names of the imported WISEBED APIs have changed! Therefore, all **custom scripts based on the Scripting Client need to be updated**! This is basically a search and replace operation. Simply replace
+Package names of the imported WISEBED APIs have changed! Therefore, all **custom scripts based on the Scripting Client need to be updated**! This is basically a search and replace operation. Simply replace the old package names with the new package names as listed below:
 
-* ```eu.wisebed.testbed.api.snaa.v1``` with ```eu.wisebed.api.snaa```
-* ```eu.wisebed.testbed.api.rs.v1``` with ```eu.wisebed.api.rs```
-* ```eu.wisebed.testbed.api.wsn.v22``` with ```eu.wisebed.api.wsn```, ```eu.wisebed.api.controller```, ```eu.wisebed.api.sm``` and ```eu.wisebed.api.common``` depending on where the corresponding type was defined in the WSDL and linked XML schema files.
+<table>
+  <tr>
+    <th>Old Name</th>
+    <th>New Name</th>
+  </tr>
+  <tr>
+    <td><code>eu.wisebed.testbed.api.snaa.v1</code></td>
+    <td><code>eu.wisebed.api.snaa</code></td>
+  </tr>
+  <tr>
+    <td><code>eu.wisebed.testbed.api.rs.v1</code></td>
+    <td><code>eu.wisebed.api.rs</code></td>
+  </tr>
+  <tr>
+    <td><code>eu.wisebed.testbed.api.wsn.v22</code></td>
+    <td>
+      <code>eu.wisebed.api.wsn</code><br/>
+      <code>eu.wisebed.api.controller</code><br/>
+      <code>eu.wisebed.api.sm</code><br/>
+      <code>eu.wisebed.api.common</code><br/>
+      depending on where the corresponding type was defined in the WSDL and linked XML schema files
+    </td>
+  </tr>
+</table>
 
 ## Changes for Testbed Providers
 There's only one small thing that I can remember right now: As the module ```tr.runtime.cmdline``` was renamed to ```tr.iwsn-cmdline``` the file name of the jar changed. So please update your wrapper configuration file ```conf/tr.iwsn.conf``` of the iWSN assembly accordingly:
@@ -40,32 +61,32 @@ Several modules were renamed to provide more meaningful names and a more meaning
 
 <table>
   <tr>
-    <th>New Name</th>
     <th>Old Name</th>
+    <th>New Name</th>
   </tr>
   <tr>
-    <td><code>tr.overlay</code></td>
     <td><code>tr.runtime</code></td>
+    <td><code>tr.overlay</code></td>
   </tr>
   <tr>
-    <td><code>tr.iwsn-service</code></td>
     <td><code>tr.runtime.portal</code></td>
+    <td><code>tr.iwsn-service</code></td>
   </tr>
   <tr>
-    <td><code>tr.overlay-socketconnector</code></td>
     <td><code>tr.runtime.socket-connector</code></td>
+    <td><code>tr.overlay-socketconnector</code></td>
   </tr>
   <tr>
-    <td><code>tr.overlay-stats</code></td>
     <td><code>tr.runtime.stats</code></td>
+    <td><code>tr.overlay-stats</code></td>
   </tr>
   <tr>
-    <td><code>tr.iwsn-csv2config</code></td>
     <td><code>tr.csv2config</code></td>
+    <td><code>tr.iwsn-csv2config</code></td>
   </tr>
   <tr>
-    <td><code>tr.iwsn-deviceapp</code></td>
     <td><code>tr.runtime.wsn-app</code></td>
+    <td><code>tr.iwsn-deviceapp</code></td>
   </tr>
 </table>
 
