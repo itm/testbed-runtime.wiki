@@ -69,16 +69,16 @@ Several modules were renamed to provide more meaningful names and a more meaning
     <td><code>tr.overlay</code></td>
   </tr>
   <tr>
-    <td><code>tr.runtime.portal</code></td>
-    <td><code>tr.iwsn-service</code></td>
-  </tr>
-  <tr>
     <td><code>tr.runtime.socket-connector</code></td>
     <td><code>tr.overlay-socketconnector</code></td>
   </tr>
   <tr>
     <td><code>tr.runtime.stats</code></td>
     <td><code>tr.overlay-stats</code></td>
+  </tr>
+  <tr>
+    <td><code>tr.runtime.portal</code></td>
+    <td><code>tr.iwsn-service</code></td>
   </tr>
   <tr>
     <td><code>tr.csv2config</code></td>
