@@ -1,5 +1,10 @@
 *Testbed Runtime* is the reference implementation of the wireless sensor network testbed platform WISEBED. It implements the Web Service APIs defined by the european research project WISEBED:
 
-* Wireless Sensor Network (iWSN) API v2.3 [[iWSN]]
-* Reservation System (RS) API v1.0 [[RS]]
-* Sensor Network Authentication and Authorization (SNAA) API v1.0 [[SNAA]]
+* [[iWSN]]: Wireless Sensor Network API v2.3
+* [[RS]]: Reservation System (RS) API v1.0
+* [[SNAA]]: Sensor Network Authentication and Authorization (SNAA) API v1.0
+
+h2. News
+* *19.05.2011* Release of Testbed Runtime 0.7, supporting the new iWSN 2.3 API, fixing tons of bugs and speeding up message delivery to clients! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7]]!
+* *23.03.2011* Release of Testbed Runtime 0.6.1, fixing RS WSDL incompatibility bug! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.6.1]]!
+* *18.03.2011* Release of Testbed Runtime 0.6, supporting the new iWSN 2.2 API! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.6]]!
