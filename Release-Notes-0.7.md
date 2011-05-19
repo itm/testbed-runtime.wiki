@@ -32,28 +32,28 @@ Several modules were renamed to provide more meaningful names and a more meaning
     <th>Old Name</th>
   </tr>
   <tr>
-    <td>```tr.overlay```</td>
-    <td>```tr.runtime```</td>
+    <td><code>tr.overlay</code></td>
+    <td><code>tr.runtime</code></td>
   </tr>
   <tr>
-    <td>```tr.iwsn-service```</td>
-    <td>```tr.runtime.portal```</td>
+    <td><code>tr.iwsn-service</code></td>
+    <td><code>tr.runtime.portal</code></td>
   </tr>
   <tr>
-    <td>```tr.overlay-socketconnector```</td>
-    <td>```tr.runtime.socket-connector```</td>
+    <td><code>tr.overlay-socketconnector</code></td>
+    <td><code>tr.runtime.socket-connector</code></td>
   </tr>
   <tr>
-    <td>```tr.overlay-stats```</td>
-    <td>```tr.runtime.stats```</td>
+    <td><code>tr.overlay-stats</code></td>
+    <td><code>tr.runtime.stats</code></td>
   </tr>
   <tr>
-    <td>```tr.iwsn-csv2config```</td>
-    <td>```tr.csv2config```</td>
+    <td><code>tr.iwsn-csv2config</code></td>
+    <td><code>tr.csv2config</code></td>
   </tr>
   <tr>
-    <td>```tr.iwsn-deviceapp```</td>
-    <td>```tr.runtime.wsn-app```</td>
+    <td><code>tr.iwsn-deviceapp</code></td>
+    <td><code>tr.runtime.wsn-app</code></td>
   </tr>
 </table>
 
