@@ -57,6 +57,8 @@ wrapper.app.parameter.1=../lib/tr.iwsn-cmdline-{TR_VERSION}-onejar.jar
 If something occurs to you please [file an issue](https://github.com/itm/testbed-runtime/issues/new).
 
 ## Changes for Developers
+### Module Renaming and Removing
+
 Several modules were renamed to provide more meaningful names and a more meaningful overall module strucutre. Heres a (hopefully complete) list:
 
 <table>
@@ -98,6 +100,9 @@ Also, some were removed:
 
 * Removed ```logcontroller``` and ```messagestore-api``` module as they were outdated and unused
 * Removed module ```tr.runtime.xml-testbed-factory``` and moved its functionality to ```tr.iwsn-cmdline``` module
+
+### Branching Strategy
+I would love to have a convention on how branching should be done in the future. Therefore, I started following the "git-flow" branching philosophy that helps keeping the master branch stable (only releases in here) and keep development of the next release, features and hotfixes separate. Also, git-flow has tool support. Check out this excellent [blog post](http://www.google.com/url?sa=t&source=web&cd=2&ved=0CCAQFjAB&url=http%3A%2F%2Fnvie.com%2Fposts%2Fa-successful-git-branching-model%2F&rct=j&q=git%20flow&ei=RhzVTZ_cE4PKswbdmdH-Cw&usg=AFQjCNH68KTaWel1fFjUm47lmyerfmixeA&sig2=pyQv09icGy-sA0cTxcQE0Q&cad=rja) that was the inspiration for the [command line tool](http://www.google.com/url?sa=t&source=web&cd=1&ved=0CBgQFjAA&url=https%3A%2F%2Fgithub.com%2Fnvie%2Fgitflow&rct=j&q=git%20flow&ei=RhzVTZ_cE4PKswbdmdH-Cw&usg=AFQjCNG5ZTMyhdMg52iAhANXSvWaZbb2aQ&sig2=qrB3Tb4kDt6RLl8Pln6Fzg&cad=rja). Also, there's a [tutorial screencast](http://codesherpas.com/screencasts/on_the_path_gitflow.mov) if you want to see it in action.
 
 ## Lots of Tickets Fixed
 For the (close to) full list of issues that were fixed for this release, please take a look at the [tickets for milestone 0.7](https://www.itm.uni-luebeck.de/projects/testbed-runtime/report/10).
