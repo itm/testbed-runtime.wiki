@@ -1,5 +1,5 @@
-Testbed Runtime is the reference implementation of the wireless sensor network testbed platform WISEBED. It implements the Web Service APIs defined by the european research project:
+*Testbed Runtime* is the reference implementation of the wireless sensor network testbed platform WISEBED. It implements the Web Service APIs defined by the european research project WISEBED:
 
-* Wireless Sensor Network (iWSN) API v2.3
-* Reservation System (RS) API v1.0
-* Sensor Network Authentication and Authorization (SNAA) API v1.0
+* Wireless Sensor Network (iWSN) API v2.3 [[iWSN]]
+* Reservation System (RS) API v1.0 [[RS]]
+* Sensor Network Authentication and Authorization (SNAA) API v1.0 [[SNAA]]
