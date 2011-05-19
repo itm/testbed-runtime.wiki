@@ -6,14 +6,18 @@
 * Experimentation scripts assembly [zip](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.zip) [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz)
 
 ### Backends
-* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.7) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.7)
 * Assembly containing iWSN, RS and SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.assembly-0.7-assembly.tar.gz)
 * iWSN [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-assembly-0.7.tar.gz)
 * RS [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-assembly-0.7.tar.gz)
 * SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-assembly-0.7.tar.gz)
+
+### Federator Backends
 * iWSN Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-federator-assembly-0.7.tar.gz)
 * RS Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-federator-assembly-0.7.tar.gz)
 * SNAA Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-federator-assembly-0.7.tar.gz)
+
+### Sources
+* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.7) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.7)
 
 ## Release 0.6.1 (23.03.2011)
 [[Release Notes 0.6.1]]
