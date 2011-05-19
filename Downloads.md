@@ -3,7 +3,7 @@ The release included a lot of changes to APIs, **also for clients (!)**, so plea
 
 ### Clients
 * Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
-* Experimentation scripts assembly [zip](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.zip) [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz)
+* Experimentation Scripts [zip](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.zip) [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz)
 
 ### Backends
 * Assembly containing iWSN, RS and SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.assembly-0.7-assembly.tar.gz)
