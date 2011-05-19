@@ -12,9 +12,7 @@ lib
 scripts
 ```
 
-```bin``` contains the executable bash scripts described below,
-```lib``` contains the [[Scripting Client]] used to execute the BeanShell scripts and
-```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client]] upon invocation of one of the bash scripts from the ```bin``` directory.
+The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client]] upon invocation of one of the bash scripts from the ```bin``` directory.
 
 ## check-alive
 The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
