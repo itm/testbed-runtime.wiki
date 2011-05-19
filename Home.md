@@ -11,3 +11,7 @@ Supporting the new iWSN 2.3 API, fixing tons of bugs and speeding up message del
 Fixing RS WSDL incompatibility bug! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.6.1]]!
 ### 18.03.2011 Release of Testbed Runtime 0.6
 Supporting the new iWSN 2.2 API! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.6]]!
+
+## Clients
+[[Scripting Client]]
+[[Experimentation Scripts]]
