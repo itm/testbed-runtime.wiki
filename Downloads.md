@@ -1,5 +1,5 @@
 ## Release 0.7 (19.05.2011)
-[[Release Notes 0.7]]
+The release included a lot of changes to APIs, *also for clients (!)*, so please read the [[Release Notes 0.7]] carefully!
 
 ### Clients
 * Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
