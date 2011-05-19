@@ -6,7 +6,7 @@
 * iWSN Assembly [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-assembly-0.7.tar.gz)
 * RS Assembly [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-assembly-0.7.tar.gz)
 * SNAA Assembly [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-assembly-0.7.tar.gz)
-* Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.one-jar.jar)
+* Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
 * Experimentation scripts assembly [zip](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.zip) [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz)
 
 ## Release 0.6.1 (23.03.2011)
