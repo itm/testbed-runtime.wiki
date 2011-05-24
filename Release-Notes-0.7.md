@@ -94,6 +94,10 @@ Several modules were renamed to provide more meaningful names and a more meaning
     <td><code>tr.runtime.wsn-app</code></td>
     <td><code>tr.iwsn-deviceapp</code></td>
   </tr>
+  <tr>
+    <td><code>tr.wisebed-cmdline-client</code></td>
+    <td><code>tr.scripting-client</code></td>
+  </tr>
 </table>
 
 Also, some were removed:
