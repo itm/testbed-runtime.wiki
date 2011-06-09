@@ -3,7 +3,7 @@ The release fixes a bug in SessionManagement.areNodesAlive(), now works fine wit
 
 ### Clients
 * Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.0.2.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
-* Experimentation Scripts [zip](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.0.2.zip) [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.0.2.tar.gz)
+* Experimentation Scripts [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.0.2.tar.gz)
 
 ### Backends
 * Assembly containing iWSN, RS and SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.assembly-0.7.0.2-assembly.tar.gz)
