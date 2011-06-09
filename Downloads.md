@@ -12,6 +12,7 @@ The release fixes a bug in SessionManagement.areNodesAlive(), now works fine wit
 * SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-assembly-0.7.0.2.tar.gz)
 
 ### Federator Backends
+* Assembly containing iWSN Federator, RS Federator and SNAA Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.federator-assembly-0.7.0.2-assembly.tar.gz)
 * iWSN Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-federator-assembly-0.7.0.2.tar.gz)
 * RS Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-federator-assembly-0.7.0.2.tar.gz)
 * SNAA Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-federator-assembly-0.7.0.2.tar.gz)
