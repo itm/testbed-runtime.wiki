@@ -5,6 +5,8 @@
 * [[SNAA]]: Sensor Network Authentication and Authorization API v1.0
 
 ## News
+### 09.06.2011 Release of Testbed Runtime 0.7.0.2
+Fixing a Bug in SessionManagement.areNodesAlive(), providing a federator assembly. Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7.0.2]]!
 ### 19.05.2011 Release of Testbed Runtime 0.7
 Supporting the new iWSN 2.3 API, fixing tons of bugs and speeding up message delivery to clients! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7]]!
 ### 23.03.2011 Release of Testbed Runtime 0.6.1
