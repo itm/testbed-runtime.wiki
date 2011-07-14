@@ -124,3 +124,32 @@ The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to
 ```
 ./show-wiseml live.properties
 ```
+
+## set-channel-pipeline
+### Usage
+```
+./set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [NODEURNS]
+```
+###
+```
+./set-channel-pipeline live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 handlerchain.xml urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
+### Arguments
+The parameter CONFIG_FILE contains an XML description of the protocol stack (i.e. the channel pipeline) that should be set for the individial node. An example of such a configuration can be seen below:
+
+```
+<itm-netty-handlerstack>
+    <handler factory="protocoly"/>
+    <handler factory="protocolx-encoder">
+        <option key="1" value="1"/>
+        <option key="2" value="2"/>
+    </handler>
+    <handler factory="protocolx-decoder">
+        <option key="11" value="11"/>
+        <option key="22" value="22"/>
+    </handler>
+</itm-netty-handlerstack>
+```
+
+The order of the <handler>-tags corresponds to the position of the protocol handler in the stack.
