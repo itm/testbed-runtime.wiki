@@ -165,7 +165,7 @@ The order of the ```<handler>```-tags corresponds to the position of the protoco
 ./get-supported-channelhandlers live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
 ```
 
-prints something like this:
+prints the supported channel handlers that can be configured into the backend by calling the ```set-channel-pipeline``` script. The ```name``` value in the example below corresponds to the value of the ```factory``` attribute of the ```handler``` tag in the XML configuration file of the ```set-channel-pipeline``` script (see above). The ```configurationOptions``` values correspond to what can be set as options in the corresponding ```handler``` tags.
 
 ```
 ChannelHandler {
@@ -190,4 +190,5 @@ ChannelHandler {
 	description="Unwraps a ChannelBuffer instance that is wrapped with DLE STX (0x10 0x02) and DLE ETX (0x10 0x03) and does byte unstuffing (i.e. bytes of value DLE that were escaped with another DLE have the escape character removed. Also See https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
 	configurationOptions={}
 }
+...
 ```
