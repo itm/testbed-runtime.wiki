@@ -152,4 +152,4 @@ The parameter ```CONFIG_FILE``` contains an XML description of the protocol stac
 </itm-netty-handlerstack>
 ```
 
-The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack.
+The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
