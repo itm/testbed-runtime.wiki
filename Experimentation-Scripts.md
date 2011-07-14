@@ -153,3 +153,41 @@ The parameter ```CONFIG_FILE``` contains an XML description of the protocol stac
 ```
 
 The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
+
+## get-supported-channelhandlers
+### Usage
+```
+./get-supported-channelhandlers PROPERTIES_FILE SECRET_RESERVATION_KEYS
+```
+
+### Example
+```
+./get-supported-channelhandlers live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+prints something like this:
+
+```
+ChannelHandler {
+	name="isense-otap"
+	description="The module implements over-the-air-programming (OTAP) functionality to program a set of iSense nodes from coalesenses wirelessly. The nodes must be in single-hop range of the node that is connected to this pipeline. The connected sensor must have iSerAerial functionality enabled while the to-be-programmed devices must be OTAP-capable. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-over-the-air-programming-Protocol."
+	configurationOptions={
+		key="timeoutMultiplier", description="(short, optional, default=1000)"
+		key="maxRerequests", description="(short, optional, default=30)"
+		key="timeunit", description="(int, optional, default=MILLISECONDS)"
+		key="threadCount", description="(int, optional, default=10)"
+		key="deviceTimeout", description="(int, optional, default=160*presenceDetectInterval)"
+		key="presenceDetectInterval", description="(int, optional, default=2000)"
+	}
+}
+ChannelHandler {
+	name="dlestxetx-framing-encoder"
+	description="Wraps an incoming ChannelBuffer with DLE STX (0x10 0x02) and DLE ETX (0x10 0x03) and does byte stuffing inside the ChannelBuffer (i.e. escape every DLE with another DLE). Also see https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="dlestxetx-framing-decoder"
+	description="Unwraps a ChannelBuffer instance that is wrapped with DLE STX (0x10 0x02) and DLE ETX (0x10 0x03) and does byte unstuffing (i.e. bytes of value DLE that were escaped with another DLE have the escape character removed. Also See https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+```
