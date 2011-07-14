@@ -136,7 +136,7 @@ The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to
 ```
 
 ### Arguments
-The parameter CONFIG_FILE contains an XML description of the protocol stack (i.e. the channel pipeline) that should be set for the individial node. An example of such a configuration can be seen below:
+The parameter ```CONFIG_FILE``` contains an XML description of the protocol stack (i.e. the channel pipeline) that should be set for the individial node. An example of such a configuration can be seen below:
 
 ```
 <itm-netty-handlerstack>
