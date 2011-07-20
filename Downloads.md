@@ -1,3 +1,9 @@
+## Release 0.7.2 (20.07.2011)
+**TODO:** Write Me!
+
+## Release 0.7.1 (20.06.2011)
+Mainly a milestone release for "internal" test of the new driver architecture. Please wait for the release of 0.7.2.
+
 ## Release 0.7.0.2 (09.06.2011)
 The release fixes a bug in SessionManagement.areNodesAlive(), now works fine with TARWIS and delivers the missing federator assembly. Please read the [[Release Notes 0.7.0.2]]!
 
