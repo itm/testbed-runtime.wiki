@@ -1,5 +1,7 @@
 ## Release 0.7.2 (20.07.2011)
-**TODO:** Write Me!
+Implemented WSN.setChannelPipeline() and WSN.getSupportedChannelHandlers based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Please read the [[Release Notes 0.7.2]]!
+
+**TODO:** Download links!
 
 ## Release 0.7.1 (20.06.2011)
 Mainly a milestone release for "internal" test of the new driver architecture. Please wait for the release of 0.7.2.
