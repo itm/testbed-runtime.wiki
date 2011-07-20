@@ -2,7 +2,7 @@
 Implements ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Please read the [[Release Notes 0.7.2]]!
 
 ### Clients
-* Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.2.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
+* Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.2-onejar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
 * Experimentation Scripts [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.2.tar.gz)
 
 ### Backends
