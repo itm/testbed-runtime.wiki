@@ -1,7 +1,24 @@
 ## Release 0.7.2 (20.07.2011)
 Implemented WSN.setChannelPipeline() and WSN.getSupportedChannelHandlers based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Please read the [[Release Notes 0.7.2]]!
 
-**TODO:** Download links!
+### Clients
+* Scripting Client [jar](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.scripting-client-0.7.2.one-jar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
+* Experimentation Scripts [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.2.tar.gz)
+
+### Backends
+* Assembly containing iWSN, RS and SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.assembly-0.7.2-assembly.tar.gz)
+* iWSN [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-assembly-0.7.2.tar.gz)
+* RS [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-assembly-0.7.2.tar.gz)
+* SNAA [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-assembly-0.7.2.tar.gz)
+
+### Federator Backends
+* Assembly containing iWSN Federator, RS Federator and SNAA Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.federator-assembly-0.7.2-assembly.tar.gz)
+* iWSN Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.iwsn-federator-assembly-0.7.2.tar.gz)
+* RS Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.rs-federator-assembly-0.7.2.tar.gz)
+* SNAA Federator [tar.gz](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.snaa-federator-assembly-0.7.2.tar.gz)
+
+### Sources
+* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.7.2) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.7.2)
 
 ## Release 0.7.1 (20.06.2011)
 Mainly a milestone release for "internal" test of the new driver architecture. Please wait for the release of 0.7.2.
