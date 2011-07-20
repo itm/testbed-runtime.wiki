@@ -24,5 +24,6 @@ Testbed Runtime ships with clients that allow users to conduct experiments on an
 Please also check out the [WiseUI](http://github.com/itm/wiseui) project which aims to provide a Web-based user interface for WISEBED (currently under heavy development).
 
 ## Documentation
+* [[Frequently Asked Questions]]
 * [[Installation]]
 * [[Configuration]]
