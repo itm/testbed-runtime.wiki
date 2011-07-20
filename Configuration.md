@@ -1,10 +1,10 @@
 The configuration of Testbed Runtime is non-trivial, therefore we provide some scenarios to illustrate the usage of the configuration files. Please feel free to improve, fix or remove outdated documentation!
 
 ## Personal Desktop Testbed
-**TODO: Write Me!**
+**TODO:** Write Me!
 
 ## Small Scale Testbed
-**This description needs improvement such as inlined configuration files and explanations of them!**
+**TODO:** This description needs improvement such as inlined configuration files and explanations of them!
 ### Scenario
 The scenario contains a small-sized testbed in which all wireless sensor nodes are attached to the testbed server that exhibits the testbed to the internet as show below:
 
