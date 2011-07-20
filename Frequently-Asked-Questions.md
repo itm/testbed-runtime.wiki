@@ -1,4 +1,5 @@
 ## How Can I Customize the Logging Behavior?
+Please see [[Customizing Logging]].
 
 ## I Think I Found a Bug, Where Can I Post It?
 In the [issue tracker](https://github.com/itm/testbed-runtime/issues). Please make sure to check the existing issues so that issues are not posted twice.
