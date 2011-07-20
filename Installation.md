@@ -10,6 +10,8 @@ lib/
 logs/
 ```
 
+The directory ```bin``` contains startup scripts for various platforms (see below for more information on how to run Testbed Runtime). The ```conf``` directory contains all configuration files (both of the wrapper scripts as well as the Testbed Runtime services). ```lib``` contains native libraries and the actual Testbed Runtime implementation as .jar files. If using the startup scripts in ```bin``` all log output is written to the ```logs``` subdirectory.
+
 ## Configuration
 Please see the [[Configuration]] Wiki page for an extensive documentation on how to configure Testbed Runtime for your testbed.
 
@@ -31,4 +33,3 @@ bin/tr.snaa-linux-x86-32 install
 ```
 
 which will (in this example) create a symbolic link inside the ```/etc/init.d/``` directory for your current runlevel. The wrapper scripts are based on the [Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/german/download.jsp) by Tanuki Software and provide extensive configuration possibilites such as automatic restart, email notifications, logging customization and more. Please see their [documentation](http://wrapper.tanukisoftware.com/doc/german/properties.html) for more information on how to configure the wrapper scripts.
-
