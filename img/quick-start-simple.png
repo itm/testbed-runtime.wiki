@@ -1,0 +1,102 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  
+  
+
+  
+
+
+  
+
+  <head>
+    <title>
+      Attachment – Testbed Runtime
+    </title>
+        <link rel="search" href="/projects/testbed-runtime/search" />
+        <link rel="help" href="/projects/testbed-runtime/wiki/TracGuide" />
+        <link rel="alternate" href="/projects/testbed-runtime/raw-attachment/wiki/QuickStartTestbedProviderSimple/quick-start-simple.png" type="image/png; charset=utf-8" title="Original Format" />
+        <link rel="up" href="/projects/testbed-runtime/wiki/QuickStartTestbedProviderSimple" title="QuickStartTestbedProviderSimple" />
+        <link rel="start" href="/projects/testbed-runtime/wiki" />
+        <link rel="stylesheet" href="/projects/testbed-runtime/chrome/common/css/trac.css" type="text/css" /><link rel="stylesheet" href="/projects/testbed-runtime/chrome/common/css/code.css" type="text/css" />
+        <link rel="shortcut icon" href="/projects/testbed-runtime/chrome/common/trac.ico" type="image/x-icon" />
+        <link rel="icon" href="/projects/testbed-runtime/chrome/common/trac.ico" type="image/x-icon" />
+      <link type="application/opensearchdescription+xml" rel="search" href="/projects/testbed-runtime/search/opensearch" title="Search Testbed Runtime" />
+    <script type="text/javascript" src="/projects/testbed-runtime/chrome/common/js/jquery.js"></script><script type="text/javascript" src="/projects/testbed-runtime/chrome/common/js/trac.js"></script><script type="text/javascript" src="/projects/testbed-runtime/chrome/common/js/search.js"></script>
+    <!--[if lt IE 7]>
+    <script type="text/javascript" src="/projects/testbed-runtime/chrome/common/js/ie_pre7_hacks.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+    <div id="banner">
+      <div id="header">
+        <a id="logo" href="https://www.itm.uni-luebeck.de/projects/testbed-runtime/"><img src="https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/testbed-runtime-logo.png" alt="Testbed Runtime" height="100" width="490" /></a>
+      </div>
+      <form id="search" action="/projects/testbed-runtime/search" method="get">
+        <div>
+          <label for="proj-search">Search:</label>
+          <input type="text" id="proj-search" name="q" size="18" value="" />
+          <input type="submit" value="Search" />
+        </div>
+      </form>
+      <div id="metanav" class="nav">
+    <ul>
+      <li class="first"><a href="/projects/testbed-runtime/login">Login</a></li><li><a href="/projects/testbed-runtime/prefs">Preferences</a></li><li><a href="/projects/testbed-runtime/wiki/TracGuide">Help/Guide</a></li><li class="last"><a href="/projects/testbed-runtime/about">About Trac</a></li>
+    </ul>
+  </div>
+    </div>
+    <div id="mainnav" class="nav">
+    <ul>
+      <li class="first active"><a href="/projects/testbed-runtime/wiki">Wiki</a></li><li><a href="/projects/testbed-runtime/timeline">Timeline</a></li><li><a href="/projects/testbed-runtime/roadmap">Roadmap</a></li><li><a href="/projects/testbed-runtime/report">View Tickets</a></li><li class="last"><a href="/projects/testbed-runtime/search">Search</a></li>
+    </ul>
+  </div>
+    <div id="main">
+      <div id="ctxtnav" class="nav">
+        <h2>Context Navigation</h2>
+          <ul>
+              <li class="last first"><a href="/projects/testbed-runtime/wiki/QuickStartTestbedProviderSimple">Back to QuickStartTestbedProviderSimple</a></li>
+          </ul>
+        <hr />
+      </div>
+    <div id="content" class="attachment">
+        <h1><a href="/projects/testbed-runtime/wiki/QuickStartTestbedProviderSimple">QuickStartTestbedProviderSimple</a>: quick-start-simple.png</h1>
+        <table id="info" summary="Description">
+          <tbody>
+            <tr>
+              <th scope="col">
+                File quick-start-simple.png, <span title="87895 bytes">85.8 KB</span>
+                (added by bimschas,  <a class="timeline" href="/projects/testbed-runtime/timeline?from=2010-10-06T17%3A32%3A39%2B0200&amp;precision=second" title="2010-10-06T17:32:39+0200 in Timeline">10 months</a> ago)
+              </th>
+            </tr>
+            <tr>
+              <td class="message searchable">
+                <p>
+Overview of the simple quickstart scenario
+</p>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="preview" class="searchable">
+    <div class="image-file"><img src="/projects/testbed-runtime/raw-attachment/wiki/QuickStartTestbedProviderSimple/quick-start-simple.png" alt="quick-start-simple.png" /></div>
+        </div>
+    </div>
+    <div id="altlinks">
+      <h3>Download in other formats:</h3>
+      <ul>
+        <li class="last first">
+          <a rel="nofollow" href="/projects/testbed-runtime/raw-attachment/wiki/QuickStartTestbedProviderSimple/quick-start-simple.png">Original Format</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+    <div id="footer" lang="en" xml:lang="en"><hr />
+      <a id="tracpowered" href="http://trac.edgewall.org/"><img src="/projects/testbed-runtime/chrome/common/trac_logo_mini.png" height="30" width="107" alt="Trac Powered" /></a>
+      <p class="left">
+        Powered by <a href="/projects/testbed-runtime/about"><strong>Trac 0.11.6</strong></a><br />
+        By <a href="http://www.edgewall.org/">Edgewall Software</a>.
+      </p>
+      <p class="right">Visit the Trac open source project at<br /><a href="http://trac.edgewall.org/">http://trac.edgewall.org/</a></p>
+    </div>
+  </body>
+</html>
