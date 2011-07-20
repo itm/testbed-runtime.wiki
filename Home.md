@@ -27,3 +27,4 @@ Please also check out the [WiseUI](http://github.com/itm/wiseui) project which a
 * [[Frequently Asked Questions]]
 * [[Installation]]
 * [[Configuration]]
+* [[Design Documents]]
