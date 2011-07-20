@@ -147,3 +147,4 @@ The RS is here configured to use an inmemory "persistence" layer (see persistenc
 For detailed information on configuring and starting the reservation system, as well as on other persistence layers such as JPA or Google Calendar, please see [[Reservation System]].
 
 ## Federated Testbeds
+**TODO:** Write Me!
