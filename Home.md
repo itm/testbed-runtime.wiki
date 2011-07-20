@@ -6,7 +6,7 @@
 
 ## News
 ### 19.07.2011 Release of Testbed Runtime 0.7.2
-Implemented ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers``` based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7.2]]!
+Implements ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7.2]]!
 ### 20.06.2011 Release of Testbed Runtime 0.7.1
 Mainly a milestone release for "internal" test of the new driver architecture. Please wait for the release of 0.7.2.
 
