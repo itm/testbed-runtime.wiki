@@ -1,3 +1,5 @@
+This Wiki page shall serve as a collaborative point for all questions regarding the development of components, features and bugfixes for Testbed Runtime. Please feel free to add, fix or remove outdated documentation!
+
 ## Where Can I Find What?
 Over time we streamlined and are still in the process of streamlining the Testbed Runtime code base. This means that we already swapped out several parts of the code base to their own individual top level project. This may have hapened due to the fact that it simply makes sense to have develop these artifacts independently from Testbed Runtime or to avoid circular dependencies. As of the time of writing this, Testbed Runtime uses several self-developments in other top level projects such as:
 
