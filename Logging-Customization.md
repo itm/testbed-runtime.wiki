@@ -1,1 +1,2 @@
-TODO: Write Me!
+All Testbed Runtime "executables" (i.e. iWSN, RS and SNAA executable JARs) use the helper method [Logging.setLoggingDefaults()](https://github.com/itm/itm-utils/blob/master/src/main/java/de/uniluebeck/itm/tr/util/Logging.java#L49) from the [itm-utils](https://github.com/itm/itm-utils/) project to set a default Log4J Logger and PatternLayout. Per default the log level is being set to ```Level.DEBUG```. Depending on the startup parameters that are being passed to the executable (```-v``` for "verbose" or ```-l TRACE/DEBUG/INFO/WARN/ERROR``` for setting the level explicitly, cf. ```tr.iwsn.conf```, ```tr.rs.conf```, ```tr.snaa.conf``` in the assembly package) the log level is being set to the selected level afterwards.
+
