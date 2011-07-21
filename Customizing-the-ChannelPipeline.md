@@ -26,3 +26,138 @@ where the file dlestxetx.xml contains the following:
     <handler factory="dlestxetx-framing" />
 </itm-netty-handlerstack>
 ```
+
+## Which Channel Handlers Are Supported?
+You can retrieve the list of supported channel handlers along with a description of their functionality and the configuration parameters supported/mandatory by invoking the method ```WSN.getSupportedChannelHandlers()```. Using the ```get-supported-channelhandlers``` script of the [[Experimentation Scripts]] assembly you would run e.g.:
+
+```
+./get-supported-channelhandlers testbed.properties testbed.properties urn:wisebed:uzl1:,93594FEB096BD755777ED960DDEA1A0A
+```
+
+which results in the following output (as of the time writing this):
+
+```
+ChannelHandler {
+	name="isense-otap"
+	description="The module implements over-the-air-programming (OTAP) functionality to program a set of iSense nodes from coalesenses wirelessly. The nodes must be in single-hop range of the node that is connected to this pipeline. The connected sensor must have iSerAerial functionality enabled while the to-be-programmed devices must be OTAP-capable. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-over-the-air-programming-Protocol."
+	configurationOptions={
+		key="timeoutMultiplier", description="(short, optional, default=1000)"
+		key="maxRerequests", description="(short, optional, default=30)"
+		key="timeunit", description="(int, optional, default=MILLISECONDS)"
+		key="threadCount", description="(int, optional, default=10)"
+		key="deviceTimeout", description="(int, optional, default=160*presenceDetectInterval)"
+		key="presenceDetectInterval", description="(int, optional, default=2000)"
+	}
+}
+ChannelHandler {
+	name="iseraerial-packet"
+	description=""
+	configurationOptions={}
+}
+ChannelHandler {
+	name="iseraerial-packet-encoder"
+	description="The protocol encoder implements the iSerAerial protocol used by the iSense sensor nodes from coalesenses. The protocol is used on the serial interface between a PC and a sensor node. Any iSerAerial packet sent to the sensor node will be transmitted via the node's radio interface. Any packet received by the node via the radio interface is sent via the serial interface to the PC. Also see https://github.com/itm/netty-handlerstack/wiki/ISerAerial-Protocol-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="isense-packet-downstream-decoder"
+	description="Decodes a downstream ChannelBuffer packet to an de.uniluebeck.itm.netty.handlerstack.isense.ISensePacketinstance. An ISensePacket is a simple wrapper that exposes a packet as a pair of packet type (first byte of the packet) and packet payload (remaining bytes of the packet) and is used internally in various handlers. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="length-field-prepender"
+	description="An encoder that prepends the length of the message. The length value is prepended as a binary form. It is encoded in either big endian or little endian depending on the default ByteOrder of the current ChannelBufferFactory. See http://docs.jboss.org/netty/3.2/api/org/jboss/netty/handler/codec/frame/LengthFieldPrepender.html"
+	configurationOptions={
+		key="lengthFieldLength", description="(int) the length of the prepended length field. Only 1, 2, 3, 4, and 8 are allowed."
+		key="lengthIncludesLengthFieldLength", description="(boolean) if true, the length of the prepended length field is added to the value of the prepended length field."
+	}
+}
+ChannelHandler {
+	name="isense-packet"
+	description=""
+	configurationOptions={}
+}
+ChannelHandler {
+	name="isense-packet-upstream-encoder"
+	description="Encodes an upstream packet of type de.uniluebeck.itm.netty.handlerstack.isense.ISensePacket to a ChannelBuffer instance. An ISensePacket is a simple wrapper that exposes a packet as a pair of packet type (first byte of the packet) and packet payload (remaining bytes of the packet) and is used internally in various handlers. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="length-field-based-frame-decoder"
+	description="A decoder that splits the received ChannelBuffers dynamically by the value of the length field in the message. See http://docs.jboss.org/netty/3.2/api/org/jboss/netty/handler/codec/frame/LengthFieldBasedFrameDecoder.html."
+	configurationOptions={
+		key="lengthAdjustment", description="(int, optional, default=0) the compensation value to add to the value of the length field"
+		key="initialBytesToStrip", description="(int, optional, default=0) the number of first bytes to strip out from the decoded frame"
+		key="lengthFieldLength", description="(int) the length of the length field"
+		key="lengthFieldOffset", description="(int) the offset of the length field"
+		key="maxFrameLength", description="(int) the maximum length of the frame. If the length of the frame is greater than this value, TooLongFrameException will be thrown."
+	}
+}
+ChannelHandler {
+	name="dlestxetx-framing"
+	description="Both dlestxetx-framing-decoder and dlestxetx-framing-encoder. Also see https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="discard"
+	description="Discards upstream and downstream messages"
+	configurationOptions={
+		key="discardUpstream", description="(optional, boolean, default=true) if true all upstream messages are discarded"
+		key="discardDownstream", description="(optional, boolean, default=true) if true all downstream messages are discarded"
+	}
+}
+ChannelHandler {
+	name="iseraerial-packet-decoder"
+	description="The protocol decoder implements the iSerAerial protocol used by the iSense sensor nodes from coalesenses. The protocol is used on the serial interface between a PC and a sensor node. Any iSerAerial packet sent to the sensor node will be transmitted via the node's radio interface. Any packet received by the node via the radio interface is sent via the serial interface to the PC. Also see https://github.com/itm/netty-handlerstack/wiki/ISerAerial-Protocol-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="dlestxetx-framing-decoder"
+	description="Unwraps a ChannelBuffer instance that is wrapped with DLE STX (0x10 0x02) and DLE ETX (0x10 0x03) and does byte unstuffing (i.e. bytes of value DLE that were escaped with another DLE have the escape character removed. Also See https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="isense-packet-encoder"
+	description="Encodes a downstream packet of type de.uniluebeck.itm.netty.handlerstack.isense.ISensePacket to a ChannelBuffer instance. An ISensePacket is a simple wrapper that exposes a packet as a pair of packet type (first byte of the packet) and packet payload (remaining bytes of the packet) and is used internally in various handlers. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="logging-handler"
+	description="A handler that logs packets passing through using a SLF4J logger."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="fixed-length-frame-decoder"
+	description="A decoder that splits the received ChannelBuffers into a fixed number of bytes. See http://docs.jboss.org/netty/3.2/api/org/jboss/netty/handler/codec/frame/FixedLengthFrameDecoder.html."
+	configurationOptions={
+		key="frameLength", description="(int) the number of bytes of an individual frame"
+	}
+}
+ChannelHandler {
+	name="isense-ishell-interpreter"
+	description="The purpose of this module is to enable controlling the behavior of iSense sensor nodes from coalesenses that are attached, e.g. via a serial connection to a PC. Currently it is only possible to set the channel used by the wireless interface. Also see: https://github.com/itm/netty-handlerstack/wiki/ISense-iShell-Interpreter."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="dlestxetx-framing-encoder"
+	description="Wraps an incoming ChannelBuffer with DLE STX (0x10 0x02) and DLE ETX (0x10 0x03) and does byte stuffing inside the ChannelBuffer (i.e. escape every DLE with another DLE). Also see https://github.com/itm/netty-handlerstack/wiki/DLESTXETX-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="base64-decoder"
+	description="Decodes a Base64-encoded ChannelBuffer or US-ASCII String into a ChannelBuffer. Seehttp://docs.jboss.org/netty/3.2/api/org/jboss/netty/handler/codec/base64/Base64Decoder.html."
+	configurationOptions={}
+}
+ChannelHandler {
+	name="base64-encoder"
+	description="Encodes a ChannelBuffer into a Base64-encoded ChannelBuffer. See http://docs.jboss.org/netty/3.2/api/org/jboss/netty/handler/codec/base64/Base64Encoder.html."
+	configurationOptions={
+		key="breakLines", description="(boolean)"
+	}
+}
+ChannelHandler {
+	name="isense-packet-decoder"
+	description="Decodes an upstream ChannelBuffer packet to an de.uniluebeck.itm.netty.handlerstack.isense.ISensePacketinstance. An ISensePacket is a simple wrapper that exposes a packet as a pair of packet type (first byte of the packet) and packet payload (remaining bytes of the packet) and is used internally in various handlers. Also see https://github.com/itm/netty-handlerstack/wiki/ISense-Framing-Decoder-Encoder."
+	configurationOptions={}
+}
+```
