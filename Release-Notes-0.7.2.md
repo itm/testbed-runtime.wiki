@@ -1,4 +1,4 @@
-## Support for WSN.setChannelPipeline() and WSN.getSupportedChannelHandlers()
+## Customizable Message Preprocessing (setChannelPipeline())
 
 ## New Device Drivers Integrated
 
