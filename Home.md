@@ -8,7 +8,8 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 
 ## News
 ### 19.07.2011 Release of Testbed Runtime 0.7.2
-Implements ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture. Also, this release contains a lot of bugfixes and improvements to the existing code base! Grab your copy from the [[Downloads]] page and read the [[Release Notes 0.7.2]]!
+Featuring the implementation of ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture, preliminary OTAP support and lots of other stuff! Please checkout out the [[Release Notes 0.7.2]] and grab your copy from the [[Downloads]] page!
+
 ### 20.06.2011 Release of Testbed Runtime 0.7.1
 Mainly a milestone release for "internal" test of the new driver architecture. Please wait for the release of 0.7.2.
 
