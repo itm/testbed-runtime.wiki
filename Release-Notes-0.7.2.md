@@ -7,3 +7,13 @@ Using the new channel pipeline customization features you can configure the OTAP
 ## New Device Drivers Integrated
 Testbed Runtime 0.7.2 is now based on the new and improved driver architecture ([wsn-device-drivers](https://github.com/itm/wsn-device-drivers)) which provides cleaner, more up-to-date interfaces and makes it a lot easier to develop drivers for other sensor nodes architectures.
 
+## New Script in the Experimentation Scripts Assembly
+
+ * ```send``` and ```send-protobuf``` to send a binary message to an individual node or multiple nodes at once
+ * ```set-channel-pipeline``` to set a nodes channel pipeline
+ * ```get-supported-channelhandlers``` to retrieve the list of supported channel handlers for the channel pipeline
+
+Check out [[Experimentation Scripts]] for more detailed information!
+
+## Improved Logging Customization
+Logging behaviour can now be customized by passing a Log4J configuration file to the JVM when starting Testbed Runtime. Please see [[Logging Customization]] for more detailed information!
