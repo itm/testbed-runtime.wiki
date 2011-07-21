@@ -17,3 +17,6 @@ Check out [[Experimentation Scripts]] for more detailed information!
 
 ## Improved Logging Customization
 Logging behaviour can now be customized by passing a Log4J configuration file to the JVM when starting Testbed Runtime. Please see [[Logging Customization]] for more detailed information!
+
+## Lots of Issues Resolved
+For the full list of issues that were resolved please check out the [issues of milestone 0.7.2](https://github.com/itm/testbed-runtime/issues?milestone=2&state=closed). As the previous release 0.7.1 was not publicly announced as we used it internally only please also check out the [issues of milestone 0.7.1](https://github.com/itm/testbed-runtime/issues?milestone=1&state=closed).
