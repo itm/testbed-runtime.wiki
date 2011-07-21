@@ -162,4 +162,4 @@ ChannelHandler {
 }
 ```
 
-Testbed Runtime includes all protocols and handlers registered in the ```ProtocolCollection``` class of the [netty-handlerstack](https://github.com/itm/netty-handlerstack) project. If you need additional handlers, find bugs in the existing handlers or just want to check out how they work please go to the project homepage.
+Testbed Runtime includes all protocols and handlers registered in the [ProtocolCollection](https://github.com/itm/netty-handlerstack/blob/master/protocol-collection/src/main/java/de/uniluebeck/itm/netty/handlerstack/protocolcollection/ProtocolCollection.java) class of the [netty-handlerstack](https://github.com/itm/netty-handlerstack) project. If you need additional handlers, find bugs in the existing handlers or just want to check out how they work please go to the project homepage.
