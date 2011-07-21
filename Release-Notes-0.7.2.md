@@ -1,7 +1,9 @@
 ## Customizable Message Preprocessing (WSN.setChannelPipeline())
 The methods ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` are now fully implemented! This allows you to customize a protocol stack in the backend for each node individually. This may simply be to deactivate message (de)framing, set a different message (de)framing, add OTAP functionality and more! Please read [[Customizing the ChannelPipeline]] for a more detailed explanation.
 
-## New Device Drivers Integrated
+## Preliminary OTAP Support
+Using the new channel pipeline customization features you can configure the OTAP implementation of [netty-handlerstack](https://github.com/itm/netty-handlerstack) into Testbed Runtimes backend. By sending a serialized XML-based request packet the handler will start and manage the OTAP process and send back a serialized XML-based response after finishing. Please stay tuned for a more detailed explanation of this!
 
-## Changes for Developers
+## New Device Drivers Integrated
+Testbed Runtime 0.7.2 is now based on the new and improved driver architecture ([wsn-device-drivers](https://github.com/itm/wsn-device-drivers)) which provides cleaner, more up-to-date interfaces and makes it a lot easier to develop drivers for other sensor nodes architectures.
 
