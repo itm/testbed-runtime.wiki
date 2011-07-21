@@ -1,8 +1,8 @@
 ### I Can't See any Messages
 Testbed Runtime by default uses a deframing algorithm in its backend that does packetizing from the UARTs stream into individual packets based on some framing mechanism. If you don't see any output being generated that may be due to the fact that the wrong deframing algorithm is currently configured for your sensor nodes application (and operating system) in the testbeds *ChannelPipeline*. Please see [[Customizing the ChannelPipeline]] for more information on this.
 
-### How To Use Serial Port Autodetection?
-Please see this [mailing list message](http://www.itm.uni-luebeck.de/pipermail/testbed-runtime-users/2010-October/000002.html).
+### How Can I Use Serial Port Autodetection?
+Please see [[Serial Port Autodetection]].
 
 ### How Can I Customize the Logging Behavior?
 Please see [[Logging Customization]].
