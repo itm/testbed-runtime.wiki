@@ -12,4 +12,4 @@ Users can override default logging behaviour by passing the parameter ```-Dlog4j
 The same can be achieved by placing your ```log4j.properties``` file in the classpath. In this case it will be loaded automatically.
 
 ## Customizing the Behaviour of the Wrapper Service
-The assembly ships with the wrapper services of [Java Service Wrapper](http://wrapper.tanukisoftware.com) from Tanuki Software. Many additional settings can be made in the configuration files of the wrapper ```conf/tr.iwsn.conf```, ```conf/tr.rs.conf``` and ```conf/tr.snaa.conf```.
+The assembly ships with the wrapper services of [Java Service Wrapper](http://wrapper.tanukisoftware.com) from Tanuki Software. Many additional settings can be made in the configuration files of the wrapper ```conf/tr.iwsn.conf```, ```conf/tr.rs.conf``` and ```conf/tr.snaa.conf```. Please see the [Java Service Wrapper](http://wrapper.tanukisoftware.com) homepage for a comprehensive documentation.
