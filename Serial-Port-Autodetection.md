@@ -19,7 +19,9 @@ XBQTCNPG, /dev/ttyUSB5, telosb
 So, as you can see it is easy to identify Telos B nodes as they have a unique ID in the first column. Pacemates and iSense node are also easy to identify as our device drivers (see [3]) can query the MAC address of the node by using hardware functionality. Unfortunately, this does not work for Telos B nodes. So, you can configure your ```tr.iwsn-testbed.xml``` file as follows:
 
 ```
-<ns2:testbed xmlns:ns2="http://itm.uniluebeck.de/tr/xml" xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml" xmlns:ns3="http://itm.uniluebeck.de/tr/runtime/portalapp/xml">
+<ns2:testbed xmlns:ns2="http://itm.uniluebeck.de/tr/xml"
+    xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml"
+    xmlns:ns3="http://itm.uniluebeck.de/tr/runtime/portalapp/xml">
   <nodes id="testbeduzl01.itm.uni-luebeck.de">
     // ...
     <applications>
