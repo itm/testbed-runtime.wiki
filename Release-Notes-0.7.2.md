@@ -4,6 +4,9 @@ The methods ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandler
 ## Preliminary OTAP Support
 Using the new channel pipeline customization features you can configure the OTAP implementation of [netty-handlerstack](https://github.com/itm/netty-handlerstack) into Testbed Runtimes backend. By sending a serialized XML-based request packet the handler will start and manage the OTAP process and send back a serialized XML-based response after finishing. Please stay tuned for a more detailed explanation of this!
 
+## Documentation Fully Migrated to github
+I finally managed to move all documentation to github. As the Wiki can be virtually edited by everyone I hope this will lead to an improved collaborative documentation!
+
 ## New Device Drivers Integrated
 Testbed Runtime 0.7.2 is now based on the new and improved driver architecture ([wsn-device-drivers](https://github.com/itm/wsn-device-drivers)) which provides cleaner, more up-to-date interfaces and makes it a lot easier to develop drivers for other sensor nodes architectures.
 
