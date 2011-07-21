@@ -1,0 +1,3 @@
+The Debugging GUI Client is a small Java Swing-based tool that served as a debugging helper for the WISEBED APIs at the beginning of the Testbed Runtime project. Currently, it is not really up to date with the development of the WISEBED APIs. However, it compiles and most of the API functions are still supported. Below is a screenshot that gives you an impression on what it can do for you:
+
+[[img/screenshot-debugging-gui-client.png]]
