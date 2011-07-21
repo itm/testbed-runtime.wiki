@@ -4,8 +4,6 @@ The method ```WSN.getSupportedChannelHandlers()``` provides the user with a poss
 
 The implementation of this concept in Testbed Runtime is based on the [JBoss Netty](http://jboss.org/netty) asynchronous event-driven network application framework. All protocols are implemented as reusable components inside the [netty-handlerstack](https://github.com/itm/netty-handlerstack) project.
 
-Some of the use cases possible with a customizable channel pipeline are discussed below.
-
 ## Receiving Plain Data
 By setting an empty channel pipeline no preprocessing is done in the testbeds backend. All data that is being written to the serial connection by the sensor node is directly sent to the testbed client application (i.e. the user) as is.
 
