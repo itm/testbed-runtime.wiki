@@ -20,4 +20,6 @@ gcaltestbed.path = /rs
 
 
 This code must be written in the file <https://github.com/itm/testbed-runtime/blob/master/doc/quick-start-simple/tr.rs-testbed.properties> replacing the default content.
+After you replaced this content, you simply start the RS by typing the command
+
 Please note that if you are building up a complex testbed (i.e. 1 server and N gateways) the RS must be ran ONLY on the main server.
