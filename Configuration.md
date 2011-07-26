@@ -144,7 +144,7 @@ The configuration file [doc/quick-start-complex/tr.rs-testbed.properties](http:/
 
 The RS is here configured to use an inmemory "persistence" layer (see persistence parameter) as it is the easiest for demonstration purposes.
 
-For detailed information on configuring and starting the reservation system, as well as on other persistence layers such as JPA or Google Calendar, please see [[Reservation System]].
+For detailed information on configuring and starting the reservation system, as well as on other persistence layers such as JPA or Google Calendar, please see [[Reservation System using a Google Calendar]].
 
 ## Federated Testbeds
 **TODO:** Write Me!
