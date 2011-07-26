@@ -1,0 +1,4 @@
+The **Reservation System (RS)** is the module responsible of managing different reservations of the nodes coming from different users to avoid conflicting reservations.
+It is possible to configure the RS to use a shared google calendar, so that reservations are shown on the calendar and the user can thus choose a suitable time interval to run his experiments.
+To setup this feature you simply need a google account with access to the google calendar service.
+An example configuration file is shown here
