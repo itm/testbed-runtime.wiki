@@ -15,3 +15,6 @@ Yes, there is! Please see [[Mailing List]] for details.
 
 ### How Can I Contribute?
 Easily! The only thing you need is a github account and you're ready to go. If you want to contribute documentation please simply edit the Wiki. Please check [[Contributing]] for more information if you want to contribute code.
+
+### In the large scale testbed scenario, is it possible to use embedded systems like Alix as gateways?
+Sure it is! We tested the deployment of a small-scale testbed with 1 testbed server and 1 Alix acting as a gateway, with a few telosb nodes connected to it. We used the linux voyage distribution on our Alix, so if you use that one you should not have any problem. For details on installation and configuration, just follow the instructions, there is no difference in using an embedded system or a standard pc!
