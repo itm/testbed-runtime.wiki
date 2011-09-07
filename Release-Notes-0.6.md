@@ -44,6 +44,7 @@ If there are any questions or problems please send an e-mail to the [[Mailing Li
 
 ## Changes to Testbed Clients
 The most changes to the APIs reflect in the implementation of, e.g., the ```listen```-script shipped with Testbed Runtime. The old version (0.5.5) implemented the Controller API as follows:
+
 ```java
 ...
 Controller controller = new Controller() {
@@ -65,7 +66,9 @@ Controller controller = new Controller() {
 };
 ...
 ```
+
 Now, the new version looks like this:
+
 ```java
 ...
 Controller controller = new Controller() {
@@ -99,6 +102,7 @@ Controller controller = new Controller() {
 };
 ...
 ```
+
 Several things can be read from these code examples:
 1. Both ```receive()``` and ```receiveStatus()``` now receive a ```List``` instead of a ```Message``` resp. a ```RequestStatus``` object. 
 2. A differentiation between text messages and binary messages is now "missing". This means that the client has to do the interpretation of the binary data himself.
@@ -109,6 +113,7 @@ In the easiest case clients can change their implementations as indicated above 
 ## Changes for Testbed Providers
 ### iWSN Configuration
 Testbed providers need to update their configuration file of Testbed Runtime's iWSN implementation to get version 0.6 running correctly. The new configuration file for iwsn (in this case taken from UZL's testbed) looks as follows:
+
 ```xml
 ...
 <applications>
@@ -136,6 +141,7 @@ Testbed providers need to update their configuration file of Testbed Runtime's i
 </applications>
 ...
 ```
+
 The only new thing is the XML tag ```<snaaendpointurl>``` that points to the SNAA system's endpoint URL. This value is returned if a client calls ```SessionManagement.getConfiguration()```.
 
 ### Federator
@@ -143,6 +149,7 @@ The federator implementation has also been updated to work with the new APIs. Be
 
 ### Limiting Message Rate at the Gateways
 We experienced problems if an experimenter deployed an application to a node that outputs a lot of messages per second so that the backend could not deliver them in time and the overall system performance went down. Therefore the additional configuration parameter ```<maximummessagerate>``` can be given to the device configuration in ```tr.iwsn-testbed.xml``` that limits the nodes' message rate:
+
 ```xml
 ...
 <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp">
@@ -154,6 +161,7 @@ We experienced problems if an experimenter deployed an application to a node tha
 </application>
 ...
 ```
+
 If the gateway drops messages it will send a notification to the ```Controller.receiveNotification()``` method so that the user gets notified of this.
 
 ## Full List of Changes and Bugfixes
