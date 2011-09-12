@@ -59,7 +59,7 @@ Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wise
 ```
 
 ## free
-Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
+Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
 
 ### Usage
 ```
@@ -71,6 +71,8 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 
 ## list-node-urns
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork()), parses the returned WiseML, extracts and prints all node-urns.
+
 ### Usage
 ```
 ./list-node-urns PROPERTIES_FILE [NODE_TYPES]
@@ -81,6 +83,8 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 
 ## list-nodes
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork()), parses the returned WiseML, extracts and prints information about all nodes.
+
 ### Usage
 ```
 ./list-nodes PROPERTIES_FILE [NODE_TYPES]
@@ -91,6 +95,8 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 
 ## listen
+Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/Controller.html) on the local host and connects to the running experiment. Prints out all data and notifications received.
+
 ### Usage
 ```
 ./listen PROPERTIES_FILE SECRET_RESERVATION_KEYS
@@ -101,6 +107,8 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 
 ## reserve
+Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData)) to make a reservation with the given arguments.
+
 ### Usage
 ```
 ./reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
