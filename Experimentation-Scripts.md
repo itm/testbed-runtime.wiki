@@ -165,7 +165,7 @@ The parameter ```CONFIG_FILE``` contains an XML description of the protocol stac
 The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
 
 ## get-supported-channelhandlers
-Calls [WSN.getSupportedChannelHandlers](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers()) and pretty-prints the returned data.
+Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers()) and pretty-prints the returned data.
 ### Usage
 ```
 ./get-supported-channelhandlers PROPERTIES_FILE SECRET_RESERVATION_KEYS
