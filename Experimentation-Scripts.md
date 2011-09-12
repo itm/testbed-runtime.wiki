@@ -1,10 +1,10 @@
-Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client]]. You can download the current version [here](https://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.tar.gz). Then, unpack it by running:
+Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client]]. You can download the current version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-current.tar.gz). Then, unpack it by running:
 
 ```
-tar xvzf tr.experimentation-scripts-0.7.tar.gz
+tar xvzf tr.experimentation-scripts-current.tar.gz
 ```
 
-The extracted directory ```tr.experimentation-scripts-0.7.1``` contains the following subdirectories:
+The extracted directory contains the following subdirectories:
 
 ```
 bin
