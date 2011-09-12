@@ -36,7 +36,7 @@ Lines 6 and 7 contain the users' credentials.
 The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional and are only used by the experimentation scripts ending on ```*-protobuf```. They use the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs.
 
 ## check-alive
-The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to check for a sensor nodes liveness.
+Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>)  to check for a sensor nodes liveness.
 ### Usage
 ```
 ./check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
@@ -47,6 +47,8 @@ The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to
 ```
 
 ## flash
+Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>) to reprogram devices.
+
 ### Usage
 ```
 ./flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
@@ -57,6 +59,8 @@ The ```check-alive``` script uses the method ```WSN.areNodesAlive()``` method to
 ```
 
 ## free
+Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
+
 ### Usage
 ```
 ./free PROPERTIES_FILE SECRET_RESERVATION_KEYS
