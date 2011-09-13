@@ -36,7 +36,7 @@ Lines 6 and 7 contain the users' credentials.
 The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional and are only used by the experimentation scripts ending on ```*-protobuf```. They use the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs.
 
 ## check-alive
-Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>)  to check for a sensor nodes liveness.
+Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>\))  to check for a sensor nodes liveness.
 ### Usage
 ```
 ./check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
@@ -47,7 +47,7 @@ Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wise
 ```
 
 ## flash
-Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>)) to reprogram devices.
+Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>\)) to reprogram devices.
 ### Usage
 ```
 ./flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
@@ -58,7 +58,7 @@ Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wise
 ```
 
 ## free
-Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
+Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>\)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
 ### Usage
 ```
 ./free PROPERTIES_FILE SECRET_RESERVATION_KEYS
@@ -69,7 +69,7 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 
 ## list-node-urns
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork()), parses the returned WiseML, extracts and prints all node-urns.
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
 ### Usage
 ```
 ./list-node-urns PROPERTIES_FILE [NODE_TYPES]
@@ -80,7 +80,7 @@ Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/refere
 ```
 
 ## list-nodes
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork()), parses the returned WiseML, extracts and prints information about all nodes.
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
 ### Usage
 ```
 ./list-nodes PROPERTIES_FILE [NODE_TYPES]
@@ -102,7 +102,7 @@ Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/ap
 ```
 
 ## reserve
-Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData)) to make a reservation with the given arguments.
+Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData\)) to make a reservation with the given arguments.
 ### Usage
 ```
 ./reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
@@ -113,7 +113,7 @@ Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wis
 ```
 
 ## reset
-Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#resetNodes(java.util.List<java.lang.String>)) to reset the nodes.
+Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#resetNodes(java.util.List<java.lang.String>\)) to reset the nodes.
 ### Usage
 ```
 ./reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
@@ -124,7 +124,7 @@ Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed
 ```
 
 ## show-wiseml
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork()) and pretty-prints the returned WiseML.
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)) and pretty-prints the returned WiseML.
 ### Usage
 ```
 ./show-wiseml PROPERTIES_FILE
@@ -135,7 +135,7 @@ Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/refere
 ```
 
 ## set-channel-pipeline
-Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>)) to configure the back ends channel pipeline.
+Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>\)) to configure the back ends channel pipeline.
 ### Usage
 ```
 ./set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [NODEURNS]
@@ -165,7 +165,7 @@ The parameter ```CONFIG_FILE``` contains an XML description of the protocol stac
 The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
 
 ## get-supported-channelhandlers
-Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers()) and pretty-prints the returned data.
+Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers(\)) and pretty-prints the returned data.
 ### Usage
 ```
 ./get-supported-channelhandlers PROPERTIES_FILE SECRET_RESERVATION_KEYS
