@@ -10,11 +10,11 @@ For your comfort the scripting environment is prepared with a number of classes 
 
 _Web Service API Binding Classes_
 
- * eu.wisebed.api.common.*
- * eu.wisebed.api.controller.*
- * eu.wisebed.api.rs.*
- * eu.wisebed.api.sm.*
- * eu.wisebed.api.wsn.*
+ * [eu.wisebed.api.common](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/common/package-summary.html).*
+ * [eu.wisebed.api.controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/package-summary.html).*
+ * [eu.wisebed.api.rs](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/package-summary.html).*
+ * [eu.wisebed.api.sm](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/package-summary.html).*
+ * [eu.wisebed.api.wsn](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/package-summary.html).*
 
 _Web Service Helpers_
 
