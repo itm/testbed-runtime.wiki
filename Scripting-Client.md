@@ -82,6 +82,6 @@ The BeanShellHelper class contains a set of static methods that make writing the
 
 See the [Scripting Client module source code](https://github.com/itm/testbed-runtime/tree/v0.7.2/clients/scripting-client) to get the most precise "documentation".
 
-## Examples
+## Example Scripts
 
 The best examples are to be found within scripts that are actually used on a daily basis. Therefore, please take a look at the [scripts](https://github.com/itm/testbed-runtime/tree/v0.7.2/assemblies/experimentation-scripts/src/main/assembly/scripts) in the [Experimentation Scripts](https://github.com/itm/testbed-runtime/tree/v0.7.2/assemblies/experimentation-scripts/) assembly. Please, also take a look at the corresponding [Wiki page](https://github.com/itm/testbed-runtime/wiki/Experimentation-Scripts).
