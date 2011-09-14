@@ -63,7 +63,7 @@ _Additional Helpers specifically for the Scripting Client_
 
 _Other Utility Classes_
 
- * de.uniluebeck.itm.tr.util.*
+ * [de.uniluebeck.itm.tr.util](http://itm.github.com/itm-utils/javadoc/v0.3.1/reference/de/uniluebeck/itm/tr/util/package-summary.html).*
  * de.itm.uniluebeck.tr.wiseml.WiseMLHelper
  * java.util.concurrent.TimeUnit
 
