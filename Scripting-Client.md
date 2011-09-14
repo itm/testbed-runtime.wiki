@@ -2,6 +2,34 @@ The Scripting Client provides an easy way to script interactions with the WISEBE
 
 For more information on how the Scripting Client works please check [its source code](https://github.com/itm/testbed-runtime/tree/master/clients/scripting-client) and the [[Experimentation Scripts]] assembly (download from [[Downloads]]) which basically is a collection of scripts for common experimentation tasks that are being executed by the Scripting Client.
 
+## Basic Usage
+
+The Scripting Client is being built to an executable jar file that you can start by executing:
+
+```
+java -jar tr.scripting-client-$VERSION-onejar.jar
+```
+
+### Command Line Parameters
+
+| Short | Long       | Arguments   | Comment                                                       | Optional |
+|-------|------------|-------------|---------------------------------------------------------------|----------|
+| f     | file       | $FILE       | The bean shell script to execute                              | false    |
+| p     | properties | $PROPERTIES | A .properties file with key/value pairs to pass to the script | false    |
+| v     | verbose    |             | Verbose logging output                                        | true     |
+| h     | help       |             | Print help                                                    | true     |
+
+The filename that is passed in the ```properties``` argument is expected to correspond to what is defined for the Java [Properties](http://download.oracle.com/javase/6/docs/api/java/util/Properties.html) class. Example:
+
+```
+testbed.snaa.endpointurl = http://wisebed.itm.uni-luebeck.de:8890/snaa
+testbed.rs.endpointurl   = http://wisebed.itm.uni-luebeck.de:8889/rs
+testbed.sm.endpointurl   = http://wisebed.itm.uni-luebeck.de:8888/sessions
+testbed.urnprefixes      = urn:wisebed:uzl1:
+```
+
+All properties will be set as environment variables in the JVM environment. This is basically the same effect as if starting the JVM with e.g., ```java -Dpropertyname=propertyvalue ...```. Please note that this can be done additionaly. This way (either through command line arguments to the JVM or through the properties file) you can pass arguments to your script.
+
 ## Environment
 
 ### Imported Classes
