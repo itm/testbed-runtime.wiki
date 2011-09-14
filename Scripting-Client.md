@@ -3,7 +3,10 @@ The Scripting Client provides an easy way to script interactions with the WISEBE
 For more information on how the Scripting Client works please check [its source code](https://github.com/itm/testbed-runtime/tree/master/clients/scripting-client) and the [[Experimentation Scripts]] assembly (download from [[Downloads]]) which basically is a collection of scripts for common experimentation tasks that are being executed by the Scripting Client.
 
 ## Environment
+
 ### Imported Classes
+
+For your comfort the scripting environment is prepared with a number of classes imports so that you don't have to import every class in every script yourself. Additional classes may still be imported, however.
 
 _Web Service API Binding Classes_
 
