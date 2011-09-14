@@ -69,6 +69,13 @@ _Other Utility Classes_
 
 Additionally to pre-imported packages there are some variables available to your script that are already initialized:
 
-| **Variable Name** | ** Class **      | **Description** |
-|-------------------|------------------|-----------------|
-| log               | org.slf4j.Logger | 
+| **Variable Name** | **Class**                                               | **Description**       |
+|-------------------|---------------------------------------------------------|-----------------------|
+| log               | org.slf4j.Logger                                        | Logging facility      |
+| helper            | de.uniluebeck.itm.wisebed.cmdlineclient.BeanShellHelper | Static helper methods |
+
+The BeanShellHelper class contains a set of static methods that make writing the scripts less cumbersome.
+
+## Examples
+
+The best examples are to be found within scripts that are actually used on a daily basis. Therefore, please take a look at the [scripts](https://github.com/itm/testbed-runtime/tree/v0.7.2/assemblies/experimentation-scripts/src/main/assembly/scripts) in the [Experimentation Scripts](https://github.com/itm/testbed-runtime/tree/v0.7.2/assemblies/experimentation-scripts/) assembly. Please, also take a look at the corresponding [Wiki page](https://github.com/itm/testbed-runtime/wiki/Experimentation-Scripts).
