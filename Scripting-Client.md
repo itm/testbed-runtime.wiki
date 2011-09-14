@@ -38,7 +38,7 @@ String snaaEndpointUrl = System.getProperty("testbed.snaa.endpointurl");
 
 ## Environment
 
-### Imported Classes
+### Pre-Imported Classes
 
 For your comfort the scripting environment is prepared with a number of classes imports so that you don't have to import every class in every script yourself. Additional classes may still be imported, however.
 
