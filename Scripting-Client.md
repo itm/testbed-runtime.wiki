@@ -64,3 +64,11 @@ _Other Utility Classes_
  * de.uniluebeck.itm.tr.util.*
  * de.itm.uniluebeck.tr.wiseml.WiseMLHelper
  * java.util.concurrent.TimeUnit
+
+### Pre-Initialized Variables
+
+Additionally to pre-imported packages there are some variables available to your script that are already initialized:
+
+| **Variable Name** | ** Class **      | **Description** |
+|-------------------|------------------|-----------------|
+| log               | org.slf4j.Logger | 
