@@ -28,7 +28,11 @@ testbed.sm.endpointurl   = http://wisebed.itm.uni-luebeck.de:8888/sessions
 testbed.urnprefixes      = urn:wisebed:uzl1:
 ```
 
-All properties will be set as environment variables in the JVM environment. This is basically the same effect as if starting the JVM with e.g., ```java -Dpropertyname=propertyvalue ...```. Please note that this can be done additionaly. This way (either through command line arguments to the JVM or through the properties file) you can pass arguments to your script.
+All properties will be set as environment variables in the JVM environment. This is basically the same effect as if starting the JVM with e.g., ```java -Dpropertyname=propertyvalue ...```. Please note that this can be done additionaly. This way (either through command line arguments to the JVM or through the properties file) you can pass arguments to your script. In the script itself you will then be able to read the arguments e.g., like this:
+
+```
+String snaaEndpointUrl = System.getProperty("testbed.snaa.endpointurl");
+```
 
 ## Environment
 
