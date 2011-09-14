@@ -1,10 +1,12 @@
-The Scripting Client provides an easy way to script interactions with the WISEBED Web Service APIs to e.g. automate experiments. It provides an executable JAR that takes a source file and basically passes it to a [BeanShell interpreter](http://www.beanshell.org/) to execute it. It additionally provides some environmental setup (i.e. importing packages, importing static helper functions, ...) before the script is executed, thereby giving the script access to these ressources. The scripts are being developed in a Java 1.4-like language (no generics supported!). The big advantage of the scripting client is that you can execute it whereever Java is installed and the only thing you practically need is shell access. You don't even have to compile the scripts as they're interpreted by the BeanShell interpreter.
+The Scripting Client provides an easy way to script interactions with the WISEBED Web Service APIs to e.g. automate experiments.
 
-For more information on how the Scripting Client works please check [its source code](https://github.com/itm/testbed-runtime/tree/master/clients/scripting-client) and the [[Experimentation Scripts]] assembly (download from [[Downloads]]) which basically is a collection of scripts for common experimentation tasks that are being executed by the Scripting Client.
+It consists of an executable JAR that takes a source file and passes it to a [BeanShell interpreter](http://www.beanshell.org/) instance for execution. Prior to execution some additional environment setup (i.e. importing packages, importing static helper functions, ...) is done (see details below).
+
+The scripts are being developed in a Java 1.4-like language (no generics supported!). The big advantage of the scripting client is that you can execute it whereever Java is installed and the only thing you practically need is shell access. You don't even have to compile the scripts as they're interpreted by the BeanShell interpreter.
 
 ## Basic Usage
 
-The Scripting Client is being built to an executable jar file that you can start by executing:
+The Scripting Client is an executable jar file that you can start by executing:
 
 ```
 java -jar tr.scripting-client-$VERSION-onejar.jar
@@ -75,6 +77,10 @@ Additionally to pre-imported packages there are some variables available to your
 | helper            | de.uniluebeck.itm.wisebed.cmdlineclient.BeanShellHelper | Static helper methods |
 
 The BeanShellHelper class contains a set of static methods that make writing the scripts less cumbersome.
+
+## Source
+
+See the [Scripting Client module source code](https://github.com/itm/testbed-runtime/tree/v0.7.2/clients/scripting-client) to get the most precise "documentation".
 
 ## Examples
 
