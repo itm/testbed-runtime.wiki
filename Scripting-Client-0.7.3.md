@@ -73,6 +73,8 @@ _Other Utility Classes_
  * java.util.concurrent.Future
  * java.util.concurrent.TimeUnit
 
+ * com.google.common.collect.*
+
 ### Pre-Initialized Variables
 
 Additionally to pre-imported packages there are some variables available to your script that are already initialized:
