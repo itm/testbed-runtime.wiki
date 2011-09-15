@@ -69,11 +69,11 @@ _Other Utility Classes_
  * [de.uniluebeck.itm.tr.util](http://itm.github.com/itm-utils/javadoc/v0.3.1/reference/de/uniluebeck/itm/tr/util/package-summary.html).*
  * de.itm.uniluebeck.tr.wiseml.WiseMLHelper
 
- * java.util.*
- * java.util.concurrent.Future
- * java.util.concurrent.TimeUnit
+ * [java.util](http://download.oracle.com/javase/6/docs/api/index.html?java/util/package-summary.html).*
+ * [java.util.concurrent.Future](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/Future.html)
+ * [java.util.concurrent.TimeUnit](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/TimeUnit.html)
 
- * com.google.common.collect.*
+ * [com.google.common.collect](http://docs.guava-libraries.googlecode.com/git-history/v9.0/javadoc/index.html?com/google/common/collect/package-summary.html).*
 
 ### Pre-Initialized Variables
 
