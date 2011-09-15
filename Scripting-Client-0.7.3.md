@@ -94,4 +94,4 @@ See the [Scripting Client module source code](https://github.com/itm/testbed-run
 
 ## Example Scripts
 
-The best examples are to be found within scripts that are actually used on a daily basis. Therefore, please take a look at the [scripts](https://github.com/itm/testbed-runtime/tree/v0.7.3/assemblies/experimentation-scripts/src/main/assembly/scripts) in the [Experimentation Scripts](https://github.com/itm/testbed-runtime/tree/v0.7.3/assemblies/experimentation-scripts/) assembly. Please, also take a look at the corresponding [Wiki page](https://github.com/itm/testbed-runtime/wiki/Experimentation-Scripts).
+The best examples are to be found within scripts that are actually used on a daily basis. Therefore, please take a look at the [scripts](https://github.com/itm/testbed-runtime/tree/v0.7.3/assemblies/experimentation-scripts/src/main/assembly/scripts) in the [Experimentation Scripts](https://github.com/itm/testbed-runtime/tree/v0.7.3/assemblies/experimentation-scripts/) assembly. Please, also take a look at [[Experimentation Scripts 0.7.3]].
