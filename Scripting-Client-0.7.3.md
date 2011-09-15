@@ -56,10 +56,6 @@ _Web Service Helpers_
  * eu.wisebed.testbed.api.rs.RSServiceHelper
  * eu.wisebed.testbed.api.snaa.helpers.SNAAServiceHelper
 
- * static eu.wisebed.testbed.api.wsn.WSNServiceHelper.*
- * static eu.wisebed.testbed.api.rs.RSServiceHelper.*
- * static eu.wisebed.testbed.api.snaa.helpers.SNAAServiceHelper.*
-
 _Additional Helpers specifically for the Scripting Client_
 
  * de.uniluebeck.itm.wisebed.cmdlineclient.*
