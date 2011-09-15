@@ -17,7 +17,7 @@ Mainly a milestone release for "internal" test of the new driver architecture. P
 Testbed Runtime ships with clients that allow users to conduct experiments on any WISEBED-compatible testbed.
 
 * [[Scripting Client]]
-* [[Experimentation Scripts]]
+* [[Experimentation Scripts 0.7.2]]
 * [[Debugging GUI Client]]
 
 Please also check out the [WiseUI](http://github.com/itm/wiseui) project which aims to provide a Web-based user interface for WISEBED (currently under heavy development).
