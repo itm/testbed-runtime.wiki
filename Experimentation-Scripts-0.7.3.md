@@ -35,151 +35,63 @@ Lines 6 and 7 contain the users' credentials.
 
 The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional. They are used by the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs. If these properties are set the usage of this unofficial API is tried first and, if this doesn't work, the Web Service-based API is tried.
 
-## check-alive
+## wb-are-nodes-alive
 Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>\))  to check for a sensor nodes liveness.
 ### Usage
 ```
-./check-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+./wb-are-nodes-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
 ```
 ### Example
 ```
-./check-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+./wb-are-nodes-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
 ```
 
-## flash
+## wb-are-nodes-alive
+Calls [SessionManagement.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#areNodesAlive(java.util.List<java.lang.String>, java.lang.String\))  to check for a sensor nodes liveness.
+### Usage
+```
+./wb-are-nodes-alive-sm PROPERTIES_FILE [NODEURNS]
+```
+### Example
+```
+./wb-are-nodes-alive-sm live.properties urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+```
+
+## wb-destroy-virtual-link
+TODO Write me!
+
+## wb-flash
 Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>\)) to reprogram devices.
 ### Usage
 ```
-./flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
+./wb-flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
 ```
 ### Example
 ```
-./flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+./wb-flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
 ```
 
-## free
+## wb-free
 Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>\)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
 ### Usage
 ```
-./free PROPERTIES_FILE SECRET_RESERVATION_KEYS
+./wb-free PROPERTIES_FILE SECRET_RESERVATION_KEYS
 ```
 ### Example
 ```
-./free live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+./wb-free live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
 ```
 
-## list-node-urns
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
-### Usage
-```
-./list-node-urns PROPERTIES_FILE [NODE_TYPES]
-```
-### Example
-```
-./list-node-urns live.properties isense,telosb
-```
-
-## list-nodes
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
-### Usage
-```
-./list-nodes PROPERTIES_FILE [NODE_TYPES]
-```
-### Example
-```
-./list-nodes live.properties isense,telosb
-```
-
-## listen
-Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/Controller.html) on the local host and connects to the running experiment. Prints out all data and notifications received.
-### Usage
-```
-./listen PROPERTIES_FILE SECRET_RESERVATION_KEYS
-```
-### Example
-```
-./listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
-```
-
-## reserve
-Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData\)) to make a reservation with the given arguments.
-### Usage
-```
-./reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
-```
-### Example
-```
-./reserve ../live.properties 30 10 urn:wisebed:uzl1:0xcbe4
-```
-
-## reset
-Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#resetNodes(java.util.List<java.lang.String>\)) to reset the nodes.
-### Usage
-```
-./reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
-```
-### Example
-```
-./reset live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
-```
-
-## show-wiseml
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)) and pretty-prints the returned WiseML.
-### Usage
-```
-./show-wiseml PROPERTIES_FILE
-```
-### Example
-```
-./show-wiseml live.properties
-```
-
-## set-channel-pipeline
-Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>\)) to configure the back ends channel pipeline.
-### Usage
-```
-./set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [NODEURNS]
-```
-###
-```
-./set-channel-pipeline live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 handlerchain.xml urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
-```
-
-### Arguments
-The parameter ```CONFIG_FILE``` contains an XML description of the protocol stack (i.e. the channel pipeline) that should be set for the individial node. An example of such a configuration can be seen below:
-
-```
-<itm-netty-handlerstack>
-    <handler factory="protocoly"/>
-    <handler factory="protocolx-encoder">
-        <option key="1" value="1"/>
-        <option key="2" value="2"/>
-    </handler>
-    <handler factory="protocolx-decoder">
-        <option key="11" value="11"/>
-        <option key="22" value="22"/>
-    </handler>
-</itm-netty-handlerstack>
-```
-
-The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
-
-The parameter ```NODEURNS``` can either be 1.) omitted, 2.) may contain a set of comma-separated node URNs or 3.) may contain the string "portal".
-
- 1. If the parameter is omitted the channel pipeline will be set on all reserved node URNs, i.e. each node has the same channel pipeline configuration but each node has its own channel pipeline.
- 2. If the parameter contains a set of node URNs only these node URNs will have their channel pipeline configured with the given configuration. Other nodes are left as they currently are.
- 3. If the string "portal" is passed as argument there will be one channel pipeline with that configuration on the portal server of the testbed through which the traffic of all nodes will be flowing.
-
-## get-supported-channelhandlers
+## wb-get-supported-channelhandlers
 Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers(\)) and pretty-prints the returned data.
 ### Usage
 ```
-./get-supported-channelhandlers PROPERTIES_FILE SECRET_RESERVATION_KEYS
+./wb-get-supported-channelhandlers PROPERTIES_FILE SECRET_RESERVATION_KEYS
 ```
 
 ### Example
 ```
-./get-supported-channelhandlers live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+./wb-get-supported-channelhandlers live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
 ```
 
 prints the supported channel handlers that can be configured into the backend by calling the ```set-channel-pipeline``` script. The ```name``` value in the example below corresponds to the value of the ```factory``` attribute of the ```handler``` tag in the XML configuration file of the ```set-channel-pipeline``` script (see above). The ```configurationOptions``` values correspond to what can be set as options in the corresponding ```handler``` tags.
@@ -208,4 +120,145 @@ ChannelHandler {
 	configurationOptions={}
 }
 ...
+```
+
+## wb-list-node-details
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
+### Usage
+```
+./wb-list-node-details PROPERTIES_FILE [NODE_TYPES]
+```
+### Example
+```
+./wb-list-node-details live.properties isense,telosb
+```
+
+## wb-list-node-urns
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
+### Usage
+```
+./wb-list-node-urns PROPERTIES_FILE [NODE_TYPES]
+```
+### Example
+```
+./wb-list-node-urns live.properties isense,telosb
+```
+
+## wb-list-reserved-node-details
+Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
+### Usage
+```
+./wb-list-node-details PROPERTIES_FILE SECRET_RESERVATION_KEY [NODE_TYPES]
+```
+### Example
+```
+./wb-list-node-details live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 isense,telosb
+```
+
+## wb-list-reserved-node-urns
+Calls [WSN.getNetwork()](WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
+### Usage
+```
+./wb-list-node-urns PROPERTIES_FILE SECRET_RESERVATION_KEY [NODE_TYPES]
+```
+### Example
+```
+./wb-list-node-urns live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 isense,telosb
+```
+
+## wb-listen
+Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/Controller.html) on the local host and connects to the running experiment. Prints out all data and notifications received.
+### Usage
+```
+./wb-listen PROPERTIES_FILE SECRET_RESERVATION_KEYS
+```
+### Example
+```
+./wb-listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+## wb-reserve
+Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData\)) to make a reservation with the given arguments.
+### Usage
+```
+./wb-reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
+```
+### Example
+```
+./wb-reserve ../live.properties 30 10 urn:wisebed:uzl1:0xcbe4
+```
+
+## wb-reset
+Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#resetNodes(java.util.List<java.lang.String>\)) to reset the nodes.
+### Usage
+```
+./wb-reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+```
+### Example
+```
+./wb-reset live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+```
+
+## wb-send
+TODO Write me!
+
+## wb-set-channel-pipeline
+Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>\)) to configure the back ends channel pipeline.
+### Usage
+```
+./wb-set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [NODEURNS]
+```
+###
+```
+./wb-set-channel-pipeline live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 handlerchain.xml urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
+### Arguments
+The parameter ```CONFIG_FILE``` contains an XML description of the protocol stack (i.e. the channel pipeline) that should be set for the individial node. An example of such a configuration can be seen below:
+
+```
+<itm-netty-handlerstack>
+    <handler factory="protocoly"/>
+    <handler factory="protocolx-encoder">
+        <option key="1" value="1"/>
+        <option key="2" value="2"/>
+    </handler>
+    <handler factory="protocolx-decoder">
+        <option key="11" value="11"/>
+        <option key="22" value="22"/>
+    </handler>
+</itm-netty-handlerstack>
+```
+
+The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
+
+The parameter ```NODEURNS``` can either be 1.) omitted, 2.) may contain a set of comma-separated node URNs or 3.) may contain the string "portal".
+
+ 1. If the parameter is omitted the channel pipeline will be set on all reserved node URNs, i.e. each node has the same channel pipeline configuration but each node has its own channel pipeline.
+ 2. If the parameter contains a set of node URNs only these node URNs will have their channel pipeline configured with the given configuration. Other nodes are left as they currently are.
+ 3. If the string "portal" is passed as argument there will be one channel pipeline with that configuration on the portal server of the testbed through which the traffic of all nodes will be flowing.
+
+## wb-set-virtual-link
+TODO Write me!
+
+## wb-show-wiseml
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)) and pretty-prints the returned WiseML.
+### Usage
+```
+./show-wiseml PROPERTIES_FILE
+```
+### Example
+```
+./show-wiseml live.properties
+```
+
+## wb-show-reserved-wiseml
+Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)) and pretty-prints the returned WiseML.
+### Usage
+```
+./show-wiseml PROPERTIES_FILE SECRET_RESERVATION_KEYS
+```
+### Example
+```
+./show-wiseml live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
 ```
