@@ -46,7 +46,7 @@ Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wise
 ./wb-are-nodes-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
 ```
 
-## wb-are-nodes-alive
+## wb-are-nodes-alive-sm
 Calls [SessionManagement.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#areNodesAlive(java.util.List<java.lang.String>, java.lang.String\))  to check for a sensor nodes liveness.
 ### Usage
 ```
