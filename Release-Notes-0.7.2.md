@@ -10,7 +10,7 @@ I finally managed to move all documentation to github. As the [Wiki](https://git
 ## New Device Drivers Integrated
 Testbed Runtime 0.7.2 is now based on the new and improved driver architecture ([wsn-device-drivers](https://github.com/itm/wsn-device-drivers)) which provides cleaner, more up-to-date interfaces and makes it a lot easier to develop drivers for other sensor nodes architectures.
 
-## New Script in the Experimentation Scripts Assembly
+## New Scripts in the Experimentation Scripts Assembly
 
  * ```send``` and ```send-protobuf``` to send a binary message to an individual node or multiple nodes at once
  * ```set-channel-pipeline``` to set a nodes channel pipeline
