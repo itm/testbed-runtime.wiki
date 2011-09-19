@@ -164,6 +164,12 @@ The parameter ```CONFIG_FILE``` contains an XML description of the protocol stac
 
 The order of the ```<handler>```-tags corresponds to the position of the protocol handler in the stack. Please check the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) for the available handlers or invoke the ```get-channel-pipeline``` script.
 
+The parameter ```NODEURNS``` can either be 1.) omitted, 2.) may contain a set of comma-separated node URNs or 3.) may contain the string "portal".
+
+ 1. If the parameter is omitted the channel pipeline will be set on all reserved node URNs, i.e. each node has the same channel pipeline configuration but each node has its own channel pipeline.
+ 2. If the parameter contains a set of node URNs only these node URNs will have their channel pipeline configured with the given configuration. Other nodes are left as they currently are.
+ 3. If the string "portal" is passed as argument there will be one channel pipeline with that configuration on the portal server of the testbed through which the traffic of all nodes will be flowing.
+
 ## get-supported-channelhandlers
 Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers(\)) and pretty-prints the returned data.
 ### Usage
