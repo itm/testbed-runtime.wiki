@@ -33,7 +33,7 @@ The first three lines point to the endpoint URLs of the SNAA, RS and SessionMana
 
 Lines 6 and 7 contain the users' credentials.
 
-The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional and are only used by the experimentation scripts ending on ```*-protobuf```. They use the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs.
+The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional. They are used by the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs. If these properties are set the usage of this unofficial API is tried first and, if this doesn't work, the Web Service-based API is tried.
 
 ## check-alive
 Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>\))  to check for a sensor nodes liveness.
