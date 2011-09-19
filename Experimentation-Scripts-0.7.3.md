@@ -1,7 +1,7 @@
-Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client]]. You can download the current version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-current.tar.gz). Then, unpack it by running:
+Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client 0.7.3]]. You can download the 0.7.3-SNAPSHOT version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz). Then, unpack it by running:
 
 ```
-tar xvzf tr.experimentation-scripts-current.tar.gz
+tar xvzf tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz
 ```
 
 The extracted directory contains the following subdirectories:
@@ -12,7 +12,7 @@ lib
 scripts
 ```
 
-The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client]] upon invocation of one of the bash scripts from the ```bin``` directory.
+The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client 0.7.3]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client 0.7.3]] upon invocation of one of the bash scripts from the ```bin``` directory.
 
 All scripts can be used in a similar way: the first argument is always a property file that contains the actual endpoint URLs of the WISEBED testbed to be used and the users' credentials. Here's an example of such a configuration file:
 
