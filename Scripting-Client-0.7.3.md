@@ -47,6 +47,7 @@ _Web Service API Binding Classes_
  * [eu.wisebed.api.common](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/common/package-summary.html).*
  * [eu.wisebed.api.controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/package-summary.html).*
  * [eu.wisebed.api.rs](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/package-summary.html).*
+ * [eu.wisebed.api.rs](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/snaa/package-summary.html).*
  * [eu.wisebed.api.sm](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/package-summary.html).*
  * [eu.wisebed.api.wsn](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/package-summary.html).*
 
@@ -71,9 +72,14 @@ _Other Utility Classes_
  * [java.util](http://download.oracle.com/javase/6/docs/api/index.html?java/util/package-summary.html).*
  * [java.util.concurrent.Future](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/Future.html)
  * [java.util.concurrent.TimeUnit](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/TimeUnit.html)
+ * [java.util.concurrent.TimeoutException](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/TimeoutException.html)
  * [java.util.concurrent.ExecutionException](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/ExecutionException.html)
 
+ * [com.google.common.base](http://docs.guava-libraries.googlecode.com/git-history/v9.0/javadoc/index.html?com/google/common/base/package-summary.html).*
  * [com.google.common.collect](http://docs.guava-libraries.googlecode.com/git-history/v9.0/javadoc/index.html?com/google/common/collect/package-summary.html).*
+
+ * [javax.xml.datatype.DatatypeFactory](http://download.oracle.com/javase/6/docs/api/index.html?javax/xml/datatype/DatatypeFactory.html)
+ * [javax.xml.datatype.XMLGregorianCalendar](http://download.oracle.com/javase/6/docs/api/index.html?javax/xml/datatype/XMLGregorianCalendar.html)
 
 ### Pre-Initialized Variables
 
