@@ -61,7 +61,6 @@ _Additional Helpers specifically for the Scripting Client_
  * de.uniluebeck.itm.wisebed.cmdlineclient.*
  * de.uniluebeck.itm.wisebed.cmdlineclient.jobs.*
  * de.uniluebeck.itm.wisebed.cmdlineclient.protobuf.*
- * de.uniluebeck.itm.wisebed.cmdlineclient.scripts.*
  * de.uniluebeck.itm.wisebed.cmdlineclient.wrapper.*
 
 _Other Utility Classes_
@@ -72,6 +71,7 @@ _Other Utility Classes_
  * [java.util](http://download.oracle.com/javase/6/docs/api/index.html?java/util/package-summary.html).*
  * [java.util.concurrent.Future](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/Future.html)
  * [java.util.concurrent.TimeUnit](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/TimeUnit.html)
+ * [java.util.concurrent.ExecutionException](http://download.oracle.com/javase/6/docs/api/index.html?java/util/concurrent/ExecutionException.html)
 
  * [com.google.common.collect](http://docs.guava-libraries.googlecode.com/git-history/v9.0/javadoc/index.html?com/google/common/collect/package-summary.html).*
 
