@@ -420,7 +420,7 @@ java \
 
 ## wb-send
 
-Calls [WSN.send()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#send(java.util.List<java.lang.String>, eu.wisebed.api.common.Message)) to send a binary message to the sensor node. Depending on the configuration of the channel pipeline (see [[Customizing the ChannelPipeline]] this data might be changed before being delivered to the sensor nodes UART. 
+Calls [WSN.send()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#send(java.util.List<java.lang.String>, eu.wisebed.api.common.Message\)) to send a binary message to the sensor node. Depending on the configuration of the channel pipeline (see [[Customizing the ChannelPipeline]] this data might be changed before being delivered to the sensor nodes UART. 
 
 **Hint:** MESSAGE consists of comma-separated bytes in base_10 (no prefix), base_2 (prefix 0b) or base_16 (prefix 0x)
 
