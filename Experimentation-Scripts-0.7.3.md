@@ -450,14 +450,32 @@ java \
 ```
 
 ## wb-set-channel-pipeline
+
 Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>\)) to configure the back ends channel pipeline.
+
 ### Usage
+
 ```
-./wb-set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [NODEURNS]
+./wb-set-channel-pipeline PROPERTIES_FILE SECRET_RESERVATION_KEYS CONFIG_FILE [lines|csv] [NODEURNS]
 ```
-###
+
+### Example
+
 ```
 ./wb-set-channel-pipeline live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 handlerchain.xml urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.configfile=CONFIG_FILE \
+ -Dtestbed.listtype=[lines|csv] \
+ -Dtestbed.nodeurns=NODEURNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-set-channel-pipeline.java
 ```
 
 ### Arguments
@@ -486,26 +504,81 @@ The parameter ```NODEURNS``` can either be 1.) omitted, 2.) may contain a set of
  3. If the string "portal" is passed as argument there will be one channel pipeline with that configuration on the portal server of the testbed through which the traffic of all nodes will be flowing.
 
 ## wb-set-virtual-link
-TODO Write me!
 
-## wb-show-wiseml
-Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)) and pretty-prints the returned WiseML.
+Calls [WSN.setVirtualLink()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setVirtualLink(java.lang.String, java.lang.String, java.lang.String, java.util.List<java.lang.String>, java.util.List<java.lang.String>\)) to set a unidirectional virtual link between a source node and a target node.
+
 ### Usage
+
 ```
-./show-wiseml PROPERTIES_FILE
+./wb-set-virtual-link PROPERTIES_FILE SECRET_RESERVATION_KEYS SOURCE_NODE_URN TARGET_NODE_URN [csv|lines]
 ```
+
 ### Example
+
 ```
-./show-wiseml live.properties
+./wb-set-virtual-link live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859 urn:wisebed:uzl1:0xf860 lines
+```
+
+### Alternative Usage
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.vlink.from=SOURCE_NODE_URN \
+ -Dtestbed.vlink.to=TARGET_NODE_URN \
+ -Dtestbed.listtype=[csv|lines] \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-set-virtual-link.java
 ```
 
 ## wb-show-reserved-wiseml
+
 Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)) and pretty-prints the returned WiseML.
+
 ### Usage
+
 ```
 ./show-wiseml PROPERTIES_FILE SECRET_RESERVATION_KEYS
 ```
+
 ### Example
+
 ```
 ./show-wiseml live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+### Alternative Usage
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-show-reserved-wiseml.java
+```
+
+## wb-show-wiseml
+
+Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)) and pretty-prints the returned WiseML.
+
+### Usage
+
+```
+./wb-show-wiseml PROPERTIES_FILE
+```
+
+### Example
+
+```
+./wb-show-wiseml live.properties
+```
+
+### Alternative Usage
+
+```
+java \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-show-wiseml.java
 ```
