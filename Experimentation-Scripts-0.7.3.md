@@ -39,6 +39,7 @@ The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` a
 If you're running Windows without Cygwin (i.e. you can not execute unix shell scripts) you can use the _Alternative Invocation_ method which is described for every script. Unfortunately, there are no batch scripts until today.
 
 ## wb-are-nodes-alive
+
 Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>\))  to check for a sensor nodes liveness.
 ### Usage
 
@@ -65,6 +66,7 @@ java \
 ```
 
 ## wb-are-nodes-alive-sm
+
 Calls [SessionManagement.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#areNodesAlive(java.util.List<java.lang.String>, java.lang.String\))  to check for a sensor nodes liveness.
 
 ### Usage
@@ -91,6 +93,7 @@ java \
 ```
 
 ## wb-destroy-virtual-link
+
 Calls [WSN.destroyVirtualLink()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#destroyVirtualLink(java.lang.String, java.lang.String\)) to remove a virtual link.
 
 ### Usage
@@ -119,6 +122,7 @@ java \
 ```
 
 ## wb-flash
+
 Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>\)) to reprogram devices.
 
 ### Usage
@@ -147,6 +151,7 @@ java \
 ```
 
 ## wb-free
+
 Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>\)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
 
 ### Usage
@@ -172,6 +177,7 @@ java \
 ```
 
 ## wb-get-supported-channelhandlers
+
 Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getSupportedChannelHandlers(\)) and pretty-prints the returned data.
 ### Usage
 ```
@@ -181,6 +187,16 @@ Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/ref
 ### Example
 ```
 ./wb-get-supported-channelhandlers live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-get-supported-channelhandlers.java
 ```
 
 prints the supported channel handlers that can be configured into the backend by calling the ```set-channel-pipeline``` script. The ```name``` value in the example below corresponds to the value of the ```factory``` attribute of the ```handler``` tag in the XML configuration file of the ```set-channel-pipeline``` script (see above). The ```configurationOptions``` values correspond to what can be set as options in the corresponding ```handler``` tags.
@@ -212,69 +228,166 @@ ChannelHandler {
 ```
 
 ## wb-list-node-details
+
 Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
+
 ### Usage
+
 ```
 ./wb-list-node-details PROPERTIES_FILE [NODE_TYPES]
 ```
+
 ### Example
+
 ```
 ./wb-list-node-details live.properties isense,telosb
 ```
 
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.nodetypes=NODE_TYPES \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-list-node-details.java
+```
+
 ## wb-list-node-urns
+
 Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
+
 ### Usage
+
 ```
-./wb-list-node-urns PROPERTIES_FILE [NODE_TYPES]
+./wb-list-node-urns PROPERTIES_FILE [csv|lines] [NODE_TYPES]
 ```
+
 ### Example
+
 ```
-./wb-list-node-urns live.properties isense,telosb
+./wb-list-node-urns live.properties csv isense,telosb
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.listtype=[csv|lines] \
+ -Dtestbed.nodetypes=NODE_TYPES \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-list-node-urns.java
 ```
 
 ## wb-list-reserved-node-details
+
 Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)), parses the returned WiseML, extracts and prints information about all nodes.
+
 ### Usage
+
 ```
-./wb-list-node-details PROPERTIES_FILE SECRET_RESERVATION_KEY [NODE_TYPES]
+./wb-list-reserved-node-details PROPERTIES_FILE SECRET_RESERVATION_KEY [NODE_TYPES]
 ```
+
 ### Example
+
 ```
-./wb-list-node-details live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 isense,telosb
+./wb-list-reserved-node-details live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 isense,telosb
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.nodetypes=NODE_TYPES \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-list-reserved-node-details.java
 ```
 
 ## wb-list-reserved-node-urns
+
 Calls [WSN.getNetwork()](WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#getNetwork(\)), parses the returned WiseML, extracts and prints all node-urns.
+
 ### Usage
+
 ```
-./wb-list-node-urns PROPERTIES_FILE SECRET_RESERVATION_KEY [NODE_TYPES]
+./wb-list-reserved-node-urns PROPERTIES_FILE SECRET_RESERVATION_KEY [csv|lines] [NODE_TYPES]
 ```
+
 ### Example
+
 ```
-./wb-list-node-urns live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 isense,telosb
+./wb-list-reserved-node-urns live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv isense,telosb
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.listtype=[csv|lines] \
+ -Dtestbed.nodetypes=NODE_TYPES \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-list-reserved-node-urns.java
 ```
 
 ## wb-listen
-Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/Controller.html) on the local host and connects to the running experiment. Prints out all data and notifications received.
+
+Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/controller/Controller.html) on the local host and connects to the running experiment. Prints out all data and notifications received. If the alternative unofficial protocol buffers based API is used no local Controller Web service is started but the asynchronous responses and node outputs come in through this TCP connection opened by the client.
+
 ### Usage
+
 ```
-./wb-listen PROPERTIES_FILE SECRET_RESERVATION_KEYS
+./wb-listen PROPERTIES_FILE SECRET_RESERVATION_KEYS [lines|csv]
 ```
+
 ### Example
+
 ```
-./wb-listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+./wb-listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.listtype=[lines|csv] \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-listen.java
 ```
 
 ## wb-reserve
+
 Calls [RS.makeReservation()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/rs/RS.html#makeReservation(java.util.List<eu.wisebed.api.rs.SecretAuthenticationKey>, eu.wisebed.api.rs.ConfidentialReservationData\)) to make a reservation with the given arguments.
+
 ### Usage
+
 ```
 ./wb-reserve PROPERTIES_FILE DURATION_IN_MINUTES [OFFSET_IN_MINUTES] [NODE_URNS]
 ```
+
 ### Example
+
 ```
 ./wb-reserve ../live.properties 30 10 urn:wisebed:uzl1:0xcbe4
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.duration=DURATION_IN_MINUTES \
+ -Dtestbed.offset=OFFSET_IN_MINUTES \
+ -Dtestbed.nodeurns=NODE_URNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-reserve.java
 ```
 
 ## wb-reset
