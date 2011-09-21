@@ -391,18 +391,63 @@ java \
 ```
 
 ## wb-reset
+
 Calls [WSN.resetNodes()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#resetNodes(java.util.List<java.lang.String>\)) to reset the nodes.
+
 ### Usage
+
 ```
-./wb-reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+./wb-reset PROPERTIES_FILE SECRET_RESERVATION_KEYS [lines|csv] [NODEURNS]
 ```
+
 ### Example
+
 ```
-./wb-reset live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+./wb-reset live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.listtype=[lines|csv] \
+ -Dtestbed.nodeurns=NODE_URNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-reset.java
 ```
 
 ## wb-send
-TODO Write me!
+
+Calls [WSN.send()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#send(java.util.List<java.lang.String>, eu.wisebed.api.common.Message)) to send a binary message to the sensor node. Depending on the configuration of the channel pipeline (see [[Customizing the ChannelPipeline]] this data might be changed before being delivered to the sensor nodes UART. 
+
+**Hint:** MESSAGE consists of comma-separated bytes in base_10 (no prefix), base_2 (prefix 0b) or base_16 (prefix 0x)
+
+### Usage
+
+```
+./wb-send PROPERTIES_FILE SECRET_RESERVATION_KEYS MESSAGE [csv|lines] [NODEURNS]
+```
+
+### Example
+
+```
+./wb-send live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 0x0A,0x1B,0b11001001,40,40,0b11001001,0x1F csv urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.message=MESSAGE \
+ -Dtestbed.listtype=[csv|lines] \
+ -Dtestbed.nodeurns=NODE_URNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-send.java
+```
 
 ## wb-set-channel-pipeline
 Calls [WSN.setChannelPipeline()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#setChannelPipeline(java.util.List<java.lang.String>, java.util.List<eu.wisebed.api.wsn.ChannelHandlerConfiguration>\)) to configure the back ends channel pipeline.
