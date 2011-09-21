@@ -35,51 +35,140 @@ Lines 6 and 7 contain the users' credentials.
 
 The properties ```testbed.protobuf.hostname``` and ```testbed.protobuf.port``` are optional. They are used by the unofficial [protocol buffers](http://code.google.com/p/protobuf/) based WISEBED API implemented by Testbed Runtime that allows to use the testbed without public IP and being firewalled as all communication happens through a client-initiated bidirectional TCP connection unlike the official APIs. If these properties are set the usage of this unofficial API is tried first and, if this doesn't work, the Web Service-based API is tried.
 
+**For Windows Users:**
+If you're running Windows without Cygwin (i.e. you can not execute unix shell scripts) you can use the _Alternative Invocation_ method which is described for every script. Unfortunately, there are no batch scripts until today.
+
 ## wb-are-nodes-alive
 Calls [WSN.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#areNodesAlive(java.util.List<java.lang.String>\))  to check for a sensor nodes liveness.
 ### Usage
+
 ```
-./wb-are-nodes-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [NODEURNS]
+./wb-are-nodes-alive PROPERTIES_FILE SECRET_RESERVATION_KEYS [csv|lines] [NODEURNS]
 ```
+
 ### Example
+
 ```
-./wb-are-nodes-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+./wb-are-nodes-alive live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.listtype=[csv|lines] \
+ -Dtestbed.nodeurns=NODEURNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-are-nodes-alive.java
 ```
 
 ## wb-are-nodes-alive-sm
 Calls [SessionManagement.areNodesAlive()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#areNodesAlive(java.util.List<java.lang.String>, java.lang.String\))  to check for a sensor nodes liveness.
+
 ### Usage
+
 ```
 ./wb-are-nodes-alive-sm PROPERTIES_FILE [NODEURNS]
 ```
+
 ### Example
+
 ```
 ./wb-are-nodes-alive-sm live.properties urn:wisebed:uzl1:0xf859,urn:wisebed:uzl1:0xf860
 ```
 
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.listtype=[csv|lines] \
+ -Dtestbed.nodeurns=NODEURNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-are-nodes-alive-sm.java
+```
+
 ## wb-destroy-virtual-link
-TODO Write me!
+Calls [WSN.destroyVirtualLink()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#destroyVirtualLink(java.lang.String, java.lang.String\)) to remove a virtual link.
+
+### Usage
+
+```
+./wb-destroy-virtual-link PROPERTIES_FILE SECRET_RESERVATION_KEYS SOURCE_NODE_URN TARGET_NODE_URN [csv|lines]
+```
+
+### Example
+
+```
+./wb-destroy-virtual-link live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 urn:wisebed:uzl1:0xf859 urn:wisebed:uzl1:0xf860 csv
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.vlink.from=SOURCE_NODE_URN \
+ -Dtestbed.vlink.to=TARGET_NODE_URN \
+ -Dtestbed.listtype=[csv|lines] \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-destroy-virtual-link.java
+```
 
 ## wb-flash
 Calls [WSN.flashPrograms()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/wsn/WSN.html#flashPrograms(java.util.List<java.lang.String>, java.util.List<java.lang.Integer>, java.util.List<eu.wisebed.api.wsn.Program>\)) to reprogram devices.
+
 ### Usage
+
 ```
-./wb-flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [NODEURNS]
+./wb-flash PROPERTIES_FILE SECRET_RESERVATION_KEYS IMAGE [lines|csv] [NODEURNS]
 ```
+
 ### Example
+
 ```
-./wb-flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+./wb-flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin csv urn:wisebed:uzl1:0xcc3d,urn:wisebed:uzl1:0xcc3e
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -Dtestbed.image=IMAGE \
+ -Dtestbed.listtype=[lines|csv] \
+ -Dtestbed.nodeurns=NODEURNS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE
+ -f scripts/wb-flash.java
 ```
 
 ## wb-free
 Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu/wisebed/api/sm/SessionManagement.html#free(java.util.List<eu.wisebed.api.sm.SecretReservationKey>\)) to "free" the testbed back end from all experiment specific data such as pipeline or virtual link configurations. Sets back the state of the testbed back end to what it was when the experiment (i.e. the reservation time slot) started.
+
 ### Usage
+
 ```
 ./wb-free PROPERTIES_FILE SECRET_RESERVATION_KEYS
 ```
+
 ### Example
+
 ```
 ./wb-free live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+### Alternative Invocation
+
+```
+java \
+ -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
+ -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -p PROPERTIES_FILE \
+ -f scripts/wb-free.java
 ```
 
 ## wb-get-supported-channelhandlers
