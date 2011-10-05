@@ -92,6 +92,10 @@ Additionally to pre-imported packages there are some variables available to your
 
 The BeanShellHelper class contains a set of static methods that make writing the scripts less cumbersome.
 
+### Importing Additional Classes in Your Scripts
+
+You can easily import additional classes in your scripts. The set of importable classes is defined through the dependencies that are packaged into the scripting-client jar and the jars you might add to the classpath of the scripting-client environment upon execution. The bundled dependencies can be found in the scripting-client [pom.xml](https://github.com/itm/testbed-runtime/blob/master/clients/scripting-client/pom.xml). To see all (transitive) dependencies please run ```mvn dependency:tree``` in the scripting-client directory.
+
 ## Source
 
 See the [Scripting Client module source code](https://github.com/itm/testbed-runtime/tree/v0.7.3/clients/scripting-client) to get the most precise "documentation".
