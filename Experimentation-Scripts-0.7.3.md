@@ -1,3 +1,38 @@
+## First Steps
+1. **Create an Account**
+    * Sign up [here](http://wisebed.eu/site/index.php/register/)
+    * (Bug workaround: If you can't login later change your initial password [here](http://wisebed.eu/site/index.php/profile/))
+2. **Get the Client**
+    * Download [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz)
+3. **Set up a Configuration File**
+4. **Make a Reservation**
+    * Choose nodes (eg list all isense nodes)
+```
+./wb-list-node-urns live.properties csv isense
+```
+    * Reserve nodes (eg for for 30 minutes beginning in 10 minutes)
+```
+./wb-reserve ../live.properties 30 10 urn:wisebed:uzl1:0xcbe4,urn:wisebed:uzl1:0xcbe5
+```
+    * Write down the secret reservation key you get
+5. **Flash Nodes**
+    * Flash your image (eg iseraerial-isense.bin)
+```
+./wb-flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin csv urn:wisebed:uzl1:0xcbe4,urn:wisebed:uzl1:0xcbe5
+```
+6. **View the Results**
+    * Get output while the experiment is running
+```
+./wb-listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv
+```
+7. **Start from Scratch**
+    * Reset testbed to the state it was before your experiment
+```
+./wb-free live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900
+```
+
+## Detailed Instructions
+
 Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client 0.7.3]]. You can download the 0.7.3-SNAPSHOT version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz). Then, unpack it by running:
 
 ```
