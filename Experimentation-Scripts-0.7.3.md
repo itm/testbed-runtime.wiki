@@ -5,6 +5,7 @@
 2. **Get the Client**
     * Download [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz)
 3. **Set up a Configuration File**
+    * See detailed instructions below
 4. **Make a Reservation**
     * Choose nodes (eg list all isense nodes)
 ```
