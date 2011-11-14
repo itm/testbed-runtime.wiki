@@ -12,3 +12,6 @@ Over time we streamlined and are still in the process of streamlining the Testbe
 [netty-iostream](https://github.com/itm/netty-iostream)         | Support for the usage of general I/O-Streams in [JBoss Netty](http://jboss.org/netty).
 
 As Testbed Runtime is Maven based, we make sure that all dependencies are available as Maven artifacts, too. Actually, the projects listed above are all Maven based too which greatly simplifies the development process.
+
+### Project Dependency Overview
+The following image depicts the inter-project dependencies in general and in the current state of the development branch as of today (14.11.2011). The version numbers on the image will actually reflect the version numbers for the next release.
