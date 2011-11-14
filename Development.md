@@ -15,3 +15,4 @@ As Testbed Runtime is Maven based, we make sure that all dependencies are availa
 
 ### Project Dependency Overview
 The following image depicts the inter-project dependencies in general and in the current state of the development branch as of today (14.11.2011). The version numbers on the image will actually reflect the version numbers for the next release.
+![Testbed Runtime inter-project dependencies](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/testbed-runtime-project-dependencies.png)
