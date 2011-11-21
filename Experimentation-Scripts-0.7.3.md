@@ -6,6 +6,7 @@
     * Download [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz)
 3. **Set up a Configuration File**
     * See detailed instructions below
+    * In the following denoted as ```live.properties```
 4. **Make a Reservation**
     * Choose nodes (eg list all isense nodes)
 ```
