@@ -23,7 +23,7 @@
 ./wb-flash live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 iseraerial-isense.bin csv urn:wisebed:uzl1:0xcbe4,urn:wisebed:uzl1:0xcbe5
 ```
 6. **View the Results**
-    * Get output while the experiment is running
+    * Get output (from the UART of your nodes) while the experiment is running
 ```
 ./wb-listen live.properties urn:wisebed:uzl1:,D2C88AEE416EDD2FD4038BC1252A8900 csv
 ```
