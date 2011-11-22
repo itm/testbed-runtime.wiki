@@ -59,7 +59,7 @@ testbed.rs.endpointurl    = http://wisebed.itm.uni-luebeck.de:8889/rs
 testbed.sm.endpointurl    = http://wisebed.itm.uni-luebeck.de:8888/sessions
 testbed.urnprefixes       = urn:wisebed:uzl1:
 
-testbed.usernames         = yourusernamehere
+testbed.usernames         = yourusernamehere@wisebed1.itm.uni-luebeck.de
 testbed.passwords         = yourpasswordhere
 
 testbed.protobuf.hostname = wisebed.itm.uni-luebeck.de
