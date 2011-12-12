@@ -18,3 +18,6 @@ Easily! The only thing you need is a github account and you're ready to go. If y
 
 ### In the large scale testbed scenario, is it possible to use embedded systems like Alix as gateways?
 Sure it is! We tested the deployment of a small-scale testbed with 1 testbed server and 1 Alix acting as a gateway, with a few telosb nodes connected to it. We used the linux voyage distribution on our Alix, so if you use that one you should not have any problem. For details on installation and configuration, just follow the instructions, there is no difference in using an embedded system or a standard pc!
+
+### When running TR from my IDE I the connection to the Session Management Service hangs
+This behavior has been observed at least on Mac computers depending on the current connectivity status (WLAN, Ethernet, ...). Sometimes the TCP connection to the service is made but then no data is transmitted between Web service client and server and eventually the connection times out. This can be fixed by not binding to all network interfaces (i.e. not using 0.0.0.0 as binding IP address). Please pass the command line parameter ```-DdisableBindAllInterfacesUrl``` to the JVM when starting TR to disable binding to all interfaces.
