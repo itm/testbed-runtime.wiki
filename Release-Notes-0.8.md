@@ -126,6 +126,15 @@ Now, for the 0.8 version to support automatic reconnection to devices you must c
 
 The ```WSNDeviceObserver``` application observes the serial ports of the gateway host and throws events of devices found on which the ```WSNDeviceApp``` listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```<mapping>```-tags (Telos B).
 
+Another important thing to mention is that the client application will not longer stay uninformed about the connectivity status as it changes. If you're connected with e.g., the Experimentation Scripts and a device is detached and reattached during the runtime of your experiment you'll get a notification that looks like the following:
+
+```
+2012-01-03T13:16:41.793+01:00 | urn:wisebed:uzl1:0x2029 | h[NUL]exe iSense node 0x2029
+2012-01-03T13:16:47.211+01:00 | Notification | Device urn:wisebed:uzl1:0x221e was detached from the gateway.
+2012-01-03T13:16:50.507+01:00 | urn:wisebed:uzl1:0x2039 | h[NUL]exe iSense node 0x2039
+2012-01-03T13:16:52.527+01:00 | Notification | Device urn:wisebed:uzl1:0x221e was attached to the gateway.
+```
+
 ### Configurable Default Channel Pipeline for Each Device
 In the old versions of Testbed Runtime a DLESTXETX-framing decoder was used per default. This framing decoder makes sense with sensor node device operating systems which delimit packets using ```DLE STX ... DLE ETX``` bytes. However, other operating systems than iSense OS use different framing algorithms. Therefore, in version before 0.8 testbed client applications had to call the setChannelPipeline() method to configure the de-framing algorithm according to the operating system used in the experiment or to remove data stream preprocessing in the backend altogether.
 
