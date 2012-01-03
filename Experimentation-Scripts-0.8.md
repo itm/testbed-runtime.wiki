@@ -3,7 +3,7 @@
     * Sign up [here](http://wisebed.eu/site/index.php/register/)
     * (Bug workaround: If you can't login later change your initial password [here](http://wisebed.eu/site/index.php/profile/))
 2. **Get the Client**
-    * Download [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz)
+    * Download [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.8.tar.gz)
 3. **Set up a Configuration File**
     * See detailed instructions below
     * In the following denoted as ```live.properties```
@@ -35,10 +35,10 @@
 
 ## Detailed Instructions
 
-Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client 0.7.3]]. You can download the 0.7.3-SNAPSHOT version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz). Then, unpack it by running:
+Testbed Runtime provides a set of bash-scripts that trigger the execution of various BeanShell scripts by the [[Scripting Client 0.8]]. You can download the 0.8 version [here](http://www.itm.uni-luebeck.de/projects/testbed-runtime-htdocs/tr.experimentation-scripts-0.8.tar.gz). Then, unpack it by running:
 
 ```
-tar xvzf tr.experimentation-scripts-0.7.3-SNAPSHOT.tar.gz
+tar xvzf tr.experimentation-scripts-0.8.tar.gz
 ```
 
 The extracted directory contains the following subdirectories:
@@ -49,7 +49,7 @@ lib
 scripts
 ```
 
-The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client 0.7.3]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client 0.7.3]] upon invocation of one of the bash scripts from the ```bin``` directory.
+The directory ```bin``` contains the executable bash scripts described below, ```lib``` contains the [[Scripting Client 0.8]] used to execute the BeanShell scripts and ```scripts``` contains the BeanShell scripts that are being passed to the [[Scripting Client 0.8]] upon invocation of one of the bash scripts from the ```bin``` directory.
 
 All scripts can be used in a similar way: the first argument is always a property file that contains the actual endpoint URLs of the WISEBED testbed to be used and the users' credentials. Here's an example of such a configuration file:
 
@@ -97,7 +97,7 @@ java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
  -Dtestbed.listtype=[csv|lines] \
  -Dtestbed.nodeurns=NODEURNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-are-nodes-alive.java
 ```
@@ -124,7 +124,7 @@ Calls [SessionManagement.areNodesAlive()](http://wisebed.eu/api/java/current/ref
 java \
  -Dtestbed.listtype=[csv|lines] \
  -Dtestbed.nodeurns=NODEURNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-are-nodes-alive-sm.java
 ```
@@ -153,7 +153,7 @@ java \
  -Dtestbed.vlink.from=SOURCE_NODE_URN \
  -Dtestbed.vlink.to=TARGET_NODE_URN \
  -Dtestbed.listtype=[csv|lines] \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-destroy-virtual-link.java
 ```
@@ -182,7 +182,7 @@ java \
  -Dtestbed.image=IMAGE \
  -Dtestbed.listtype=[lines|csv] \
  -Dtestbed.nodeurns=NODEURNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE
  -f scripts/wb-flash.java
 ```
@@ -208,7 +208,7 @@ Calls [SessionManagement.free()](http://wisebed.eu/api/java/current/reference/eu
 ```
 java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-free.java
 ```
@@ -231,7 +231,7 @@ Calls [WSN.getSupportedChannelHandlers()](http://wisebed.eu/api/java/current/ref
 ```
 java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-get-supported-channelhandlers.java
 ```
@@ -285,7 +285,7 @@ Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/refere
 ```
 java \
  -Dtestbed.nodetypes=NODE_TYPES \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-list-node-details.java
 ```
@@ -312,7 +312,7 @@ Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/refere
 java \
  -Dtestbed.listtype=[csv|lines] \
  -Dtestbed.nodetypes=NODE_TYPES \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-list-node-urns.java
 ```
@@ -339,7 +339,7 @@ Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed
 java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
  -Dtestbed.nodetypes=NODE_TYPES \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-list-reserved-node-details.java
 ```
@@ -367,7 +367,7 @@ java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
  -Dtestbed.listtype=[csv|lines] \
  -Dtestbed.nodetypes=NODE_TYPES \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-list-reserved-node-urns.java
 ```
@@ -394,7 +394,7 @@ Starts a [Controller](http://wisebed.eu/api/java/current/reference/eu/wisebed/ap
 java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
  -Dtestbed.listtype=[lines|csv] \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-listen.java
 ```
@@ -422,7 +422,7 @@ java \
  -Dtestbed.duration=DURATION_IN_MINUTES \
  -Dtestbed.offset=OFFSET_IN_MINUTES \
  -Dtestbed.nodeurns=NODE_URNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-reserve.java
 ```
@@ -450,7 +450,7 @@ java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
  -Dtestbed.listtype=[lines|csv] \
  -Dtestbed.nodeurns=NODE_URNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-reset.java
 ```
@@ -481,7 +481,7 @@ java \
  -Dtestbed.message=MESSAGE \
  -Dtestbed.listtype=[csv|lines] \
  -Dtestbed.nodeurns=NODE_URNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-send.java
 ```
@@ -510,7 +510,7 @@ java \
  -Dtestbed.configfile=CONFIG_FILE \
  -Dtestbed.listtype=[lines|csv] \
  -Dtestbed.nodeurns=NODEURNS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-set-channel-pipeline.java
 ```
@@ -564,7 +564,7 @@ java \
  -Dtestbed.vlink.from=SOURCE_NODE_URN \
  -Dtestbed.vlink.to=TARGET_NODE_URN \
  -Dtestbed.listtype=[csv|lines] \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-set-virtual-link.java
 ```
@@ -590,7 +590,7 @@ Calls [WSN.getNetwork()](http://wisebed.eu/api/java/current/reference/eu/wisebed
 ```
 java \
  -Dtestbed.secretreservationkeys=SECRET_RESERVATION_KEYS \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-show-reserved-wiseml.java
 ```
@@ -615,7 +615,7 @@ Calls [SessionManagement.getNetwork()](http://wisebed.eu/api/java/current/refere
 
 ```
 java \
- -jar lib/tr.scripting-client-0.7.3-SNAPSHOT-onejar.jar \
+ -jar lib/tr.scripting-client-0.8-onejar.jar \
  -p PROPERTIES_FILE \
  -f scripts/wb-show-wiseml.java
 ```
