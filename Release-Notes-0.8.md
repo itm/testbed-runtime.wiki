@@ -1,6 +1,6 @@
 The 0.8 release of Testbed Runtime implements some long-awaited features and some requirements of the SmartSantander project. Please see the full list of issues closed [here](https://github.com/itm/testbed-runtime/issues?sort=created&direction=desc&state=closed&page=1&milestone=3). For a description of the main changes, see below.
 
-**Please note** that the automatic configuration reloading feature introduces a change to the configuration file format (see below).
+**Important:** the automatic configuration reloading feature introduces changes to the configuration file format that requires testbed providers to update their configuration files. Please check the documentation below!
 
 ## Automatic Device Detection and Reconnection
 
