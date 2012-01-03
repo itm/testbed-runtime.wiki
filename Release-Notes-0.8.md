@@ -2,6 +2,8 @@ The 0.8 release of Testbed Runtime implements some long-awaited features and som
 
 **Important:** the automatic configuration reloading feature introduces changes to the configuration file format that requires testbed providers to update their configuration files. Please check the documentation below!
 
+## Automatic Configuration Reloading
+
 ## Automatic Device Detection and Reconnection
 Testbed Runtime is now able to detect sensor node devices being attached and detached and to reconnect to the nodes at runtime. For this feature to work the iWSN configuration file (```conf/tr.iwsn-testbed.xml``` in the assembly) must be updated as follows: Assume you have a gateway host with both an iSense as well as a Telos B device attached. Then the relevant part of the configuration file in 0.7.2 looked as follows:
 
@@ -61,8 +63,6 @@ Now, for the 0.8 version to support automatic reconnection to devices you must c
 ```
 
 The ```WSNDeviceObserver``` application observes the serial ports of the gateway host and throws events of devices found on which the ```WSNDeviceApp``` listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```<mapping>```-tags (Telos B).
-
-## Automatic Configuration Reloading
 
 ## Configurable Default Channel Pipeline for Each Device
 
