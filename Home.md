@@ -8,7 +8,7 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 
 ## News
 ### 03.01.2012 Release of Testbed Runtime 0.8
-Featuring automatic configuration reloading, automatic device detection and reconnection and loads of other new features! Please check out the [[Release Notes 0.8]] and grab your copy from the [[Downloads]] page!
+Featuring automatic configuration reloading, automatic device detection and reconnection, pre-configurable channel pipelines and loads of other new features! Please check out the [[Release Notes 0.8]] and grab your copy from the [[Downloads]] page!
 
 ### 19.07.2011 Release of Testbed Runtime 0.7.2
 Featuring the implementation of ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture, preliminary OTAP support and lots of other stuff! Please checkout out the [[Release Notes 0.7.2]] and grab your copy from the [[Downloads]] page!
