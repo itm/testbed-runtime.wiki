@@ -60,7 +60,7 @@ Now, for the 0.8 version to support automatic reconnection to devices you must c
 </nodes>
 ```
 
-The WSNDeviceObserver application observes the serial ports of the gateway host and throws events of devices found on which the WSNDeviceApp listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```mapping```-tags (Telos B).
+The ```WSNDeviceObserver``` application observes the serial ports of the gateway host and throws events of devices found on which the ```WSNDeviceApp``` listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```<mapping>```-tags (Telos B).
 
 ## Automatic Configuration Reloading
 
