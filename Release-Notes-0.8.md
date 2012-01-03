@@ -29,6 +29,39 @@ Testbed Runtime is now able to detect sensor node devices being attached and det
 </nodes>
 ```
 
+Now, for the 0.8 version to support automatic reconnection to devices you must configure another ```<application>``` tag into the configuration file:
+
+```
+<nodes id="gatewayXX.yourtestbeddomain.org">
+  ...
+  <applications>
+    ...
+    <application factoryclass="de.uniluebeck.itm.tr.runtime.wsndeviceobserver.WSNDeviceObserverFactory" name="WSNDeviceObserver">
+      <ns5:wsnDeviceObserver>
+        <mapping mac="0x221e" usbchipid="XBUNEJDX"/>
+        ...
+      </ns5:wsnDeviceObserver>
+    </application>
+    <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp-urn:wisebed:uzl1:0x221e">
+      <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+        <urn>urn:wisebed:uzl1:0x221e</urn>
+        <type>telosb</type>
+      </ns4:wsnDevice>
+    </application>
+    <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp-urn:wisebed:uzl1:0x211c">
+      <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+        <urn>urn:wisebed:uzl1:0x211c</urn>
+        <type>isense48</type>
+      </ns4:wsnDevice>
+    </application>
+    ...
+  </applications>
+  ...
+</nodes>
+```
+
+The WSNDeviceObserver application observes the serial ports of the gateway host and throws events of devices found on which the WSNDeviceApp listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```mapping```-tags (Telos B).
+
 ## Automatic Configuration Reloading
 
 ## Configurable Default Channel Pipeline for Each Device
