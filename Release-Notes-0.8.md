@@ -126,7 +126,7 @@ Now, for the 0.8 version to support automatic reconnection to devices you must c
 
 The ```WSNDeviceObserver``` application observes the serial ports of the gateway host and throws events of devices found on which the ```WSNDeviceApp``` listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```<mapping>```-tags (Telos B).
 
-Another important thing to mention is that the client application will not longer stay uninformed about the connectivity status as it changes. If you're connected with e.g., the Experimentation Scripts and a device is detached and reattached during the runtime of your experiment you'll get a notification that looks like the following:
+Another important thing to mention is that the client application will not longer stay uninformed about the connectivity status as it changes. If you're connected with e.g., the Experimentation Scripts and a device is detached and reattached during the runtime of your experiment you'll get a notification (using the method [Controller.receiveNotification(List<String>)](http://wisebed.eu/api/java/2.3/reference/eu/wisebed/api/controller/Controller.html#receiveNotification(java.util.List<java.lang.String>)) that looks like the following:
 
 ```
 2012-01-03T13:16:41.793+01:00 | urn:wisebed:uzl1:0x2029 | h[NUL]exe iSense node 0x2029
