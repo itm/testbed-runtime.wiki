@@ -19,37 +19,35 @@ XBQTCNPG, /dev/ttyUSB5, telosb
 So, as you can see it is easy to identify Telos B nodes as they have a unique ID in the first column. Pacemates and iSense node are also easy to identify as our device drivers (see [3]) can query the MAC address of the node by using hardware functionality. Unfortunately, this does not work for Telos B nodes.
 
 
-Testbed Runtime 0.8 introduces the new ```WSNDeviceObserver``` class that observes serial ports using the scripts above and determines the MAC address of newly attached devices. It then fires an event to which Testbed Runtimes iWSN gateway application listens, thereby enabling it to (re-)connect to the device as soon as it is available. In order to use serial port autodetection and automatic (re-)connection you must configure your ```tr.iwsn-testbed.xml``` file as follows:
+Testbed Runtime 0.8 introduces the new ```WSNDeviceObserver``` class that observes serial ports using the scripts above and determines the MAC address of newly attached devices. It then fires an event to which Testbed Runtimes iWSN gateway application listens, thereby enabling it to (re-)connect to the device as soon as it is available. In order to use serial port autodetection and automatic (re-)connection you must configure your ```tr.iwsn-testbed.xml``` file according to this example:
 
 ```
-<ns2:testbed xmlns:ns2="http://itm.uniluebeck.de/tr/xml"
-    xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml"
-    xmlns:ns3="http://itm.uniluebeck.de/tr/runtime/portalapp/xml">
+<tr:testbed xmlns:tr="http://itm.uniluebeck.de/tr/xml">
   <nodes id="testbeduzl01.itm.uni-luebeck.de">
     // ...
     <applications>
     <application factoryclass="de.uniluebeck.itm.tr.runtime.wsndeviceobserver.WSNDeviceObserverFactory" name="WSNDeviceObserver">
-      <ns5:wsnDeviceObserver>
+      <do:wsnDeviceObserver xmlns:do="http://itm.uniluebeck.de/tr/runtime/wsndeviceobserver/config">
         <mapping mac="0x221e" usbchipid="XBUNEJDX"/>
         ...
-      </ns5:wsnDeviceObserver>
+      </do:wsnDeviceObserver>
     </application>
     <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp-urn:wisebed:uzl1:0x221e">
-      <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+      <wsnd:wsnDevice xmlns:wsnd="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
         <urn>urn:wisebed:uzl1:0x221e</urn>
         <type>telosb</type>
-      </ns4:wsnDevice>
+      </wsnd:wsnDevice>
     </application>
     <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp-urn:wisebed:uzl1:0x211c">
-      <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+      <wsnd:wsnDevice xmlns:wsnd="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
         <urn>urn:wisebed:uzl1:0x211c</urn>
         <type>isense48</type>
-      </ns4:wsnDevice>
+      </wsnd:wsnDevice>
     </application>
     </applications>
     // ...
   </nodes>
-</testbed>
+</tr:testbed>
 ```
 
 As you can see the iSense and Pacemate nodes can be configured by simple configuring the URN and the type of the node. The MAC address will be derived from the URN suffix that has to be identical to the nodes' MAC address. For Telos B we need this piece of extra information that is contained in the ```<mapping>```-tags of the ```WSNDeviceObserver``` application to let its implementation know which USB chip ID belongs to which MAC address.
