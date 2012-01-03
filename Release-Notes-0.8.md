@@ -122,6 +122,34 @@ Now, for the 0.8 version to support automatic reconnection to devices you must c
 The ```WSNDeviceObserver``` application observes the serial ports of the gateway host and throws events of devices found on which the ```WSNDeviceApp``` listens. In order for the ```WSNDeviceObserver``` to know the MAC address of a newly attached device it either reads it from the device if supported or it resolves it by looking up the USB chip ID in the ```<mapping>```-tags (Telos B).
 
 ## Configurable Default Channel Pipeline for Each Device
+In the old versions of Testbed Runtime a DLESTXETX-framing decoder was used per default. This framing decoder makes sense with sensor node device operating systems which delimit packets using ```DLE STX ... DLE ETX``` bytes. However, other operating systems than iSense OS use different framing algorithms. Therefore, in version before 0.8 testbed client applications had to call the setChannelPipeline() method to configure the de-framing algorithm according to the operating system used in the experiment or to remove data stream preprocessing in the backend altogether.
+
+Testbed Runtime 0.8 now per default doesn't do any preprocessing or de-framing at all. However, it now allows you to set a default channel pipeline for each individual node in iWSNs configuration file (```conf/tr.iwsn-testbed.xml``` in the assembly). You can do this by setting a ```<defaultChannelPipeline>```-tag which can either take the name of a configuration file that follows the configuration file format defined by the [netty-handlerstack project](https://github.com/itm/netty-handlerstack) (see [dlestxetx-framing.xml](https://github.com/itm/netty-handlerstack/blob/master/filterpipeline-cli/src/main/resources/dlestxetx.xml), [empty.xml](https://github.com/itm/netty-handlerstack/blob/master/filterpipeline-cli/src/main/resources/empty.xml) and [isense-otap.xml](https://github.com/itm/netty-handlerstack/blob/master/filterpipeline-cli/src/main/resources/isense-otap.xml) for examples) or by placing the XML contained in these config files directly into the tag:
+
+```
+<application name="WSNDeviceApp-urn:local:0xb2a6" factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory">
+  <wsn:wsnDevice xmlns:wsn="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+    <urn>urn:local:0xb2a6</urn>
+    <type>isense48</type>
+    <defaultChannelPipeline>
+      <configurationXml>
+        <itm-netty-handlerstack>
+          <handler name="dlestxetx-framing" factory="dlestxetx-framing" />
+        </itm-netty-handlerstack>
+      </configurationXml>
+    </defaultChannelPipeline>
+  </wsn:wsnDevice>
+</application>
+<application name="WSNDeviceApp-urn:local:0xb2a7" factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory">
+  <wsn:wsnDevice xmlns:wsn="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+    <urn>urn:local:0xb2a7</urn>
+    <type>isense48</type>
+    <defaultChannelPipeline>
+      <configurationFile>empty-channelpipeline.xml</configurationFile>
+    </defaultChannelPipeline>
+  </wsn:wsnDevice>
+</application>
+```
 
 ## Support for new iSense Core Module 2 (Jennic 5148 CPU)
 
