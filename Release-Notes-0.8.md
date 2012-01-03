@@ -5,7 +5,7 @@ The 0.8 release of Testbed Runtime implements some long-awaited features and som
 ## Automatic Configuration Reloading
 Testbed Runtime's iWSN is now able to reload configuration files at runtime! Originating as a SmartSantander requirement this feature may also come in handy for others. The application core now observes the ```conf/tr.iwsn-testbed.xml``` configuration file for changes and acts accordingly, always trying only to start/stop/reload/reconfigure the components that actually changed.
 
-**Important:** through the introduction of this feature it was necessary to change the semantics of the iWSN configuration file. In the 0.7.2 and earlier versions every ```<application>``` tag was allowed to have the same ```name``` attribute. Starting with 0.8 this ```name``` attribute must be unique in the configuration of one host!
+**Important:** through the introduction of this feature it was necessary to change the semantics of the iWSN configuration file. In the 0.7.2 and earlier versions multiple ```<application>``` tags were allowed to have the same ```name``` attribute. Starting with 0.8 this ```name``` attribute must be unique in the configuration of one host!
 
 So, if you had e.g. two sensor node devices attached and an according configuration like this:
 
