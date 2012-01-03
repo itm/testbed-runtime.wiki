@@ -152,5 +152,8 @@ Testbed Runtime 0.8 now per default doesn't do any preprocessing or de-framing a
 ```
 
 ## Support for new iSense Core Module 2 (Jennic 5148 CPU)
+Although 0.7.2 already supported the [iSense Core Module 3](http://www.coalesenses.com/index.php?page=core-module-3) there was no distinction between the old iSense Core Module and the new. In Testbed Runtime 0.8 the Strings ```isense39``` and ```isense48``` can be used to distinguish between them, both in the configuration files and the WiseML file.
+
+We recently updated the Lübeck testbed by replacing some of the iSense nodes with JN5139R1 CPUs with the new iSense nodes featuring the Jennic 5148 CPU. Please see the [testbed site](http://wisebed.eu/site/index.php/conduct-experiments/testbeds/uzl/) for details.
 
 ## Support for Passing Arbitrary Configuration Parameters to Device Drivers
