@@ -24,7 +24,7 @@ So, if you had e.g. two sensor node devices attached and an according configurat
     <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp">
       <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
         <urn>urn:wisebed:uzl1:0x211c</urn>
-        <type>isense48</type>
+        <type>isense</type>
       </ns4:wsnDevice>
     </application>
     ...
@@ -79,7 +79,7 @@ Testbed Runtime is now able to detect sensor node devices being attached and det
     <application factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory" name="WSNDeviceApp">
       <ns4:wsnDevice xmlns:ns4="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
         <urn>urn:wisebed:uzl1:0x211c</urn>
-        <type>isense48</type>
+        <type>isense</type>
       </ns4:wsnDevice>
     </application>
     ...
