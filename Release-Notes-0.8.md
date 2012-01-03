@@ -33,7 +33,7 @@ So, if you had e.g. two sensor node devices attached and an according configurat
 </nodes>
 ```
 
-you must now make sure to make the ```name``` attribute of the ```<application>``` tags unique, e.g. by attaching the URN of the node for which the ```<application>``` tag is defined:
+You must now make sure to make the ```name``` attribute of the ```<application>``` tags unique, e.g. by attaching the URN of the node for which the ```<application>``` tag is defined:
 
 ```
 <nodes id="gatewayXX.yourtestbeddomain.org">
