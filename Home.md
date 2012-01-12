@@ -8,7 +8,7 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 
 ## News
 ### 12.01.2012 Release of Testbed Runtime 0.8.1
-Fixing high CPU load bug. Please check out the [[Release Notes 0.8.1]] and grab your copy from the [[Downloads]] page!
+Fixing high CPU load bug on gateway machines running iWSN. Please check out the [[Release Notes 0.8.1]] and grab your copy from the [[Downloads]] page!
 
 ### 03.01.2012 Release of Testbed Runtime 0.8
 Featuring automatic configuration reloading, automatic device detection and reconnection, pre-configurable channel pipelines and loads of other new features! Please check out the [[Release Notes 0.8]] and grab your copy from the [[Downloads]] page!
