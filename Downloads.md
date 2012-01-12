@@ -1,3 +1,26 @@
+## Release 0.8.1 (12.01.2012)
+Fixing high CPU load bug on gateway hosts running iWSN. Actually, only the iWSN backend implementation was updated.
+
+### Clients
+* Scripting Client [jar](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.scripting-client/0.8.1/tr.scripting-client-0.8.1-onejar.jar) (formerly known as _wisebed-commandline-client_ and _beanshell-client_)
+* Experimentation Scripts [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.experimentation-scripts/0.8.1/tr.experimentation-scripts-0.8.1.tar.gz)
+
+### Backends
+* Assembly containing iWSN, RS and SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.assembly/0.8.1/tr.assembly-0.8.1-assembly.tar.gz)
+* iWSN [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-assembly/0.8.1/tr.iwsn-assembly-0.8.1.tar.gz)
+* RS [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-assembly/0.8.1/tr.rs-assembly-0.8.1.tar.gz)
+* SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-assembly/0.8.1/tr.snaa-assembly-0.8.1.tar.gz)
+
+### Federator Backends
+* Assembly containing iWSN Federator, RS Federator and SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.federator-assembly/0.8.1/tr.federator-assembly-0.8.1-assembly.tar.gz)
+* iWSN Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-federator-assembly/0.8.1/tr.iwsn-federator-assembly-0.8.1.tar.gz)
+* RS Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-federator-assembly/0.8.1/tr.rs-federator-assembly-0.8.1.tar.gz)
+* SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-federator-assembly/0.8.1/tr.snaa-federator-assembly-0.8.1.tar.gz)
+
+### Sources
+* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.8.1) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.8.1)
+
+
 ## Release 0.8 (03.01.2012)
 Featuring automatic configuration reloading, automatic device detection and reconnection, pre-configurable channel pipelines and loads of other new features!
 
