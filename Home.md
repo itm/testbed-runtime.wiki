@@ -7,6 +7,9 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 * [SNAA](http://www.wisebed.eu/images/stories/deliverables/TR/TR-RS-API-V1.pdf): Sensor Network Authentication and Authorization API v1.0
 
 ## News
+### 12.01.2012 Release of Testbed Runtime 0.8.1
+Fixing high CPU load bug. Please check out the [[Release Notes 0.8.1]] and grab your copy from the [[Downloads]] page!
+
 ### 03.01.2012 Release of Testbed Runtime 0.8
 Featuring automatic configuration reloading, automatic device detection and reconnection, pre-configurable channel pipelines and loads of other new features! Please check out the [[Release Notes 0.8]] and grab your copy from the [[Downloads]] page!
 
