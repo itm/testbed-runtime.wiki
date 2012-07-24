@@ -1,3 +1,21 @@
+## Release 0.8.1 (12.01.2012)
+Fixing a series of bugs in the 0.8 series. Please read the [[Release Notes 0.8.3]] for details!
+
+### Backends
+* Assembly containing iWSN, RS and SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.assembly/0.8.3/tr.assembly-0.8.3-assembly.tar.gz)
+* iWSN [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-assembly/0.8.3/tr.iwsn-assembly-0.8.3.tar.gz)
+* RS [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-assembly/0.8.3/tr.rs-assembly-0.8.3.tar.gz)
+* SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-assembly/0.8.3/tr.snaa-assembly-0.8.3.tar.gz)
+
+### Federator Backends
+* Assembly containing iWSN Federator, RS Federator and SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.federator-assembly/0.8.3/tr.federator-assembly-0.8.3-assembly.tar.gz)
+* iWSN Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-federator-assembly/0.8.3/tr.iwsn-federator-assembly-0.8.3.tar.gz)
+* RS Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-federator-assembly/0.8.3/tr.rs-federator-assembly-0.8.3.tar.gz)
+* SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-federator-assembly/0.8.3/tr.snaa-federator-assembly-0.8.3.tar.gz)
+
+### Sources
+* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.8.3) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.8.3)
+
 ## Release 0.7.3 (09.02.2012)
 Fixed bug in the reservation system (see #137).
 
