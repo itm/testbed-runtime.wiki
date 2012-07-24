@@ -8,6 +8,9 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 
 ## News
 
+### 24.07.2012 Release of Testbed Runtime 0.8.3
+Fixed a series of bugs in the 0.8 branch. Please check out the [[Release Notes 0.8.3]] and grab you copy from the [[Downloads]] page!
+
 ### 09.02.2012 Release of Testbed Runtime 0.7.3
 Fixed a bug in the reservation system implementation (see #137). Please grab your copy from the [[Downloads]] page! 
 
