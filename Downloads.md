@@ -1,4 +1,4 @@
-## Release 0.8.1 (12.01.2012)
+## Release 0.8.3 (24.07.2012)
 Fixing a series of bugs in the 0.8 series. Please read the [[Release Notes 0.8.3]] for details!
 
 ### Backends
