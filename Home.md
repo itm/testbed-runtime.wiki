@@ -8,6 +8,9 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 
 ## News
 
+### 26.07.2012 Release of Testbed Runtime 0.8.4
+Fixes a bug reported yesterday afternoon that hindered some messages to arrive at the sensor node if the followed a certain byte-pattern, as well as two other fixes regarding the shutdown behavior of Testbed Runtime iWSN (see [issue tracker](https://github.com/itm/testbed-runtime/issues?milestone=15&state=closed) for details). Please grab your copy from the [[Downloads]] page!
+
 ### 24.07.2012 Release of Testbed Runtime 0.8.3
 Fixed a series of bugs in the 0.8 branch. Please check out the [[Release Notes 0.8.3]] and grab your copy from the [[Downloads]] page!
 
