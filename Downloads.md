@@ -1,4 +1,4 @@
-## Release 0.8.3 (24.07.2012)
+## Release 0.8.4 (26.07.2012)
 Fixes a bug reported yesterday afternoon that hindered some messages to arrive at the sensor node if the followed a certain byte-pattern, as well as two other fixes regarding the shutdown behavior of Testbed Runtime iWSN (see [issue tracker](https://github.com/itm/testbed-runtime/issues?milestone=15&state=closed) for details).
 
 ### Backends
