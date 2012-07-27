@@ -32,7 +32,6 @@ Featuring the implementation of ```WSN.setChannelPipeline()``` and ```WSN.getSup
 ## Clients
 Testbed Runtime ships with clients that allow users to conduct experiments on any WISEBED-compatible testbed.
 
-* [[Experimentation Scripts]]
 * [[Debugging GUI Client]]
 
 Please also check out the [WiseUI](http://github.com/itm/wiseui) project which aims to provide a Web-based user interface for WISEBED (currently under heavy development).
