@@ -32,7 +32,6 @@ Featuring the implementation of ```WSN.setChannelPipeline()``` and ```WSN.getSup
 ## Clients
 Testbed Runtime ships with clients that allow users to conduct experiments on any WISEBED-compatible testbed.
 
-* [[Scripting Client]]
 * [[Experimentation Scripts]]
 * [[Debugging GUI Client]]
 
