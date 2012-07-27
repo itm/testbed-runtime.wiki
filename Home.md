@@ -26,16 +26,6 @@ Fixing high CPU load bug on gateway machines running iWSN. Please check out the 
 ### 03.01.2012 Release of Testbed Runtime 0.8
 Featuring automatic configuration reloading, automatic device detection and reconnection, pre-configurable channel pipelines and loads of other new features! Please check out the [[Release Notes 0.8]] and grab your copy from the [[Downloads]] page!
 
-### 19.07.2011 Release of Testbed Runtime 0.7.2
-Featuring the implementation of ```WSN.setChannelPipeline()``` and ```WSN.getSupportedChannelHandlers()``` based on the new driver architecture, preliminary OTAP support and lots of other stuff! Please checkout out the [[Release Notes 0.7.2]] and grab your copy from the [[Downloads]] page!
-
-## Clients
-Testbed Runtime ships with clients that allow users to conduct experiments on any WISEBED-compatible testbed.
-
-* [[Debugging GUI Client]]
-
-Please also check out the [WiseUI](http://github.com/itm/wiseui) project which aims to provide a Web-based user interface for WISEBED (currently under heavy development).
-
 ## Documentation
 * [[Frequently Asked Questions]]
 * [[Installation]]
