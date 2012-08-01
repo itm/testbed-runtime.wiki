@@ -20,3 +20,16 @@ Sure it is! We tested the deployment of a small-scale testbed with 1 testbed ser
 
 ### When running TR from my IDE the connection to the Session Management Service hangs
 This behavior has been observed at least on Mac computers depending on the current connectivity status (WLAN, Ethernet, ...). Sometimes the TCP connection to the service is made but then no data is transmitted between Web service client and server and eventually the connection times out. This can be fixed by not binding to all network interfaces (i.e. not using 0.0.0.0 as binding IP address). Please pass the command line parameter ```-DdisableBindAllInterfacesUrl``` to the JVM when starting TR to disable binding to all interfaces.
+
+### Can I specify a default image that is automatically flashed to the nodes after a reservation is over?
+Yes, you can (since 0.8.4)! Everything you have to do in order to do so is to specify the path to the default image file in '''conf/tr.iwsn-testbed.xml''' as in the following example:
+
+```
+<application name="WSNDeviceApp" factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory">
+  <wsn:wsnDevice xmlns:wsn="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+    <urn>urn:local:0x1234</urn>
+    <type>isense39</type>
+    <defaultImage>/full/path/to/the/defaultimage.bin</defaultImage>
+  </wsn:wsnDevice>
+</application>
+```
