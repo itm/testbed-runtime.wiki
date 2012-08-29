@@ -33,3 +33,14 @@ Yes, you can (since 0.8.4)! Everything you have to do in order to do so is to sp
   </wsn:wsnDevice>
 </application>
 ```
+
+### Can I listen to node outputs without a reservation?
+If you're the testbed provider (i.e. you run the testbed) there's an unofficial way to do this. Simply put the following configuration snippet in your ```tr.iwsn-testbed.xml``` in the ```<applications>```-section:
+
+```
+<application name="SocketConnector" factoryclass="de.uniluebeck.itm.tr.runtime.socketconnector.server.SocketConnectorApplicationFactory">
+  <sc:socketconnector xmlns:sc="http://itm.uniluebeck.de/tr/runtime/socketconnector/server/xml">
+    <port>1234</port>
+  </sc:socketconnector>
+</application>
+```
