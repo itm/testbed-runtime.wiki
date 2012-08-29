@@ -60,3 +60,57 @@ This is a [known issue](https://github.com/itm/wsn-device-utils/issues/49) if yo
 Testbed Runtime should then correctly identify the attached device by either matching the prefix (MAC OS X) or the product description (Linux).
 
 ![FT_PROG Screenshot](http://wisebed.eu/documents/images/FTDI-isense-gateway-module-2-new.png)
+
+### Is there something as a simulated device so I can test my testbed setup without real hardware?
+The ["MockDevice"](https://github.com/itm/wsn-device-drivers/tree/master/mock) is doing exactly this. Below you find some example lines for the ```applications```-section in the ```tr.iwsn-testbed.xml``` file that will lead to having a mocked device:
+
+```
+<application name="WSNDeviceApp-urn:local:0x0001" factoryclass="de.uniluebeck.itm.tr.runtime.wsnapp.WSNDeviceAppFactory">
+  <wsn:wsnDevice xmlns:wsn="http://itm.uniluebeck.de/tr/runtime/wsnapp/xml">
+    <urn>urn:local:0x0001</urn>
+    <portalurn>urn:local:portal</portalurn>
+    <type>mock</type>
+    <configuration key="BOOT_MESSAGE" value="Hello, Local Testbed!" />
+    <configuration key="BOOT_MESSAGE_TYPE" value="ascii" />
+    <configuration key="HEARTBEAT_MESSAGE" value="I'm alive!" />
+    <configuration key="HEARTBEAT_MESSAGE_TYPE" value="ascii" />
+    <configuration key="HEARTBEAT_MESSAGE_RATE" value="10000" />
+    <configuration key="ECHO" value="true" />
+  </wsn:wsnDevice>
+</application>
+```
+
+The following table describes the parameters and their purpose:
+
+<table>
+ <tr>
+  <th>Parameter Name</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>BOOT_MESSAGE</td>
+  <td>Defines what bootup message should be sent by the device after reset.</td>
+ </tr>
+ <tr>
+  <td>BOOT_MESSAGE_TYPE</td>
+  <td>Defines how the value of BOOT_MESSAGE should be interpreted before conversion to the actual byte array that the mock device shall output. Valid values are either "ascii" or "binary" (the latter being the well-know string representation of byte values in space-delimited decimal, hexademical or binary, e.g., 0x0A 0x1B 0b11001001 40 40 0b11001001 0x1F).</td>
+ </tr>
+ <tr>
+  <td>HEARTBEAT_MESSAGE</td>
+  <td>Defines what message to send periodically at HEARTBEAT_MESSAGE_RATE.</td>
+ </tr>
+ <tr>
+  <td>HEARTBEAT_MESSAGE_TYPE</td>
+  <td>cf. BOOT_MESSAGE_TYPE</td>
+ </tr>
+ <tr>
+  <td>HEARTBEAT_MESSAGE_RATE</td>
+  <td>The number of milliseconds after which a new heartbeat message is sent.</td>
+ </tr>
+ <tr>
+  <td>ECHO</td>
+  <td>If set to ```true```, the mock device will simply echo all bytes received through its (mocked) serial port.</td>
+ </tr>
+</table>
+
+Make sure to also add an appropriate entry to the testbeds WiseML file (typically ```tr.iwsn-wiseml.xml```) so that client applications can learn about the availability of the device.
