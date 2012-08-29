@@ -39,16 +39,14 @@ There are two answers to this question:
 
 1. There will be a standardized official API in the next WISEBED API release. However, until this API is fully defined and the implementation is done some time will likely pass by.
 
-2. Until then, you can use the following solution:
+2. Until then: If you're the testbed provider (i.e. you run the testbed) there's an unofficial way to do this. Simply put the following configuration snippet in your ```tr.iwsn-testbed.xml``` in the ```<applications>```-section:
 
-If you're the testbed provider (i.e. you run the testbed) there's an unofficial way to do this. Simply put the following configuration snippet in your ```tr.iwsn-testbed.xml``` in the ```<applications>```-section:
-
-```
+  ```
 <application name="SocketConnector" factoryclass="de.uniluebeck.itm.tr.runtime.socketconnector.server.SocketConnectorApplicationFactory">
   <sc:socketconnector xmlns:sc="http://itm.uniluebeck.de/tr/runtime/socketconnector/server/xml">
     <port>1234</port>
   </sc:socketconnector>
 </application>
-```
+  ```
 
-Introducing the ```SocketConnector``` will create a ServerSocket on the configured port to which any client application speaking the *internal* Testbed Runtime protocol can connect. [SocketConnectorClient 0.8.4](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/java/de/uniluebeck/itm/tr/runtime/socketconnector/client/SocketConnectorClient.java) is a sample client application that uses the [overlay protocol](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/resources/overlay-messages.proto) spoken between the testbed hosts and the [application-level protocol](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/resources/wsn-app-messages.proto) spoken between the Web Service endpoint and the gateway hosts.
+  Introducing the ```SocketConnector``` will create a ServerSocket on the configured port to which any client application speaking the *internal* Testbed Runtime protocol can connect. [SocketConnectorClient 0.8.4](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/java/de/uniluebeck/itm/tr/runtime/socketconnector/client/SocketConnectorClient.java) is a sample client application that uses the [overlay protocol](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/resources/overlay-messages.proto) spoken between the testbed hosts and the [application-level protocol](https://github.com/itm/testbed-runtime/blob/4c73a96ccddd689c16850a49a94f1730e8cb5378/iwsn-server/src/main/resources/wsn-app-messages.proto) spoken between the Web Service endpoint and the gateway hosts.
