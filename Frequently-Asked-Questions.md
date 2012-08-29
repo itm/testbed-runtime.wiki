@@ -59,4 +59,4 @@ This is a [known issue](https://github.com/itm/wsn-device-utils/issues/49) if yo
 
 Testbed Runtime should then correctly identify the attached device by either matching the prefix or the product description.
 
-![FT_PROG Screenshot](http://wisebed.eu/documents/images/FTDI-isense-gateway-module-2.png)
+![FT_PROG Screenshot](http://wisebed.eu/documents/images/FTDI-isense-gateway-module-2-new.png)
