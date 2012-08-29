@@ -35,6 +35,12 @@ Yes, you can (since 0.8.4)! Everything you have to do in order to do so is to sp
 ```
 
 ### Can I listen to node outputs without a reservation?
+There are two answers to this question:
+
+1. There will be a standardized official API in the next WISEBED API release. However, until this API is fully defined and the implementation is done some time will likely pass by.
+
+2. Until then, you can use the following solution:
+
 If you're the testbed provider (i.e. you run the testbed) there's an unofficial way to do this. Simply put the following configuration snippet in your ```tr.iwsn-testbed.xml``` in the ```<applications>```-section:
 
 ```
