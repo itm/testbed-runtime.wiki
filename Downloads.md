@@ -1,3 +1,23 @@
+## Release 0.8.5 (30.08.2012)
+Introduces support for the "iSense Gateway Module 2" [1] as well as fixes some small non-critical bugfixes. Please see the [issue list](https://github.com/itm/testbed-runtime/issues?milestone=16&state=closed) for details.
+
+### Backends
+* Assembly containing iWSN, RS and SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.assembly/0.8.5/tr.assembly-0.8.5-assembly.tar.gz)
+* iWSN [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-assembly/0.8.5/tr.iwsn-assembly-0.8.5.tar.gz)
+* RS [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-assembly/0.8.5/tr.rs-assembly-0.8.5.tar.gz)
+* SNAA [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-assembly/0.8.5/tr.snaa-assembly-0.8.5.tar.gz)
+
+### Federator Backends
+* Assembly containing iWSN Federator, RS Federator and SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.federator-assembly/0.8.5/tr.federator-assembly-0.8.5-assembly.tar.gz)
+* iWSN Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.iwsn-federator-assembly/0.8.5/tr.iwsn-federator-assembly-0.8.5.tar.gz)
+* RS Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.rs-federator-assembly/0.8.5/tr.rs-federator-assembly-0.8.5.tar.gz)
+* SNAA Federator [tar.gz](http://www.itm.uni-luebeck.de/projects/maven/releases/de/uniluebeck/itm/tr.snaa-federator-assembly/0.8.5/tr.snaa-federator-assembly-0.8.5.tar.gz)
+
+### Sources
+* Source [zip](https://github.com/itm/testbed-runtime/zipball/v0.8.5) [tar.gz](https://github.com/itm/testbed-runtime/tarball/v0.8.5)
+
+
+
 ## Release 0.8.4 (26.07.2012)
 Fixes a bug reported yesterday afternoon that hindered some messages to arrive at the sensor node if the followed a certain byte-pattern, as well as two other fixes regarding the shutdown behavior of Testbed Runtime iWSN (see [issue tracker](https://github.com/itm/testbed-runtime/issues?milestone=15&state=closed) for details).
 
