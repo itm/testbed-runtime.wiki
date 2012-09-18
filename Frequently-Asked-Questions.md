@@ -114,3 +114,7 @@ The following table describes the parameters and their purpose:
 </table>
 
 Make sure to also add an appropriate entry to the testbeds WiseML file (typically ```tr.iwsn-wiseml.xml```) so that client applications can learn about the availability of the device.
+
+## Troubleshooting
+
+There are no troubleshooting entries yet for Testbed Runtime. However, please also check the [wsn-device-drivers FAQ](https://github.com/itm/wsn-device-drivers/wiki/FAQ) and the [wsn-device-utils Wiki](https://github.com/itm/wsn-device-utils/wiki/FAQ) to check if they contain something that might help you! If that doesn't help please check the issue tracker first to see if the issue is already known and/or contact the mailing list for help.
