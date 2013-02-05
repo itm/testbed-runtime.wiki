@@ -33,3 +33,6 @@ bin/tr.snaa-linux-x86-32 install
 ```
 
 which will (in this example) create a symbolic link inside the ```/etc/init.d/``` directory for your current runlevel. The wrapper scripts are based on the [Java Service Wrapper](http://wrapper.tanukisoftware.com/doc/german/download.jsp) by Tanuki Software and provide extensive configuration possibilites such as automatic restart, email notifications, logging customization and more. Please see their [documentation](http://wrapper.tanukisoftware.com/doc/german/properties.html) for more information on how to configure the wrapper scripts.
+
+## Hints
+* Installing the distribution's **librxtx** is likely to solve issues with the motes
