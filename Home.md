@@ -7,7 +7,7 @@ Testbed Runtime is the reference implementation of the wireless sensor network t
 * [SNAA](http://wisebed.eu/api/documentation/snaa/1.0/snaa-api.pdf): Sensor Network Authentication and Authorization API v1.0
 
 ## Attention!
-Testbed Runtimes last release is now over a year ago. Since then we've been heavily working on a complete rewrite (version 0.9) which is currently somewhere between alpha and beta stage. If you're looking for documentation of version 0.9 (which is currently in the making) please look at [Testbed Runtime 0.9](Testbed Runtime 0.9).
+Testbed Runtimes last release is now over a year ago. Since then we've been heavily working on a complete rewrite (version 0.9) which is currently somewhere between alpha and beta stage. If you're looking for documentation of version 0.9 (which is currently in the making) please look at [Testbed-Runtime-0.9](Testbed Runtime 0.9).
 
 ## News
 
