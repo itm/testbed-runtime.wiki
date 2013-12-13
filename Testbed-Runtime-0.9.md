@@ -11,7 +11,7 @@ The probably quickest way to install Testbed Runtime is to install it as a Debia
 ```
 wget -O - http://dev.itm.uni-luebeck.de/debian-repo/testbed-runtime-repo.gpg.key | apt-key add -
 cd /etc/apt/sources.list.d
-wget http://dev.itm.uni-luebeck.de/debian-repo/testbed-
+wget http://dev.itm.uni-luebeck.de/debian-repo/testbed-runtime.list
 ```
 
 Then, you can install TRs portal and/or gateway service simply by running
