@@ -116,7 +116,7 @@ The following table describes the parameters and their purpose:
 Make sure to also add an appropriate entry to the testbeds WiseML file (typically ```tr.iwsn-wiseml.xml```) so that client applications can learn about the availability of the device.
 
 ### iSense Nodes and broken MAC addresses
-On iSense nodes sometimes the MAC address gets corrupted by a corrupted node image. By default, the gateway process typically recognizes nodes by reading the MAC address that is stored on the core modules flash memory. It then looks up the configuration for this node in the DeviceDB (http(s)://YOUR_PORTAL_HERE/admin/devicedb). This way, when the MAC gets corrupted the gateway can not recognize a node anymore.
+On iSense nodes sometimes the MAC address gets corrupted (typically resulting in a 0xFFFF address) by a corrupted node image. By default, the gateway process typically recognizes nodes by reading the MAC address that is stored on the core modules flash memory. It then looks up the configuration for this node in the DeviceDB (http(s)://YOUR_PORTAL_HERE/admin/devicedb). This way, when the MAC gets corrupted the gateway can not recognize a node anymore.
 
 An alternative is to use the serial number string descriptor stored on the serial-to-USB converter FTDI chip instead. This descriptor can not be broken by a corrupted image but has to be set-up manually using e.g., "FTProg" from FTDI to overwrite the EEPROM. Using this, the gateway process can detect a broken MAC address (comparing the actual MAC address and the MAC address configured in the DeviceDB for a given serial number) and automatically "repair" the MAC address.
 
@@ -130,7 +130,7 @@ Then go to the DeviceDB admin page (http(s)://YOUR_PORTAL_HERE/admin/devicedb) a
 
 Once these things are configured the gateway will automatically check the nodes MAC address during startup and after each flash operation, repairing it when necessary. The MAC address is taken from the node URN suffix (e.g. the MAC address of node "urn:wisebed:uzl1:0x2000" is 0x2000).
 
-**Please note**: As there is an additional MAC read operations after every flash operation the flashing process takes longer to complete. DeviceDB features a set of timeout settings (including one for the flash operation) after which TR will regard the operation as failed if it has not completed yet. It might therefore be necessary to increase the timeout for the flash operation.
+**Please note**: As there is an additional MAC read operation after every flash operation the flashing operation takes longer to complete. DeviceDB features a set of timeout settings (including one for the flash operation) after which TR will regard the operation as failed if it has not completed yet. It might therefore be necessary to increase the timeout for the flash operation.
 
 ## Troubleshooting
 
