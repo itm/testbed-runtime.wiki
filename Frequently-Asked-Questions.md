@@ -132,6 +132,8 @@ Once these things are configured the gateway will automatically check the nodes 
 
 **Please note**: As there is an additional MAC read operation after every flash operation the flashing operation takes longer to complete. DeviceDB features a set of timeout settings (including one for the flash operation) after which TR will regard the operation as failed if it has not completed yet. It might therefore be necessary to increase the timeout for the flash operation.
 
+**Please also note:** This feature is available since May, 14th, 2014 from the newest build of the develop branch. All future releases (including 0.9) will support it.
+
 ## Troubleshooting
 
 There are no troubleshooting entries yet for Testbed Runtime. However, please also check the [wsn-device-drivers FAQ](https://github.com/itm/wsn-device-drivers/wiki/FAQ) and the [wsn-device-utils Wiki](https://github.com/itm/wsn-device-utils/wiki/FAQ) to check if they contain something that might help you! If that doesn't help please check the issue tracker first to see if the issue is already known and/or contact the mailing list for help.
