@@ -116,7 +116,7 @@ The following table describes the parameters and their purpose:
 Make sure to also add an appropriate entry to the testbeds WiseML file (typically ```tr.iwsn-wiseml.xml```) so that client applications can learn about the availability of the device.
 
 ### iSense Nodes and broken MAC addresses
-On iSense nodes sometimes the MAC address gets corrupted (#352, typically resulting in a 0xFFFF address) by a corrupted node image. By default, the gateway process typically recognizes nodes by reading the MAC address that is stored on the core modules flash memory. It then looks up the configuration for this node in the DeviceDB (http(s)://YOUR_PORTAL_HERE/admin/devicedb). This way, when the MAC gets corrupted the gateway can not recognize a node anymore.
+On iSense nodes sometimes the MAC address gets corrupted (issue #352 , typically resulting in a 0xFFFF address) by a corrupted node image. By default, the gateway process typically recognizes nodes by reading the MAC address that is stored on the core modules flash memory. It then looks up the configuration for this node in the DeviceDB (http(s)://YOUR_PORTAL_HERE/admin/devicedb). This way, when the MAC gets corrupted the gateway can not recognize a node anymore.
 
 An alternative is to use the serial number string descriptor stored on the serial-to-USB converter FTDI chip instead. This descriptor can not be broken by a corrupted image but has to be set-up manually using e.g., "FTProg" from FTDI to overwrite the EEPROM. Using this, the gateway process can detect a broken MAC address (comparing the actual MAC address and the MAC address configured in the DeviceDB for a given serial number) and automatically "repair" the MAC address.
 
