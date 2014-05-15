@@ -115,6 +115,23 @@ The following table describes the parameters and their purpose:
 
 Make sure to also add an appropriate entry to the testbeds WiseML file (typically ```tr.iwsn-wiseml.xml```) so that client applications can learn about the availability of the device.
 
+### iSense Nodes and broken MAC addresses
+On iSense nodes sometimes the MAC address gets corrupted by a corrupted node image. By default, the gateway process typically recognizes nodes by reading the MAC address that is stored on the core modules flash memory. It then looks up the configuration for this node in the DeviceDB (http(s)://YOUR_PORTAL_HERE/admin/devicedb). This way, when the MAC gets corrupted the gateway can not recognize a node anymore.
+
+An alternative is to use the serial number string descriptor stored on the serial-to-USB converter FTDI chip instead. This descriptor can not be broken by a corrupted image but has to be set-up manually using e.g., "FTProg" from FTDI to overwrite the EEPROM. Using this, the gateway process can detect a broken MAC address (comparing the actual MAC address and the MAC address configured in the DeviceDB for a given serial number) and automatically "repair" the MAC address.
+
+Therefore, in order to use this mechanism the nodes gateway module (that has the serial-to-USB converter chip on it) must be manually set up. Use FTProg to set up "Product Description" to either "isense39" (for Core Module 1 & 2 employing the JN5139R1 controller) or "isense48" (for Core Module 3 employing the JN5148 controller). Let either FTProg generate a "Serial Number" for you or set it manually (untick the "Auto Generate Serial No" box, reprogram the EEPROM:
+
+![FT_PROG Screenshot](http://wisebed.eu/documents/images/FTDI-EEPROM.png)
+
+Then go to the DeviceDB admin page (http(s)://YOUR_PORTAL_HERE/admin/devicedb) and edit the device configuration to include the serial number in the "USB Chip ID" field:
+
+![DeviceDB Screenshot](http://wisebed.eu/documents/images/FTDI-DeviceDB.png)
+
+Once these things are configured the gateway will automatically check the nodes MAC address during startup and after each flash operation, repairing it when necessary. The MAC address is taken from the node URN suffix (e.g. the MAC address of node "urn:wisebed:uzl1:0x2000" is 0x2000).
+
+**Please note**: As there is an additional MAC read operations after every flash operation the flashing process takes longer to complete. DeviceDB features a set of timeout settings (including one for the flash operation) after which TR will regard the operation as failed if it has not completed yet. It might therefore be necessary to increase the timeout for the flash operation.
+
 ## Troubleshooting
 
 There are no troubleshooting entries yet for Testbed Runtime. However, please also check the [wsn-device-drivers FAQ](https://github.com/itm/wsn-device-drivers/wiki/FAQ) and the [wsn-device-utils Wiki](https://github.com/itm/wsn-device-utils/wiki/FAQ) to check if they contain something that might help you! If that doesn't help please check the issue tracker first to see if the issue is already known and/or contact the mailing list for help.
