@@ -84,7 +84,7 @@ snaa.type =
 The dummy backend simply authenticates and authorizes every user request. Basically, it is a "return true" implementation. Typically this SNAA configuration is used on personal desktop-size testbeds, during development or if no access controls have to be made.
 
 ##### JAAS Backend
-If JAAS is chosen as backend the SNAA implementation will use the standardized Java Authentication and Authorization System (JAAS) to perform its tasks. The following two parameters suffice here:
+If JAAS is chosen as backend the SNAA implementation will delegate authentication and authorization to the standardized Java Authentication and Authorization System (JAAS). The following two parameters suffice here:
 
 ```
 # Usage: The JAAS backends configuration file (only if JAAS is used)
@@ -95,7 +95,24 @@ snaa.jaas.config_file =
 snaa.jaas.loginmodule = 
 ```
 
-TODO: example configuration for .htpasswd files
+As an example we'll use the well-known ```.htpasswd``` files used in the Apache HTTP servers. To use them, please put the following properties into the portals configuration file:
+
+```
+snaa.type = JAAS
+snaa.jaas.config_file = snaa.jaas
+snaa.jaas.loginmodule = HtpasswdFile
+```
+
+The property ```snaa.jaas.loginmodule``` points to the name of the JAAS module defined within with the ```snaa.jaas``` configuration file. ```snaa.jaas```` itself has the following content:
+
+```
+HtpasswdFile {
+	edu.internet2.middleware.shibboleth.jaas.htpasswd.HtpasswdLoginModule REQUIRED
+	htpasswdFile = "snaa.htpasswd";
+};
+```
+
+The file ```snaa.htpasswd``` is standard-conform ```.htpasswd``` file that you can administer using e.g., the ```htpasswd``` command line utility.
 
 For more information about JAAS and how it works, please refer to the corresponding documentation by Oracle.
 
