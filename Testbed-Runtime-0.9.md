@@ -60,11 +60,11 @@ Most components take some basic parameters like the URI/Web server context path 
 Below, you'll find several subsections, each describing in detail the configuration options of the corresponding component.
 
 #### SNAA configuration Parameters
-In order to configure which authentication backend to use you have to configure the following property to be eiter "DUMMY", "JAAS", "SHIBBOLETH", "SHIRO", or "REMOTE":
+In order to configure which authentication backend to use you have to configure the following property to be eiter "DUMMY", "JAAS", "SHIRO", or "REMOTE":
 
 ```
 # Usage: The authentication backend of the SNAA service
-# Example: DUMMY/JAAS/SHIBBOLETH/SHIRO/REMOTE
+# Example: DUMMY/JAAS/SHIRO/REMOTE
 snaa.type = 
 ```
 
@@ -86,42 +86,6 @@ snaa.jaas.loginmodule =
 TODO: example configuration for .htpasswd files
 
 For more information about JAAS and how it works, please refer to the corresponding documentation by Oracle.
-
-##### Shibboleth Backend
-While Shibboteth in general is a well-known single sign-on system, this backend for SNAA is project-specific for WISEBED. In WISEBED a Shibboleth installation is used and the following parameters will have to be set accordingly.
-
-```
-# Usage: The URL for the attribute based authorization backend data source used together with Shibboleth authentication (only if SHIBBOLETH and ATTRIBUTE_BASED are used)
-# Example: jdbc:mysql://localhost:3306/snaportal
-snaa.shibboleth.authorization.attribute_based.datasource.url = 
-
-# Usage: The key for the attribute based authorization backend data source used together with Shibboleth authentication (only if SHIBBOLETH and ATTRIBUTE_BASED are used)
-# Example: homeOrganization
-# Default value: homeOrganization
-#snaa.shibboleth.authorization.attribute_based.key = homeOrganization
-
-# Usage: The password for the attribute based authorization backend data source used together with Shibboleth authentication (only if SHIBBOLETH and ATTRIBUTE_BASED are used)
-snaa.shibboleth.authorization.attribute_based.password = 
-
-# Usage: The username for the attribute based authorization backend data source used together with Shibboleth authentication (only if SHIBBOLETH and ATTRIBUTE_BASED are used)
-snaa.shibboleth.authorization.attribute_based.username = 
-
-# Usage: The value for the attribute based authorization backend data source used together with Shibboleth authentication (only if SHIBBOLETH and ATTRIBUTE_BASED are used)
-# Example: wisebed1.itm.uni-luebeck.de
-snaa.shibboleth.authorization.attribute_based.value = 
-
-# Usage: The type of authorization backend to be used together with Shibboleth authentication (only if SHIBBOLETH is used)
-# Example: ALWAYS_ALLOW/ALWAYS_DENY/ATTRIBUTE_BASED
-# Default value: ALWAYS_ALLOW
-#snaa.shibboleth.authorization.type = ALWAYS_ALLOW
-
-# Usage: A proxy server to be used for the Shibboleth authentication service (only if SHIBBOLETH is used)
-snaa.shibboleth.proxy = 
-
-# Usage: The URL of the Shibboleth authentication service (only if SHIBBOLETH is used)
-# Example: https://wisebed2.itm.uni-luebeck.de/portal/TARWIS/Welcome/welcomeIndex.php
-snaa.shibboleth.url = 
-```
 
 ##### Shiro Backend
 The Shiro backend uses the Apache Shiro framework to perform authentication and authorization against a relational database schema using the JPA O/R mapper. Please configure the following properties to use ShiroSNAA:
