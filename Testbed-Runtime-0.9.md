@@ -302,7 +302,7 @@ wisegui.source_dir =
 #wisegui.websocket.context_path = /ws/v1.0
 ```
 
-Every Testbed Runtime ships with a bundled version of the WiseGui packed into the portals jar file. If you want to use e.g., a newer (development) version or a fork simply clone the WiseGui project and set the ```wisegui.source_dir``` property to the directory that contains the cloned WiseGui.
+Every Testbed Runtime ships with a bundled version of the WiseGui packed into the portals jar file. If you want to use e.g., a newer (development) version or a fork simply clone the WiseGui project and set the ```wisegui.source_dir``` property to the directory that contains the cloned/forked WiseGui.
 
 To customize the title of the testbed displayed to WiseGui users, please set ```wisegui.testbed_name```.
 
