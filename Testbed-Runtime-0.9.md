@@ -176,6 +176,19 @@ snaa.remote.uri =
 rs.jpa.properties = 
 ```
 
+The property ```rs.jpa.properties``` points to another ```.properties``` file containing the Hibernate configuration properties for the RS database (cf. SNAA JPA backend configuration). Below is a sample configuration for the RS:
+
+```
+hibernate.connection.url = jdbc:mysql://localhost:3306/tr_rs
+hibernate.connection.driver_class = com.mysql.jdbc.Driver
+hibernate.dialect = org.hibernate.dialect.MySQLDialect
+hibernate.hbm2ddl.auto = update
+hibernate.connection.username = 
+hibernate.connection.password = 
+```
+
+The properties within this file will be passed to the Hibernate persistence provider upon startup. For more documentation about the allowed configuration parameters please read the Hibernate documentation.
+
 ##### Google Calendar Backend
 
 ```
@@ -187,9 +200,23 @@ rs.gcal.password =
 ```
 
 ##### In-Memory Backend
-No configuration necessary.
+No additional configuration necessary. Please note that this "persistence layer" is in fact non-persistent as its contents will be lost upon restarting the portal process. Can be used if you either don't need to maintain a real reservation database in your testbed or e.g., during development / debugging.
 
 #### DeviceDB Configuration Parameters
+
+The DeviceDB is the central configuration database of your testbed installation in which all device configurations (such as timeouts, node type, node address, ...) are looked up during runtime. E.g., if a gateway detects a new USB device attached to one of it's USB / serial ports it will try to recognize the device type and identifier and look up a matching configuration in the DeviceDB. If found, the gateway will then connect to the device to have it ready for experimentation.
+
+Once setup the DeviceDB can be administered using the DeviceDB front-end running at ```http://YOUR_PORTAL_HOST/admin/devicedb```. This site is password-protected using HTTP basic authentication. To set/change username and password for the administrator please edit the following properties inside the portals configuration file:
+
+```
+admin.username = admin
+admin.password = secret
+```
+
+and set them to more sensible values (the password is stored in plain-text format in this configuration file).
+
+Other than that, the following parameters need to be set to configure the DeviceDB persistence back-end:
+
 ```
 # Usage: The type of DeviceDB backend
 # Example: IN_MEMORY/JPA/REMOTE/SMARTSANTANDER
@@ -208,12 +235,23 @@ No configuration necessary.
 ```
 
 ##### In-Memory Backend
-No configuration necessary.
+No configuration necessary. Please note that this "persistence layer" is in fact non-persistent as its contents will be lost upon restarting the portal process. Can be used if you either don't need to maintain a real device database in your testbed or e.g., during development / debugging.
 
 ##### JPA Backend
 ```
 # Usage: .properties file to initialize JPA backend for the device database
 devicedb.jpa.properties = 
+```
+
+Again, the property refers to a Hibernate configuration file in ```.properties``` format. Below is an example configuration file:
+
+```
+hibernate.connection.url = jdbc:mysql://localhost:3306/tr_devicedb
+hibernate.connection.driver_class = com.mysql.jdbc.Driver
+hibernate.dialect = org.hibernate.dialect.MySQLDialect
+hibernate.hbm2ddl.auto = update
+hibernate.connection.username = 
+hibernate.connection.password = 
 ```
 
 ##### Remote Backend
