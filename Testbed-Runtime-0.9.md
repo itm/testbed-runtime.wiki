@@ -49,7 +49,7 @@ Testbed Runtime consists of several modules, each providing a certain public or 
  * the ```Reservation System``` service (RS),
  * the ```Sensor Network Authentication and Authorization (SNAA)``` service,
  * the DeviceDB, and
- * the WiseGui service.
+ * the [WiseGui](https://github.com/wisebed/wisegui) service.
 
 Most components take some basic parameters like the URI/Web server context path a service will be available on. Besides these 
 
