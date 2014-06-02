@@ -43,13 +43,25 @@ java -jar tr.iwsn-gateway-0.9-server.jar --logLevel INFO --config gateway.config
 
 The configuration of a testbed installation typically involves one or more (depending on the scenario) configuration files for the portal server and one configuration file that is equal to all gateway hosts.
 
+In order to display all configuration options (including a bit of documentation) please run:
+
+ ```java -jar tr.iwsn-portal-0.9-SNAPSHOT-server.jar --helpConfig```
+
+for the portal server, or
+
+ ```java -jar tr.iwsn-gateway-0.9-SNAPSHOT-server.jar --helpConfig```
+
+for the gateway process. This will print out all available configuration parameters including a short description of their meaning.
+
+Below, you'll find a more structured and detailed description on how to configure the invidual modules of Testbed Runtime.
+
 ### Portal Server
 Testbed Runtime consists of several modules, each providing a certain public or internal functionality and/or API. The most important modules are:
 
  * the ```Reservation System``` service (RS),
  * the ```Sensor Network Authentication and Authorization (SNAA)``` service,
  * the DeviceDB, and
- * the [WiseGui](https://github.com/wisebed/wisegui) service.
+ * the [WiseGui](https://github.com/wisebed/wisegui) web front-end.
 
 Most components take some basic parameters like the URI/Web server context path a service will be available on. Besides these 
 
