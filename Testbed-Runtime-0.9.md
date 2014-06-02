@@ -270,8 +270,45 @@ devicedb.smartsantander.eventbroker.uri =
 devicedb.smartsantander.rd.portal_id = 
 ```
 
+#### WiseGui customization parameters
+
+The following configuration properties are passed to the [WiseGui](http://github.com/wisebed/wisegui) front-end for initialization:
+
+```
+# Usage: The context path under which the WiseGui shall be run
+# Example: /
+# Default value: /
+#wisegui.context_path = /
+
+# Usage: JSON Description of the federated testbeds to be displayed in WiseGui
+# Example: {"urn:wisebed:uzl:staging1:":"Testbed 1", "urn:wisebed:uzl:staging2:":"Testbed 2"}
+wisegui.federates = 
+
+# Usage: The context path under which the REST API runs
+# Example: /rest/v1.0
+# Default value: /rest/v1.0
+#wisegui.rest_api.context_path = /rest/v1.0
+
+# Usage: The directory under which to find the WiseGui. If not given WiseGui will be served from a packaged internal version.
+wisegui.source_dir = 
+
+# Usage: Name of the testbed to be displayed in WiseGui frontend
+# Default value: local testbed
+#wisegui.testbed_name = local testbed
+
+# Usage: The context path under which the WebSocket API runs
+# Example: /ws/v1.0
+# Default value: /ws/v1.0
+#wisegui.websocket.context_path = /ws/v1.0
+```
+
+Every Testbed Runtime ships with a bundled version of the WiseGui packed into the portals jar file. If you want to use e.g., a newer (development) version or a fork simply clone the WiseGui project and set the ```wisegui.source_dir``` property to the directory that contains the cloned WiseGui.
+
+To customize the title of the testbed displayed to WiseGui users, please set ```wisegui.testbed_name```.
+
 #### Other Configuration Parameters
-TODO: describe configuration options (the rest)
+
+There are a couple of other parameters that can be set. 
 
 ### Gateway
 The gateway process is the process that actually connects phyisically with the sensor nodes through their serial port or some other means (such as a wireless connection). In order to do so, it tries to detect sensor nodes as soon as they are attached to the gateway host (or come into communication range). Then, the gateway fetches the configuration of the detected sensor node from the DeviceDB running on the portal server and connects to it. Then, it will "tell" the portal that this specific detected node was attached to this portal host by sending him an according message on a TCP connection using an internal protocol. The portal will remember this information and will, from now on, send all user requests to the connected sensor node over the TCP connection initiated by the gateway process. 
