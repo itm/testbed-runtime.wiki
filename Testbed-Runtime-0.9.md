@@ -159,7 +159,7 @@ snaa.remote.uri =
 #### RS Configuration Parameters
 ```
 # Usage: Persistence layer to use
-# Example: GCAL/JPA/IN_MEMORY/REMOTE
+# Example: GCAL/JPA/IN_MEMORY
 # Default value: IN_MEMORY
 #rs.type = IN_MEMORY
 
@@ -188,13 +188,6 @@ rs.gcal.password =
 
 ##### In-Memory Backend
 No configuration necessary.
-
-##### Remote Backend
-
-```
-# Usage: The URI of the remote RS service (only if REMOTE is used)
-rs.remote.uri = 
-```
 
 #### DeviceDB Configuration Parameters
 ```
