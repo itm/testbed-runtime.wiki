@@ -149,6 +149,8 @@ hibernate.connection.password =
 
 The properties within this file will be passed to the Hibernate persistence provider upon startup. For more documentation about the allowed configuration parameters please read the Hibernate documentation.
 
+After starting the portal server process you can administrate the user and rights database at [http://mytestbed.domain.tld/admin/shiro-snaa](http://mytestbed.domain.tld/admin/shiro-snaa).
+
 ##### Remote Backend
 It is possible to start the SNAA system as a separate process, not embedding it into the portal process. In this case the portal will use the SNAAs services by doing SOAP Web service calls to the remote endpoint. In order to realize this behavior please set the following property:
 
@@ -270,6 +272,23 @@ Every Testbed Runtime ships with a bundled version of the WiseGui packed into th
 
 To customize the title of the testbed displayed to WiseGui users, please set ```wisegui.testbed_name```.
 
+In addition to customizing the WiseGui itself you should probably set a number of parameters that will be used to generate the "WiseML" document (an XML-based testbed self-description). The WiseML is used by e.g., the WiseGui to draw a map of the testbed. In the listing below you find the properties used at the Lübeck testbed:
+
+```
+portal.wiseml.setup.description      = SmartSantander/WISEBED testbed Luebeck, Germany
+portal.wiseml.setup.coordinate_type  = geographic
+portal.wiseml.setup.origin.latitude  = 53.833836
+portal.wiseml.setup.origin.longitude = 10.704606
+portal.wiseml.setup.origin.x         = 0
+portal.wiseml.setup.origin.y         = 0
+portal.wiseml.setup.origin.z         = 33.0
+portal.wiseml.setup.origin.phi       = -145.00
+portal.wiseml.setup.origin.theta     = 0
+portal.wiseml.setup.origin.rho       = 0
+```
+
+If the GPS coordinates are not given here, WiseGui will typically center the map according to the distribution of the sensor node locations configured in the DeviceDB.
+
 #### Admin UI configuration
 
 Testbed Runtime comes with two administrative interfaces (at the time writing this): one for the DeviceDB ([http://yourtestbed.yourdomain.tld/admin/devicedb](http://yourtestbed.yourdomain.tld/admin/devicedb)) and one for the Shiro SNAA ([http://yourtestbed.yourdomain.tld/admin/shiro-snaa](http://yourtestbed.yourdomain.tld/admin/shiro-snaa), only if configured). Both sites are secured with HTTP basic authentication to be only accessible by testbed administrators.
@@ -316,7 +335,7 @@ gateway.smartsantander.gateway_id       = this_gateway_id
 
 If given, TR will subscribe to events on the eventbroker running on ```$EVENTBROKER_HOST:9020``` and listen for all events indicating that a device was added or removed from this gateway (identified by portal and gateway ID).
 
-### Example: Testbed Setup
+### Example Testbed Setup
 
 The listings below show a realistic example configuration for a small testbed (one portal, one gateway). It uses the Shiro-based SNAA with a MySQL backend, as well as RS and DeviceDB with a MySQL backend. Once you've edited the configuration files and started the portal and gateway processes on the respective hosts browse to the DeviceDB admin UI ([http://mytestbed.domain.tld/admin/devicedb](http://mytestbed.domain.tld/admin/devicedb)) to configure the devices available in your testbed. To create, edit and remove users browse to the Shiro SNAA admin UI ([http://mytestbed.domain.tld/admin/shiro-snaa](http://mytestbed.domain.tld/admin/shiro-snaa)).
 
