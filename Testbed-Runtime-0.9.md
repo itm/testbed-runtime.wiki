@@ -154,16 +154,14 @@ snaa.remote.uri =
 ```
 
 #### RS Configuration Parameters
+
+The only thing that has to be configured for the RS is the type of persistence layer ("backend") you want to use:
+
 ```
 # Usage: Persistence layer to use
-# Example: GCAL/JPA/IN_MEMORY
+# Example: GCAL/JPA/IN_MEMORY/REMOTE
 # Default value: IN_MEMORY
 #rs.type = IN_MEMORY
-
-# Usage: Context path on which to run the RS service
-# Example: /soap/v3/rs
-# Default value: /soap/v3/rs
-#rs.context.path = /soap/v3/rs
 ```
 
 ##### JPA Backend
