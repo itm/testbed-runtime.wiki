@@ -210,16 +210,6 @@ Other than that, the following parameters need to be set to configure the Device
 # Example: IN_MEMORY/JPA/REMOTE/SMARTSANTANDER
 # Default value: IN_MEMORY
 #devicedb.type = IN_MEMORY
-
-# Usage: The context path on which to run the device database REST API
-# Example: /rest/v1.0/devicedb
-# Default value: /rest/v1.0/devicedb
-#devicedb.rest_api.context_path = /rest/v1.0/devicedb
-
-# Usage: The context path on which to run the device database web frontend
-# Example: /devicedb
-# Default value: /devicedb
-#devicedb.webapp.context_path = /devicedb
 ```
 
 ##### In-Memory Backend
@@ -245,7 +235,7 @@ hibernate.connection.password =
 ##### Remote Backend
 ```
 # Usage: The URI the DeviceDB REST service runs on
-devicedb.remote.uri = 
+devicedb.remote.uri = http://mytestbed.domain.tld/rest/v1.0/devicedb
 ```
 
 ##### SmartSantander Backend
@@ -263,31 +253,12 @@ devicedb.smartsantander.rd.portal_id =
 The following configuration properties are passed to the [WiseGui](http://github.com/wisebed/wisegui) front-end for initialization:
 
 ```
-# Usage: The context path under which the WiseGui shall be run
-# Example: /
-# Default value: /
-#wisegui.context_path = /
-
-# Usage: JSON Description of the federated testbeds to be displayed in WiseGui
-# Example: {"urn:wisebed:uzl:staging1:":"Testbed 1", "urn:wisebed:uzl:staging2:":"Testbed 2"}
-wisegui.federates = 
-
-# Usage: The context path under which the REST API runs
-# Example: /rest/v1.0
-# Default value: /rest/v1.0
-#wisegui.rest_api.context_path = /rest/<v1 class="0"></v1>
-
 # Usage: The directory under which to find the WiseGui. If not given WiseGui will be served from a packaged internal version.
-wisegui.source_dir = 
+#wisegui.source_dir = 
 
 # Usage: Name of the testbed to be displayed in WiseGui frontend
 # Default value: local testbed
 #wisegui.testbed_name = local testbed
-
-# Usage: The context path under which the WebSocket API runs
-# Example: /ws/v1.0
-# Default value: /ws/v1.0
-#wisegui.websocket.context_path = /ws/v1.0
 ```
 
 Every Testbed Runtime ships with a bundled version of the WiseGui packed into the portals jar file. If you want to use e.g., a newer (development) version or a fork simply clone the WiseGui project and set the ```wisegui.source_dir``` property to the directory that contains the cloned/forked WiseGui.
