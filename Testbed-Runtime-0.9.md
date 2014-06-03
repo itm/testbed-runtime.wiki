@@ -342,7 +342,7 @@ If given, TR will subscribe to events on the eventbroker running on ```$EVENTBRO
 
 ### Example: Testbed Setup
 
-The listings below show a realistic example configuration for a small testbed (one portal, one gateway). It uses the Shiro-based 
+The listings below show a realistic example configuration for a small testbed (one portal, one gateway). It uses the Shiro-based SNAA with a MySQL backend, as well as RS and DeviceDB with a MySQL backend. Once you've edited the configuration files and started the portal and gateway processes on the respective hosts browse to the DeviceDB admin UI ([http://mytestbed.domain.tld/admin/devicedb](http://mytestbed.domain.tld/admin/devicedb)) to configure the devices available in your testbed. To create, edit and remove users browse to the Shiro SNAA admin UI ([http://mytestbed.domain.tld/admin/shiro-snaa](http://mytestbed.domain.tld/admin/shiro-snaa)).
 
 #### Portal Configuration
 
@@ -451,4 +451,15 @@ hibernate.c3p0.acquireRetryDelay=250
 #hibernate.cache.region.factory_class = org.hibernate.cache.ehcache.EhCacheRegionFactory
 #hibernate.cache.use_second_level_cache = true
 #hibernate.cache.use_query_cache = true
+```
+
+#### Gateway Configuration
+
+Contents of ```tr.iwsn-gateway.properties```
+
+```
+urnprefix                = urn:mytestbed:
+gateway.portaladdress    = localhost:8880
+devicedb.type            = REMOTE
+devicedb.remote.uri      = http://localhost:8888/rest/v1.0/devicedb
 ```
