@@ -455,7 +455,7 @@ hibernate.c3p0.acquireRetryDelay=250
 
 #### Gateway Configuration
 
-Contents of ```tr.iwsn-gateway.properties```
+Contents of ```tr.iwsn-gateway.properties```:
 
 ```
 urnprefix                = urn:mytestbed:
@@ -463,3 +463,5 @@ gateway.portaladdress    = localhost:8880
 devicedb.type            = REMOTE
 devicedb.remote.uri      = http://localhost:8888/rest/v1.0/devicedb
 ```
+
+The configuration file is identical for every gateway you set up, so you can safely copy this file on every gateway host.
