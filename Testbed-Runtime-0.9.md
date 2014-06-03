@@ -328,7 +328,7 @@ The parameter ```gateway.portaladdress``` is the host and port on which the port
 Additionally to the properties above, if you want to enable the plugin mechanism, add the following property to have TR check for plugins in the configured directory.
 
 ```
-gateway.plugin_directory =
+gateway.plugin_directory = /usr/share/tr.iwsn-gateway/plugins
 ```
 
 #### SmartSantander
