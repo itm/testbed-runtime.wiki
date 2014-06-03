@@ -159,7 +159,7 @@ The only thing that has to be configured for the RS is the type of persistence l
 
 ```
 # Usage: Persistence layer to use
-# Example: GCAL/JPA/IN_MEMORY/REMOTE
+# Example: GCAL/JPA/IN_MEMORY
 # Default value: IN_MEMORY
 #rs.type = IN_MEMORY
 ```
