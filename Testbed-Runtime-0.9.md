@@ -339,3 +339,111 @@ gateway.smartsantander.gateway_id       = this_gateway_id
 ```
 
 If given, TR will subscribe to events on the eventbroker running on ```$EVENTBROKER_HOST:9020``` and listen for all events indicating that a device was added or removed from this gateway (identified by portal and gateway ID).
+
+### Example: Testbed Setup
+
+The listings below show a realistic example configuration for a small testbed (one portal, one gateway). It uses the Shiro-based 
+
+#### Port Configuration
+```tr.iwsn-portal.properties```
+```
+hostname                             = mytestbed.domain.tld
+urnprefix                            = urn:mytestbed:
+
+admin.username                       = admin
+admin.password                       = secret
+
+eventstore.path                      = /var/log/tr.iwsn-portal/eventstore
+
+snaa.type                            = SHIRO
+snaa.shiro.jpa.properties_file       = portal-snaa-shiro-jpa-mysql.properties
+
+rs.type                              = JPA
+rs.jpa.properties                    = portal-rs-jpa-mysql.properties
+
+devicedb.type                        = JPA
+devicedb.jpa.properties              = portal-devicedb-jpa-mysql.properties
+
+wisegui.testbed_name                 = My Testbed @ My Organization
+```
+
+```portal-snaa-shiro-jpa-mysql.properties```
+```
+hibernate.connection.url = jdbc:mysql://localhost:3306/tr_snaa
+hibernate.connection.driver_class = com.mysql.jdbc.Driver
+hibernate.dialect = org.hibernate.dialect.MySQLDialect
+hibernate.hbm2ddl.auto = update
+hibernate.connection.username = 
+hibernate.connection.password = 
+
+# configure connection pooling for production servers
+hibernate.connection.provider_class=org.hibernate.connection.C3P0ConnectionProvider
+hibernate.c3p0.acquire_increment=1
+hibernate.c3p0.idle_test_period=60
+hibernate.c3p0.min_size=1
+hibernate.c3p0.max_size=10
+hibernate.c3p0.max_statements=50
+hibernate.c3p0.timeout=10
+hibernate.c3p0.acquireRetryAttempts=1
+hibernate.c3p0.acquireRetryDelay=250
+
+# configure cache to get fast (only to be used if no other process touches database)
+#hibernate.cache.provider_class = org.hibernate.cache.EhCacheProvider
+#hibernate.cache.region.factory_class = org.hibernate.cache.ehcache.EhCacheRegionFactory
+#hibernate.cache.use_second_level_cache = true
+#hibernate.cache.use_query_cache = true
+```
+
+```portal-rs-jpa-mysql.properties```
+```
+hibernate.connection.url = jdbc:mysql://localhost:3306/tr_rs
+hibernate.connection.driver_class = com.mysql.jdbc.Driver
+hibernate.dialect = org.hibernate.dialect.MySQLDialect
+hibernate.hbm2ddl.auto = update
+hibernate.connection.username = 
+hibernate.connection.password = 
+
+# configure connection pooling for production servers
+hibernate.connection.provider_class=org.hibernate.connection.C3P0ConnectionProvider
+hibernate.c3p0.acquire_increment=1
+hibernate.c3p0.idle_test_period=60
+hibernate.c3p0.min_size=1
+hibernate.c3p0.max_size=10
+hibernate.c3p0.max_statements=50
+hibernate.c3p0.timeout=10
+hibernate.c3p0.acquireRetryAttempts=1
+hibernate.c3p0.acquireRetryDelay=250
+
+# configure cache to get fast (only to be used if no other process touches database)
+#hibernate.cache.provider_class = org.hibernate.cache.EhCacheProvider
+#hibernate.cache.region.factory_class = org.hibernate.cache.ehcache.EhCacheRegionFactory
+#hibernate.cache.use_second_level_cache = true
+#hibernate.cache.use_query_cache = true
+```
+
+```portal-devicedb-jpa-mysql.properties```
+```
+hibernate.connection.url = jdbc:mysql://localhost:3306/tr_devicedb
+hibernate.connection.driver_class = com.mysql.jdbc.Driver
+hibernate.dialect = org.hibernate.dialect.MySQLDialect
+hibernate.hbm2ddl.auto = update
+hibernate.connection.username = 
+hibernate.connection.password = 
+
+# configure connection pooling for production servers
+hibernate.connection.provider_class=org.hibernate.service.jdbc.connections.internal.C3P0ConnectionProvider
+hibernate.c3p0.acquire_increment=1
+hibernate.c3p0.idle_test_period=60
+hibernate.c3p0.min_size=1
+hibernate.c3p0.max_size=10
+hibernate.c3p0.max_statements=50
+hibernate.c3p0.timeout=10
+hibernate.c3p0.acquireRetryAttempts=1
+hibernate.c3p0.acquireRetryDelay=250
+
+# configure cache to get fast (only to be used if no other process touches database)
+#hibernate.cache.provider_class = org.hibernate.cache.EhCacheProvider
+#hibernate.cache.region.factory_class = org.hibernate.cache.ehcache.EhCacheRegionFactory
+#hibernate.cache.use_second_level_cache = true
+#hibernate.cache.use_query_cache = true
+```
