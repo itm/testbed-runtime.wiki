@@ -1,9 +1,6 @@
 # Testbed Runtime 0.9
 The Testbed Runtime version 0.9 is a complete rewrite of the basic architecture. While some code from TR 0.8 and older is reused (e.g., drivers, APIs) most of the architecture was redesigned and implemented from scratch to be more clean and comprehensible, extensible, and fast. This document aims to provide a comprehensive overview over the general architecture, as well as on how to install and configure Testbed Runtime.
 
-## Introduction into Testbed Runtime Components
-TODO: describe components SNAA, RS, iWSN, REST API, DeviceDB and WiseGui and how they are embedded in the portal and the gateway process, respectively.
-
 ## Installation
 ### Linux (Debian-based)
 The probably quickest way to install Testbed Runtime is to install it as a Debian package, using apt-get/aptitude. In order to do this you first need to add the Debian repository to apts sources:
@@ -206,14 +203,7 @@ No additional configuration necessary. Please note that this "persistence layer"
 
 The DeviceDB is the central configuration database of your testbed installation in which all device configurations (such as timeouts, node type, node address, ...) are looked up during runtime. E.g., if a gateway detects a new USB device attached to one of it's USB / serial ports it will try to recognize the device type and identifier and look up a matching configuration in the DeviceDB. If found, the gateway will then connect to the device to have it ready for experimentation.
 
-Once setup the DeviceDB can be administered using the DeviceDB front-end running at ```http://YOUR_PORTAL_HOST/admin/devicedb```. This site is password-protected using HTTP basic authentication. To set/change username and password for the administrator please edit the following properties inside the portals configuration file:
-
-```
-admin.username = admin
-admin.password = secret
-```
-
-and set them to more sensible values (the password is stored in plain-text format in this configuration file).
+Once setup the DeviceDB can be administered using the DeviceDB front-end running at ```http://YOUR_PORTAL_HOST/admin/devicedb```. This site is password-protected using HTTP basic authentication (see section about admin UI).
 
 Other than that, the following parameters need to be set to configure the DeviceDB persistence back-end:
 
@@ -287,7 +277,7 @@ wisegui.federates =
 # Usage: The context path under which the REST API runs
 # Example: /rest/v1.0
 # Default value: /rest/v1.0
-#wisegui.rest_api.context_path = /rest/v1.0
+#wisegui.rest_api.context_path = /rest/<v1 class="0"></v1>
 
 # Usage: The directory under which to find the WiseGui. If not given WiseGui will be served from a packaged internal version.
 wisegui.source_dir = 
@@ -306,9 +296,18 @@ Every Testbed Runtime ships with a bundled version of the WiseGui packed into th
 
 To customize the title of the testbed displayed to WiseGui users, please set ```wisegui.testbed_name```.
 
-#### Other Configuration Parameters
+#### Admin UI configuration
 
-There are a couple of other parameters that can be set. 
+Testbed Runtime comes with two administrative interfaces (at the time writing this): one for the DeviceDB ([http://yourtestbed.yourdomain.tld/admin/devicedb](http://yourtestbed.yourdomain.tld/admin/devicedb)) and one for the Shiro SNAA ([http://yourtestbed.yourdomain.tld/admin/shiro-snaa](http://yourtestbed.yourdomain.tld/admin/shiro-snaa), only if configured). Both sites are secured with HTTP basic authentication to be only accessible by testbed administrators.
+
+To set/change username and password for the administrator please edit the following properties inside the portals configuration file:
+
+```
+admin.username = admin
+admin.password = secret
+```
+
+and set them to more sensible values. The password is stored in plain-text format in this configuration file so please make sure file access is restricted accordingly on your server system.
 
 ### Gateway
 The gateway process is the process that actually connects phyisically with the sensor nodes through their serial port or some other means (such as a wireless connection). In order to do so, it tries to detect sensor nodes as soon as they are attached to the gateway host (or come into communication range). Then, the gateway fetches the configuration of the detected sensor node from the DeviceDB running on the portal server and connects to it. Then, it will "tell" the portal that this specific detected node was attached to this portal host by sending him an according message on a TCP connection using an internal protocol. The portal will remember this information and will, from now on, send all user requests to the connected sensor node over the TCP connection initiated by the gateway process. 
