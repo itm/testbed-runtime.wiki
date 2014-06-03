@@ -129,6 +129,11 @@ The Shiro backend uses the Apache Shiro framework to perform authentication and 
 
 # Usage: The JPA (Hibernate) .properties file for the Shiro authentication and authorization backend (only if SHIRO is used)
 snaa.shiro.jpa.properties_file = 
+
+# Usage: Comma-separated list of roles that shall be automatically assigned to users registering themselves
+# Example: EXPERIMENTER,SERVICE_PROVIDER
+# Default value: EXPERIMENTER
+#snaa.shiro.user_registration.auto_roles = EXPERIMENTER
 ```
 
 The property ```snaa.shiro.jpa.properties_file``` has to point to a configuration file that contains all necessary information for the JPA framework to connect to the database. It must e.g., follow this example configuration properties:
