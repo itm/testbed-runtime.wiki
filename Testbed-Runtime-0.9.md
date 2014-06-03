@@ -344,9 +344,9 @@ If given, TR will subscribe to events on the eventbroker running on ```$EVENTBRO
 
 The listings below show a realistic example configuration for a small testbed (one portal, one gateway). It uses the Shiro-based 
 
-#### Port Configuration
+#### Portal Configuration
 
-```tr.iwsn-portal.properties```
+Contents of ```tr.iwsn-portal.properties```:
 
 ```
 hostname                             = mytestbed.domain.tld
@@ -369,7 +369,7 @@ devicedb.jpa.properties              = portal-devicedb-jpa-mysql.properties
 wisegui.testbed_name                 = My Testbed @ My Organization
 ```
 
-```portal-snaa-shiro-jpa-mysql.properties```
+Contents of ```portal-snaa-shiro-jpa-mysql.properties```:
 
 ```
 hibernate.connection.url = jdbc:mysql://localhost:3306/tr_snaa
@@ -397,7 +397,7 @@ hibernate.c3p0.acquireRetryDelay=250
 #hibernate.cache.use_query_cache = true
 ```
 
-```portal-rs-jpa-mysql.properties```
+Contents of ```portal-rs-jpa-mysql.properties```:
 
 ```
 hibernate.connection.url = jdbc:mysql://localhost:3306/tr_rs
@@ -425,7 +425,7 @@ hibernate.c3p0.acquireRetryDelay=250
 #hibernate.cache.use_query_cache = true
 ```
 
-```portal-devicedb-jpa-mysql.properties```
+Contents of ```portal-devicedb-jpa-mysql.properties```:
 
 ```
 hibernate.connection.url = jdbc:mysql://localhost:3306/tr_devicedb
