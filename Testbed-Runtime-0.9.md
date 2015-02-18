@@ -468,12 +468,21 @@ Testbed Runtime ships with a device auto-detection feature, currently supporting
  * then try to download the device configuration from the DeviceDB by looking up either the devices MAC address (iSense) or its "reference". The "reference" (as printed out by motelist) corresponds to the ID of the USB-to-serial converter chip on the devices, giving you a unique, non-modifiable identifier.
  * If the gateway could successfully download the configuration from DeviceDB it will try to connect to the device and if he is successful the WiseGui frontend should almost immediately show a 'tick' symbol instead of a 'cross', indicating the device to be ready for experimentation.
 
+### Disabling Autodetection
+If you don't need / want device auto-detection you can simply disable it by adding
+
+```
+gateway.scan_devices = false
+```
+
+to a / each gateways configuration file. It will then not execute the motelist script. In order to connect to devices whatsoever you'd in this case have to use static device configuration (see below).
+
 ## Static Device Configuration
 Some device types (e.g., TriSoS) don't support autodetection and/or have a very static hardware setup in which also serial/COM ports almost never change. In this case you can use the new (0.9.1-SNAPSHOT as of 18.02.2015 and later) static device configuration feature. For this, simply add an additional line to the individual gateways configuration file:
 
 ```
 [...]
-gateway.static_devices   = urn:local:0x1,urn:local:0x2
+gateway.static_devices = urn:local:0x1,urn:local:0x2
 ```
 
 For every node URN listed in this comma-separated string the gateway will try to find a configuration in the DeviceDB in which you can configure the node type and serial / COM port to which the device is attached. If the gateway can find this configuration it will connect to the device. If unsuccessful it will retry periodically, or if you change the configuration in DeviceDB.
